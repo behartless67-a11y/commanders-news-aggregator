@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T19:06:42.256Z",
+  "fetchedAt": "2026-11-29T22:42:45.587Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -7047,6 +7047,102 @@
         "abbr": "DEN",
         "flags": 6,
         "yards": 45
+      }
+    },
+    "401873084": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T18:00Z",
+      "referee": "Shawn Smith",
+      "home": {
+        "abbr": "MIN",
+        "flags": 3,
+        "yards": 20
+      },
+      "away": {
+        "abbr": "ATL",
+        "flags": 12,
+        "yards": 65
+      }
+    },
+    "401873085": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T18:00Z",
+      "referee": "Brad Rogers",
+      "home": {
+        "abbr": "HOU",
+        "flags": 2,
+        "yards": 10
+      },
+      "away": {
+        "abbr": "BAL",
+        "flags": 4,
+        "yards": 35
+      }
+    },
+    "401873087": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T18:00Z",
+      "referee": "Scott Novak",
+      "home": {
+        "abbr": "CIN",
+        "flags": 7,
+        "yards": 81
+      },
+      "away": {
+        "abbr": "NO",
+        "flags": 8,
+        "yards": 66
+      }
+    },
+    "401873088": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T18:00Z",
+      "referee": "Ronald Torbert",
+      "home": {
+        "abbr": "IND",
+        "flags": 4,
+        "yards": 30
+      },
+      "away": {
+        "abbr": "NYG",
+        "flags": 6,
+        "yards": 51
+      }
+    },
+    "401873089": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T18:00Z",
+      "referee": "Clay Martin",
+      "home": {
+        "abbr": "MIA",
+        "flags": 9,
+        "yards": 61
+      },
+      "away": {
+        "abbr": "NYJ",
+        "flags": 9,
+        "yards": 54
+      }
+    },
+    "401873090": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T18:00Z",
+      "referee": "Bill Vinovich",
+      "home": {
+        "abbr": "JAX",
+        "flags": 7,
+        "yards": 50
+      },
+      "away": {
+        "abbr": "TEN",
+        "flags": 2,
+        "yards": 10
       }
     }
   }
