@@ -25,33 +25,6 @@
     "publishedAt": "2026-11-19T17:30:01.000Z",
     "collectedAt": "2026-11-19T19:05:43.038Z"
   },
-  "social-3903b71e3295": {
-    "id": "social-3903b71e3295",
-    "url": "https://x.com/Commanders/status/2123461312378474531",
-    "text": "The Beer Spear is here @budlight@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-19T17:00:03.000Z",
-    "collectedAt": "2026-11-19T19:05:43.038Z"
-  },
-  "social-6ee2c294b3b3": {
-    "id": "social-6ee2c294b3b3",
-    "url": "https://x.com/Commanders/status/2123446211701285311",
-    "text": "Wishing a very happy birthday to D-Hall! 🎂",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/643/942/968/577/896/original/61305999e3abfa3b.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/643/942/993/583/937/original/77818d018ffca6ed.jpg"
-    ],
-    "publishedAt": "2026-11-19T16:00:03.000Z",
-    "collectedAt": "2026-11-19T19:05:43.038Z"
-  },
   "social-c9490c9359aa": {
     "id": "social-c9490c9359aa",
     "url": "https://x.com/JPFinlayNBCS/status/2123474702853382257",
@@ -98,18 +71,6 @@
     "sourceKey": "@JPFinlayNBCS",
     "images": [],
     "publishedAt": "2026-11-19T17:32:19.000Z",
-    "collectedAt": "2026-11-19T19:05:44.355Z"
-  },
-  "social-faf1edf966a0": {
-    "id": "social-faf1edf966a0",
-    "url": "https://x.com/JPFinlayNBCS/status/2123461862117548436",
-    "text": "this is hysterical and great marketing",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-11-19T17:02:14.000Z",
     "collectedAt": "2026-11-19T19:05:44.355Z"
   },
   "social-2f7dee912b3e": {
@@ -390,20 +351,6 @@
     "sourceKey": "@BenStandig",
     "images": [],
     "publishedAt": "2026-11-19T21:24:44.000Z",
-    "collectedAt": "2026-11-19T23:04:10.252Z"
-  },
-  "social-5e15fa0747da": {
-    "id": "social-5e15fa0747da",
-    "url": "https://x.com/BenStandig/status/2123446823792656464",
-    "text": "Commanders poll quesrions. Mix of topics. Current and long-term. Statistical and silly. The floor is yours (Alan Cumning voice). commanders-poll-questions-nfc-east",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/643/988/518/327/046/original/12348a4431aa6caa.jpg"
-    ],
-    "publishedAt": "2026-11-19T16:02:29.000Z",
     "collectedAt": "2026-11-19T23:04:10.252Z"
   },
   "social-9385128fc93e": {
