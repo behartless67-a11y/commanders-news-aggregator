@@ -52,20 +52,6 @@
     "publishedAt": "2026-11-19T16:00:03.000Z",
     "collectedAt": "2026-11-19T19:05:43.038Z"
   },
-  "social-3bb7eab8015e": {
-    "id": "social-3bb7eab8015e",
-    "url": "https://x.com/Commanders/status/2123432358410158568",
-    "text": "Happy Birthday, @BigChrisPaul@twitter.com ! 🎂",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/643/741/023/829/594/original/b9117035b7460761.jpg"
-    ],
-    "publishedAt": "2026-11-19T15:05:00.000Z",
-    "collectedAt": "2026-11-19T19:05:43.038Z"
-  },
   "social-c9490c9359aa": {
     "id": "social-c9490c9359aa",
     "url": "https://x.com/JPFinlayNBCS/status/2123474702853382257",
@@ -289,18 +275,6 @@
     "sourceKey": "@tashanreed",
     "images": [],
     "publishedAt": "2026-11-19T17:32:23.000Z",
-    "collectedAt": "2026-11-19T19:05:48.848Z"
-  },
-  "social-7dd3b3abb61a": {
-    "id": "social-7dd3b3abb61a",
-    "url": "https://x.com/tashanreed/status/2123430544063242261",
-    "text": "Reminder that I'll be livestreaming The Tashan Reed Show to preview #Commanders - #Bengals with @Ben_Baby at 6:30pm ET today: 459072",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-19T14:57:47.000Z",
     "collectedAt": "2026-11-19T19:05:48.848Z"
   },
   "social-bdbd5d0f6a0b": {
