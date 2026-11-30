@@ -1,20 +1,16 @@
 {
-  "fetchedAt": "2026-11-23T23:14:00.473Z",
+  "fetchedAt": "2026-11-30T18:27:32.156Z",
   "uva": {
     "lastGame": {
-      "date": "2026-11-21T17:30Z",
-      "uvaScore": "41",
-      "opponentScore": "24",
-      "opponent": "North Carolina Tar Heels",
-      "isHome": true,
-      "won": true,
-      "venue": "Scott Stadium"
-    },
-    "nextGame": {
       "date": "2026-11-28T20:00Z",
+      "uvaScore": "37",
+      "opponentScore": "13",
       "opponent": "Virginia Tech Hokies",
-      "isHome": false
-    }
+      "isHome": false,
+      "won": true,
+      "venue": "Lane Stadium"
+    },
+    "nextGame": null
   },
   "notable": []
 }
