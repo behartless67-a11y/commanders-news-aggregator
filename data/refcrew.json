@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T22:42:45.587Z",
+  "fetchedAt": "2026-11-30T03:06:35.720Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -7143,6 +7143,54 @@
         "abbr": "TEN",
         "flags": 2,
         "yards": 10
+      }
+    },
+    "401873091": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T21:25Z",
+      "referee": "Carl Cheffers",
+      "home": {
+        "abbr": "SF",
+        "flags": 7,
+        "yards": 73
+      },
+      "away": {
+        "abbr": "SEA",
+        "flags": 10,
+        "yards": 69
+      }
+    },
+    "401873092": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T21:25Z",
+      "referee": "Land Clark",
+      "home": {
+        "abbr": "ARI",
+        "flags": 2,
+        "yards": 15
+      },
+      "away": {
+        "abbr": "WSH",
+        "flags": 0,
+        "yards": 0
+      }
+    },
+    "401873093": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-29T21:05Z",
+      "referee": "John Hussey",
+      "home": {
+        "abbr": "LAC",
+        "flags": 7,
+        "yards": 56
+      },
+      "away": {
+        "abbr": "NE",
+        "flags": 5,
+        "yards": 41
       }
     }
   }

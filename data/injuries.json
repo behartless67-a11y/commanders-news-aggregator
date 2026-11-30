@@ -1,9 +1,23 @@
 [
   {
+    "name": "Ale Kaho",
+    "position": "LB",
+    "status": "Questionable",
+    "bodyPart": "Hamstring",
+    "notes": null
+  },
+  {
     "name": "Amik Robertson",
     "position": "CB",
     "status": "Out",
     "bodyPart": "Ankle",
+    "notes": null
+  },
+  {
+    "name": "Antonio Williams",
+    "position": "WR",
+    "status": "Questionable",
+    "bodyPart": "Knee",
     "notes": null
   },
   {
@@ -72,9 +86,9 @@
   {
     "name": "Luke McCaffrey",
     "position": "WR",
-    "status": "Questionable",
-    "bodyPart": "Head",
-    "notes": null
+    "status": "Out",
+    "bodyPart": "Neck",
+    "notes": "Stinger"
   },
   {
     "name": "Ricky Barber",

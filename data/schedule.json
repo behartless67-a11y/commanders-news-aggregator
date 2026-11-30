@@ -188,6 +188,20 @@
   },
   {
     "season": "regular",
+    "week": "WEEK 12",
+    "gametime": "11/29/2026 16:25:00 -05:00",
+    "homeAway": "AT",
+    "opponentAbbr": "AZ",
+    "opponent": "Arizona Cardinals",
+    "opponentShort": "Cardinals",
+    "venue": "State Farm Stadium",
+    "result": "W",
+    "points": "27 - 17",
+    "broadcast": null,
+    "isBye": false
+  },
+  {
+    "season": "regular",
     "week": "WEEK 13",
     "gametime": "12/06/2026 13:00:00 -05:00",
     "homeAway": "AT",
