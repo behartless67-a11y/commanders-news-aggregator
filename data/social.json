@@ -1,44 +1,4 @@
 {
-  "social-50217e43455b": {
-    "id": "social-50217e43455b",
-    "url": "https://x.com/Commanders/status/2123884085563326733",
-    "text": "Friday injury report #CINvsWAS | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/650/792/591/483/775/original/7ae7512f453b3e40.jpg"
-    ],
-    "publishedAt": "2026-11-20T21:00:00.000Z",
-    "collectedAt": "2026-11-20T23:05:41.506Z"
-  },
-  "social-4b5d5b48cfa4": {
-    "id": "social-4b5d5b48cfa4",
-    "url": "https://x.com/john_keim/status/2123884287619395763",
-    "text": "Today’s injury report. Burks with a DNP:",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/650/786/943/875/731/original/3f7c50b59f92fd4e.jpg"
-    ],
-    "publishedAt": "2026-11-20T21:00:48.000Z",
-    "collectedAt": "2026-11-20T23:05:44.274Z"
-  },
-  "social-e15ae3d866fa": {
-    "id": "social-e15ae3d866fa",
-    "url": "https://x.com/john_keim/status/2123859273918890254",
-    "text": "When asked if he’d definitely play Monday, Jacory Croskey-Merritt said he’s still “day by day” but that the goal is to play vs the Bengals.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-20T19:21:24.000Z",
-    "collectedAt": "2026-11-20T23:05:44.274Z"
-  },
   "social-8896183c7938": {
     "id": "social-8896183c7938",
     "url": "https://x.com/BenStandig/status/2123885714668482726",
@@ -51,18 +11,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/650/806/944/417/338/original/487be4e35d6b0988.jpg"
     ],
     "publishedAt": "2026-11-20T21:06:28.000Z",
-    "collectedAt": "2026-11-20T23:05:46.163Z"
-  },
-  "social-c511eccd7181": {
-    "id": "social-c511eccd7181",
-    "url": "https://x.com/BenStandig/status/2123871157568872593",
-    "text": "Bill. On his groin injury and sitting out four games. Sounds like he's still tracking for MNF.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-20T20:08:38.000Z",
     "collectedAt": "2026-11-20T23:05:46.163Z"
   },
   "social-a77d6f57a6b6": {
@@ -87,30 +35,6 @@
     "sourceKey": "@tashanreed",
     "images": [],
     "publishedAt": "2026-11-20T22:05:18.000Z",
-    "collectedAt": "2026-11-20T23:05:47.334Z"
-  },
-  "social-982b891204fa": {
-    "id": "social-982b891204fa",
-    "url": "https://x.com/tashanreed/status/2123884262667723080",
-    "text": "Burks missed practice today due to a foot injury. The #Commanders WR has been dealing with that for a few weeks now.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-20T21:00:42.000Z",
-    "collectedAt": "2026-11-20T23:05:47.334Z"
-  },
-  "social-133799fb89f8": {
-    "id": "social-133799fb89f8",
-    "url": "https://x.com/tashanreed/status/2123856209560080387",
-    "text": "Tunsil could play if the #Commanders go on a playoff run, per source. Washington (3-5-1) is two games back of the Giants (5-3-1) in the race for the NFC East crown. If they make it into the postseason, that may give Tunsil the time he needs to make it back on the field.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-20T19:09:14.000Z",
     "collectedAt": "2026-11-20T23:05:47.334Z"
   },
   "social-8c611fd83fe2": {
