@@ -7432,5 +7432,56 @@
     "images": [],
     "publishedAt": "2026-11-30T03:30:31.000Z",
     "collectedAt": "2026-11-30T08:26:02.646Z"
+  },
+  "social-af4c3850ef48": {
+    "id": "social-af4c3850ef48",
+    "url": "https://x.com/john_keim/status/2127383469533634946",
+    "text": "Quick SC4U video: the D bails out the O. 348/commanders-rely-their-defense-win-cardinals?type=forYou&subType=sc4u&entity=Commanders&entityIcon=/i/teamlogos/nfl/500-dark/wsh.png",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-11-30T12:45:18.000Z",
+    "collectedAt": "2026-11-30T13:05:43.986Z"
+  },
+  "social-028b28f87758": {
+    "id": "social-028b28f87758",
+    "url": "https://x.com/john_keim/status/2127382410744738032",
+    "text": "On video wrapping up another win. It’s a W; work remains. Some good. Some bad. But… 5-5-1. @ESPNRichmond@twitter.com",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-11-30T12:41:06.000Z",
+    "collectedAt": "2026-11-30T13:05:43.986Z"
+  },
+  "social-b7194e78aecf": {
+    "id": "social-b7194e78aecf",
+    "url": "https://x.com/BenStandig/status/2127380486418801037",
+    "text": "Week 12 snaps: 🏈 Dorance Armstrong (57%) with more snaps than K'Lavon Chaisson (51%) and Odafe Oweh (season-low 46%) for the 2nd consecutive game. 🏈 TEs - Ben Sinnott played slightly more (48%) than John Bates (43%) 🏈 RBs - Bill (43%), Ekeler (31%), White (26%)",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/705/413/880/925/086/original/9cc77230a5569d48.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/705/413/946/413/323/original/a801bfd13b729f9a.jpg"
+    ],
+    "publishedAt": "2026-11-30T12:33:27.000Z",
+    "collectedAt": "2026-11-30T13:05:45.330Z"
+  },
+  "social-2e9a8caff2c8": {
+    "id": "social-2e9a8caff2c8",
+    "url": "https://x.com/BenStandig/status/2127369099432849452",
+    "text": "🎙 Take the win, of course, but shaky offensive execution at Arizona leaves questions. However, generating six turnovers without committing a penalty works. Talked about it all, plus Brandon Aiyuk's timeline, NFC East race and more with @bmcnally14@twitter.com . survive-and-advance/id1760952448?i=1000804775503",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-11-30T11:48:12.000Z",
+    "collectedAt": "2026-11-30T13:05:45.330Z"
   }
 }
