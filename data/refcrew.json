@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T03:06:35.720Z",
+  "fetchedAt": "2026-11-30T08:26:56.893Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -7079,6 +7079,22 @@
         "abbr": "BAL",
         "flags": 4,
         "yards": 35
+      }
+    },
+    "401873086": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-30T01:20Z",
+      "referee": "Craig Wrolstad",
+      "home": {
+        "abbr": "CLE",
+        "flags": 7,
+        "yards": 45
+      },
+      "away": {
+        "abbr": "LV",
+        "flags": 6,
+        "yards": 45
       }
     },
     "401873087": {

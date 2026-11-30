@@ -1,50 +1,50 @@
 {
   "season": "2026",
   "seasonType": 2,
-  "fetchedAt": "2026-11-30T03:06:20.975Z",
+  "fetchedAt": "2026-11-30T08:26:46.411Z",
   "offense": {
     "yardsPerGame": {
-      "value": "337.1",
-      "rank": 13,
-      "rankLabel": "13th"
+      "value": "327.7",
+      "rank": 16,
+      "rankLabel": "16th"
     },
     "pointsPerGame": {
-      "value": "21.8",
+      "value": "22.3",
+      "rank": 16,
+      "rankLabel": "16th"
+    },
+    "passYardsPerGame": {
+      "value": "211.3",
       "rank": 20,
       "rankLabel": "20th"
     },
-    "passYardsPerGame": {
-      "value": "217.0",
-      "rank": 19,
-      "rankLabel": "19th"
-    },
     "rushYardsPerGame": {
-      "value": "120.1",
-      "rank": 11,
-      "rankLabel": "11th"
+      "value": "116.5",
+      "rank": 13,
+      "rankLabel": "13th"
     }
   },
   "defense": {
-    "games": 10,
+    "games": 11,
     "yardsPerGame": {
-      "value": "344.9",
-      "rank": 21,
-      "rankLabel": "21st"
+      "value": "342.2",
+      "rank": 22,
+      "rankLabel": "22nd"
     },
     "pointsPerGame": {
-      "value": "24.3",
+      "value": "23.6",
       "rank": 19,
       "rankLabel": "19th"
     },
     "passYardsPerGame": {
-      "value": "248.4",
-      "rank": 31,
-      "rankLabel": "31st"
+      "value": "240.7",
+      "rank": 30,
+      "rankLabel": "30th"
     },
     "rushYardsPerGame": {
-      "value": "96.5",
-      "rank": 9,
-      "rankLabel": "9th"
+      "value": "101.5",
+      "rank": 10,
+      "rankLabel": "10th"
     }
   },
   "leaders": {
@@ -52,34 +52,34 @@
       {
         "key": "Pass",
         "name": "Jayden Daniels",
-        "value": "1,788"
+        "value": "1,948"
       },
       {
         "key": "Rush",
         "name": "Jayden Daniels",
-        "value": "335"
+        "value": "362"
       },
       {
         "key": "Recv",
-        "name": "Antonio Williams",
-        "value": "448"
+        "name": "Stefon Diggs",
+        "value": "497"
       }
     ],
     "defense": [
       {
         "key": "Tckl",
         "name": "Sonny Styles",
-        "value": "85"
+        "value": "89"
       },
       {
         "key": "Sack",
         "name": "Odafe Oweh",
-        "value": "5"
+        "value": "6"
       },
       {
         "key": "Int",
         "name": "Rasul Douglas",
-        "value": "3"
+        "value": "4"
       }
     ]
   }
