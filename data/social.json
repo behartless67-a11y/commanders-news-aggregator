@@ -1,18 +1,4 @@
 {
-  "social-0973d844dcda": {
-    "id": "social-0973d844dcda",
-    "url": "https://x.com/Commanders/status/2124231374089441769",
-    "text": "LET'S GO @WashSpirit 🗣️ Good luck tonight in the NWSL Championship!",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/656/211/529/432/586/original/264c27ead51befe9.jpg"
-    ],
-    "publishedAt": "2026-11-21T20:00:00.000Z",
-    "collectedAt": "2026-11-21T21:40:08.005Z"
-  },
   "social-afcb2a485feb": {
     "id": "social-afcb2a485feb",
     "url": "https://x.com/JPFinlayNBCS/status/2124252234942710225",
@@ -27,18 +13,6 @@
     "publishedAt": "2026-11-21T21:22:54.000Z",
     "collectedAt": "2026-11-21T21:40:09.827Z"
   },
-  "social-50e50e145a33": {
-    "id": "social-50e50e145a33",
-    "url": "https://x.com/JPFinlayNBCS/status/2124241924995658207",
-    "text": "These Kansas uniforms are terrible",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-11-21T20:41:56.000Z",
-    "collectedAt": "2026-11-21T21:40:09.827Z"
-  },
   "social-dddac2bedfa4": {
     "id": "social-dddac2bedfa4",
     "url": "https://x.com/john_keim/status/2124251986749210840",
@@ -49,20 +23,6 @@
     "sourceKey": "@john_keim",
     "images": [],
     "publishedAt": "2026-11-21T21:21:54.000Z",
-    "collectedAt": "2026-11-21T21:40:10.820Z"
-  },
-  "social-cad6bedbde05": {
-    "id": "social-cad6bedbde05",
-    "url": "https://x.com/john_keim/status/2124247177463832934",
-    "text": "Croskey-Merritt, Robertson and White all questionable. So is Patrick but Quinn said he will start at C. Optimism with White; JCM trending toward playing. Not sure yet on Robertson.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/656/480/849/963/221/original/8868099c158016a7.jpg"
-    ],
-    "publishedAt": "2026-11-21T21:02:48.000Z",
     "collectedAt": "2026-11-21T21:40:10.820Z"
   },
   "social-46450d52a64a": {
@@ -90,20 +50,6 @@
     "images": [],
     "publishedAt": "2026-11-21T21:08:38.000Z",
     "collectedAt": "2026-11-21T21:40:13.689Z"
-  },
-  "social-94598bae1ecd": {
-    "id": "social-94598bae1ecd",
-    "url": "https://x.com/MikeGarafolo/status/2124247690091630956",
-    "text": "The #Commanders list RBs Jacory Crowley-Merritt and Rachaad White as questionable, though Dan Quinn was optimistic on both earlier today.",
-    "handle": "MikeGarafolo",
-    "author": "Mike Garafolo",
-    "label": "",
-    "sourceKey": "@MikeGarafolo",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/656/482/139/322/973/original/0cd18f8ab23841f8.jpg"
-    ],
-    "publishedAt": "2026-11-21T21:04:50.000Z",
-    "collectedAt": "2026-11-21T21:40:19.203Z"
   },
   "social-aa0cecda4f4c": {
     "id": "social-aa0cecda4f4c",
