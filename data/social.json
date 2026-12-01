@@ -11,18 +11,6 @@
     "publishedAt": "2026-11-21T03:47:31.000Z",
     "collectedAt": "2026-11-21T07:05:38.807Z"
   },
-  "social-a333391bbb3a": {
-    "id": "social-a333391bbb3a",
-    "url": "https://x.com/BenStandig/status/2123953903590846914",
-    "text": "This (very welcomed) handoff off the tip is almost too on-the-nose.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-21T01:37:26.000Z",
-    "collectedAt": "2026-11-21T07:05:38.807Z"
-  },
   "social-fe9daf33e4e3": {
     "id": "social-fe9daf33e4e3",
     "url": "https://x.com/Commanders/status/2124133225924898919",
@@ -7730,5 +7718,58 @@
     "images": [],
     "publishedAt": "2026-11-30T19:48:24.000Z",
     "collectedAt": "2026-12-01T01:05:52.330Z"
+  },
+  "social-3a50f2e58acc": {
+    "id": "social-3a50f2e58acc",
+    "url": "https://x.com/Commanders/status/2127579685660024993",
+    "text": "TJ signing off from another #SaluteToService month 🐾 @Redwire@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/708/523/179/343/671/original/51b49227dcbb0415.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/708/523/287/418/627/original/e16d9a27afc86d4d.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/708/523/368/452/417/original/a41e80630bb81648.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/708/523/436/477/894/original/fd2eaee1763159ed.jpg"
+    ],
+    "publishedAt": "2026-12-01T01:45:00.000Z",
+    "collectedAt": "2026-12-01T02:06:16.801Z"
+  },
+  "social-453a9addd822": {
+    "id": "social-453a9addd822",
+    "url": "https://x.com/rydunleavy/status/2127577942045884532",
+    "text": "#Giants have a 77% chance to win the NFC East. But they will be underdogs the next 2 games and #Commanders have a chance to pull even vs. weak schedule Two telling weeks ahead. iants-road-to-nfc-east-title-only-gets-more-treacherous/ “The math on this [beating the Colts] is a big, big deal, and our guys do understand the math of these wins.\"",
+    "handle": "rydunleavy",
+    "author": "Ryan Dunleavy",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-01T01:38:04.000Z",
+    "collectedAt": "2026-12-01T02:06:33.169Z"
+  },
+  "social-91cc4b50dbce": {
+    "id": "social-91cc4b50dbce",
+    "url": "https://x.com/rydunleavy/status/2127577780460150916",
+    "text": "#Giants have a 77% chance to win the NFC East. But they will be underdogs the next 2 games and #Commanders have a great chance to pull even. Two telling weeks ahead. iants-road-to-nfc-east-title-only-gets-more-treacherous/ “The math on this [beating the Colts] is a big, big deal, and our guys do understand the math of these wins.\"",
+    "handle": "rydunleavy",
+    "author": "Ryan Dunleavy",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-01T01:37:26.000Z",
+    "collectedAt": "2026-12-01T02:06:33.169Z"
+  },
+  "social-5af766336e5c": {
+    "id": "social-5af766336e5c",
+    "url": "https://x.com/FantasyProsNFL/status/2127573707212108222",
+    "text": "Brandon Aiyuk could be elevated in Week 13 by Commanders 3/brandon-aiyuk-could-be-elevated-week-13-by-commanders.php?mp_feature=news&mp_platform=x&mp_sport=NFL via @koslow_ari@twitter.com #RaiseHail",
+    "handle": "FantasyProsNFL",
+    "author": "FantasyPros",
+    "label": "",
+    "sourceKey": "#RaiseHail",
+    "images": [],
+    "publishedAt": "2026-12-01T01:21:14.000Z",
+    "collectedAt": "2026-12-01T02:06:33.623Z"
   }
 }
