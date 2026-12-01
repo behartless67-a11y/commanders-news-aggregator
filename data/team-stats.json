@@ -1,7 +1,7 @@
 {
   "season": "2026",
   "seasonType": 2,
-  "fetchedAt": "2026-12-01T07:06:29.762Z",
+  "fetchedAt": "2026-12-01T13:06:32.246Z",
   "offense": {
     "yardsPerGame": {
       "value": "327.7",
@@ -28,8 +28,8 @@
     "games": 11,
     "yardsPerGame": {
       "value": "342.2",
-      "rank": 22,
-      "rankLabel": "22nd"
+      "rank": 21,
+      "rankLabel": "21st"
     },
     "pointsPerGame": {
       "value": "23.6",
