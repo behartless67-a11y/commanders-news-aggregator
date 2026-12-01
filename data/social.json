@@ -1,70 +1,4 @@
 {
-  "social-afcb2a485feb": {
-    "id": "social-afcb2a485feb",
-    "url": "https://x.com/JPFinlayNBCS/status/2124252234942710225",
-    "text": "The Amik Robertson injury is a huge thing to monitor before Monday nights game. If he’s out could have major repercussions against the Bengals explosive passing attack",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/656/536/877/410/392/original/f416a0434975a089.jpg"
-    ],
-    "publishedAt": "2026-11-21T21:22:54.000Z",
-    "collectedAt": "2026-11-21T21:40:09.827Z"
-  },
-  "social-dddac2bedfa4": {
-    "id": "social-dddac2bedfa4",
-    "url": "https://x.com/john_keim/status/2124251986749210840",
-    "text": "Commanders LB Frankie Luvu was fined $17,911 for unnecessary roughness in the game vs New York.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-21T21:21:54.000Z",
-    "collectedAt": "2026-11-21T21:40:10.820Z"
-  },
-  "social-46450d52a64a": {
-    "id": "social-46450d52a64a",
-    "url": "https://x.com/BenStandig/status/2124248082468803066",
-    "text": "Four players officially \"questionable\" for MNF. Amik Robertson's game status seemed the most uncertain based on Dan Quinn's comments today.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/656/471/814/087/793/original/9c54e4c226fab6ec.jpg"
-    ],
-    "publishedAt": "2026-11-21T21:06:24.000Z",
-    "collectedAt": "2026-11-21T21:40:12.176Z"
-  },
-  "social-d4f7252cd4f1": {
-    "id": "social-d4f7252cd4f1",
-    "url": "https://x.com/tashanreed/status/2124248646652960871",
-    "text": "Croskey-Merritt, Patrick, White and Robertson are all questionable, but DQ said earlier that the first three will likely play.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-21T21:08:38.000Z",
-    "collectedAt": "2026-11-21T21:40:13.689Z"
-  },
-  "social-aa0cecda4f4c": {
-    "id": "social-aa0cecda4f4c",
-    "url": "https://x.com/LaurelPfahler/status/2124252532927017274",
-    "text": "#Bengals #Commanders injury reports.",
-    "handle": "LaurelPfahler",
-    "author": "Laurel Pfahler",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/656/537/025/181/364/original/5963c5b801fa21aa.jpg"
-    ],
-    "publishedAt": "2026-11-21T21:24:05.000Z",
-    "collectedAt": "2026-11-21T21:40:24.351Z"
-  },
   "social-a326a89ce9c9": {
     "id": "social-a326a89ce9c9",
     "url": "https://x.com/Commanders/status/2124280445915496565",
@@ -76,18 +10,6 @@
     "images": [],
     "publishedAt": "2026-11-21T23:15:00.000Z",
     "collectedAt": "2026-11-22T03:05:37.915Z"
-  },
-  "social-5c73418c0fcd": {
-    "id": "social-5c73418c0fcd",
-    "url": "https://x.com/Commanders/status/2124265346404376792",
-    "text": "pack rippin' @Topps@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-21T22:15:00.000Z",
-    "collectedAt": "2026-11-22T03:05:37.916Z"
   },
   "social-22c279707927": {
     "id": "social-22c279707927",
@@ -7744,5 +7666,53 @@
     "images": [],
     "publishedAt": "2026-12-01T16:34:58.000Z",
     "collectedAt": "2026-12-01T19:05:51.921Z"
+  },
+  "social-cfae68357725": {
+    "id": "social-cfae68357725",
+    "url": "https://x.com/TomPelissero/status/2127881272928419999",
+    "text": "Ten-time Pro Bowl LB Bobby Wagner is visiting the Lions today.",
+    "handle": "TomPelissero",
+    "author": "Tom Pelissero",
+    "label": "",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-01T21:43:24.000Z",
+    "collectedAt": "2026-12-01T22:40:51.435Z"
+  },
+  "social-b602caf5a659": {
+    "id": "social-b602caf5a659",
+    "url": "https://x.com/BenStandig/status/2127872282060001558",
+    "text": "I'm not gonna mention every available WR for Washington. I swear. In this case, would be more about the return game. McCaffrey and Antonio Williams handled punts. Duvernay returned punts and kicks throughout his career.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-01T21:07:40.000Z",
+    "collectedAt": "2026-12-01T22:40:51.435Z"
+  },
+  "social-dcfc12dc9f00": {
+    "id": "social-dcfc12dc9f00",
+    "url": "https://x.com/BenStandig/status/2127853516542599491",
+    "text": "It's conceivable Brandon Aiyuk paid $1.1M for a jersey number he might wear no more than 5-6 times.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-01T19:53:06.000Z",
+    "collectedAt": "2026-12-01T22:40:51.435Z"
+  },
+  "social-d6052f57185b": {
+    "id": "social-d6052f57185b",
+    "url": "https://x.com/pfrumors/status/2127882283919061256",
+    "text": "Bobby Wagner had intended to play a 15th season, but the future Hall of Famer has been out of the league since his latest Commanders deal expired. A #Lions team reeling at LB is now in play for the future Hall of Famer lions-hosting-bobby-wagner-on-visit",
+    "handle": "pfrumors",
+    "author": "Pro Football Rumors",
+    "label": "PFR",
+    "sourceKey": "@pfrumors",
+    "images": [],
+    "publishedAt": "2026-12-01T21:47:25.000Z",
+    "collectedAt": "2026-12-01T22:41:01.102Z"
   }
 }

@@ -718,31 +718,6 @@
     }
   },
   {
-    "slug": "darren-hall",
-    "name": "Darren Hall",
-    "jersey": "41",
-    "position": "S",
-    "espnId": "4261606",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "1"
-        },
-        {
-          "label": "SACK",
-          "value": "0"
-        },
-        {
-          "label": "INT",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "javontae-jean-baptiste",
     "name": "Javontae Jean-Baptiste",
     "jersey": "41",
