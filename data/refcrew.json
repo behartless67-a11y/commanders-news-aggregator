@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T02:07:16.163Z",
+  "fetchedAt": "2026-12-01T07:06:40.604Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -7207,6 +7207,22 @@
         "abbr": "NE",
         "flags": 5,
         "yards": 41
+      }
+    },
+    "401873094": {
+      "season": 2026,
+      "week": 12,
+      "date": "2026-12-01T01:15Z",
+      "referee": "Clete Blakeman",
+      "home": {
+        "abbr": "TB",
+        "flags": 9,
+        "yards": 50
+      },
+      "away": {
+        "abbr": "CAR",
+        "flags": 8,
+        "yards": 59
       }
     }
   }

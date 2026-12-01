@@ -1,16 +1,4 @@
 {
-  "commanders-youtube-77baa5a32443": {
-    "id": "commanders-youtube-77baa5a32443",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=TtlbR79lNXM",
-    "title": "The Player's Club I RB Bill Croskey-Merritt + Monday Night Football In The Bay",
-    "excerpt": "",
-    "publishedAt": "2026-10-17T04:05:06.000Z",
-    "collectedAt": "2026-10-17T08:05:35.378Z"
-  },
   "hogs-haven-48e3d5914c83": {
     "id": "hogs-haven-48e3d5914c83",
     "sourceId": "hogs-haven",
@@ -16834,5 +16822,41 @@
     "excerpt": "Rookie Antonio Williams could miss just a few weeks or the rest of the year, depending on the procedure, leaving Jayden Daniels without a key target in the middle of Washington's NFC East chase",
     "publishedAt": "2026-11-30T18:57:20.000Z",
     "collectedAt": "2026-12-01T01:05:34.604Z"
+  },
+  "hogs-haven-92369ef4daa1": {
+    "id": "hogs-haven-92369ef4daa1",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/458858/is-inexperienced-oc-david-blough-holding-commmanders-back-all-atwitter",
+    "title": "Is inexperienced OC David Blough holding Commmanders back? – All aTwitter",
+    "excerpt": "LANDOVER, MARYLAND - SEPTEMBER 27: David Blough of the Washington Commanders looks on during the second quarter against the Seattle Seahawks at Northwest Stadium on September 27, 2026 in Landover, Maryland. (Photo by Scott Taetsch/Getty Images) | Getty Images \n \n All aTwitter – 1 December 2026\n\n We follow Twitter so you don’t have to\n\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL, and sports in general,…",
+    "publishedAt": "2026-12-01T05:00:00.000Z",
+    "collectedAt": "2026-12-01T07:05:31.342Z"
+  },
+  "bullock-film-room-e15efe72cfb2": {
+    "id": "bullock-film-room-e15efe72cfb2",
+    "sourceId": "bullock-film-room",
+    "sourceName": "Bullock's Film Room",
+    "sourceHomepage": "https://markbullock.substack.com/",
+    "category": "team",
+    "url": "https://markbullock.substack.com/p/jayden-daniels-struggles-in-commanders",
+    "title": "Jayden Daniels struggles in Commanders win over Cardinals",
+    "excerpt": "The Washington Commanders crawled to victory over the Arizona Cardinals on Sunday. The defense created five turnovers and the special teams unit added one more to put the Commanders in a great position to dominate the game, but the offense struggled to find a consistent rhythm throughout the game. The run game averaged just 2.7 yards per carry and the passing game never really got going. After the game, quarterback Jayden Daniels said he was obviously happy to get the win, but was disappointed…",
+    "publishedAt": "2026-11-30T15:51:39.000Z",
+    "collectedAt": "2026-12-01T07:05:35.680Z"
+  },
+  "bullock-film-room-6737cc5149ba": {
+    "id": "bullock-film-room-6737cc5149ba",
+    "sourceId": "bullock-film-room",
+    "sourceName": "Bullock's Film Room",
+    "sourceHomepage": "https://markbullock.substack.com/",
+    "category": "team",
+    "url": "https://markbullock.substack.com/p/commanders-vs-cardinals-game-thread-d6f",
+    "title": "Commanders vs Cardinals Game Thread",
+    "excerpt": "It’s game day! The Commanders have a great opportunity today to stack a third win in a row and get back to a .500 record. They take on the 3-8 Cardinals in Arizona, which should be a very winnable game for them. But what we’ve seen from this Commanders team this year is that they play to the level of their opposition. That means they compete well against good teams, but they also play poorly against bad teams. Today is a great chance to prove they’ve broken that habit and have begun to turn the…",
+    "publishedAt": "2026-11-29T20:25:30.000Z",
+    "collectedAt": "2026-12-01T07:05:35.680Z"
   }
 }
