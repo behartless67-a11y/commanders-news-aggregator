@@ -7654,5 +7654,67 @@
     "images": [],
     "publishedAt": "2026-12-01T21:47:25.000Z",
     "collectedAt": "2026-12-01T22:41:01.102Z"
+  },
+  "social-d0a8318f1d15": {
+    "id": "social-d0a8318f1d15",
+    "url": "https://x.com/JPFinlayNBCS/status/2127919693855904083",
+    "text": "Going on now with the guys",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-02T00:16:04.000Z",
+    "collectedAt": "2026-12-02T03:05:37.800Z"
+  },
+  "social-35616d661c03": {
+    "id": "social-35616d661c03",
+    "url": "https://x.com/john_keim/status/2127921663777939473",
+    "text": "Quick SC4U video on getting Brandon Aiyuk ready and what they want to see 985/commanders-trying-get-brandon-aiyuk-ready?type=forYou&subType=verts&entity=Commanders&entityIcon=/i/teamlogos/nfl/500-dark/wsh.png",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-02T00:23:54.000Z",
+    "collectedAt": "2026-12-02T03:05:39.458Z"
+  },
+  "social-51014447d08a": {
+    "id": "social-51014447d08a",
+    "url": "https://x.com/john_keim/status/2127898180914491812",
+    "text": "At 7:30 PM ET with @10zJohnson@twitter.com talking Commanders 3 game win streak. @ESPNRichmond@twitter.com i=LTzCpNnR560ELiha",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-01T22:50:35.000Z",
+    "collectedAt": "2026-12-02T03:05:39.458Z"
+  },
+  "social-ecb0bc4a5943": {
+    "id": "social-ecb0bc4a5943",
+    "url": "https://x.com/BenStandig/status/2127900803885146482",
+    "text": "From the transaction report: ❇️ Bobby Wagner visited the Lions ❇️ WR Jauan Jennings cleared waivers ❇️ Bears released ex-Commander CB Isaac Yiadom one week after claiming him off waivers",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-01T23:01:00.000Z",
+    "collectedAt": "2026-12-02T03:05:40.749Z"
+  },
+  "social-3f2df78f2aa5": {
+    "id": "social-3f2df78f2aa5",
+    "url": "https://x.com/tashanreed/status/2127950755437183436",
+    "text": "The latest episode of The Tashan Reed Show is out now. Fox Sports NFL reporter @benyarthur@twitter.com joined us to discuss: - The #Commanders ' win over the Cardinals - What Brandon Aiyuk can add - The Commanders' matchup with the Titans tashan-reed-show-the-commanders-13f?r=1gwknd",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/714/324/697/891/571/original/88509b4152d362d2.jpg"
+    ],
+    "publishedAt": "2026-12-02T02:19:30.000Z",
+    "collectedAt": "2026-12-02T03:05:42.066Z"
   }
 }
