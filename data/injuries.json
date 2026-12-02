@@ -9,23 +9,16 @@
   {
     "name": "Amik Robertson",
     "position": "CB",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Ankle",
     "notes": null
   },
   {
     "name": "Antonio Williams",
     "position": "WR",
-    "status": "Questionable",
-    "bodyPart": "Knee",
-    "notes": null
-  },
-  {
-    "name": "Athan Kaliakmanis",
-    "position": "QB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
+    "status": "Doubtful",
+    "bodyPart": "Knee - Meniscus",
+    "notes": "Surgery"
   },
   {
     "name": "Daron Payne",
@@ -86,23 +79,9 @@
   {
     "name": "Luke McCaffrey",
     "position": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Neck",
     "notes": "Stinger"
-  },
-  {
-    "name": "Ricky Barber",
-    "position": "DT",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
-  },
-  {
-    "name": "Robert Henry Jr.",
-    "position": "RB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
   },
   {
     "name": "Terry McLaurin",
