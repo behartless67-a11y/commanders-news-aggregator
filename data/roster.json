@@ -70,11 +70,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "16"
+          "value": "17"
         },
         {
           "label": "YDS",
-          "value": "290"
+          "value": "308"
         },
         {
           "label": "TD",
@@ -122,15 +122,15 @@
       "fields": [
         {
           "label": "CAR",
-          "value": "80"
+          "value": "92"
         },
         {
           "label": "YDS",
-          "value": "293"
+          "value": "307"
         },
         {
           "label": "TD",
-          "value": "3"
+          "value": "5"
         }
       ]
     }
@@ -147,11 +147,11 @@
       "fields": [
         {
           "label": "CMP/ATT",
-          "value": "161/248"
+          "value": "182/278"
         },
         {
           "label": "YDS",
-          "value": "1,788"
+          "value": "1,948"
         },
         {
           "label": "TD",
@@ -159,7 +159,7 @@
         },
         {
           "label": "INT",
-          "value": "2"
+          "value": "3"
         }
       ]
     }
@@ -176,11 +176,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "40"
+          "value": "47"
         },
         {
           "label": "YDS",
-          "value": "431"
+          "value": "497"
         },
         {
           "label": "TD",
@@ -201,11 +201,11 @@
       "fields": [
         {
           "label": "CAR",
-          "value": "40"
+          "value": "46"
         },
         {
           "label": "YDS",
-          "value": "150"
+          "value": "180"
         },
         {
           "label": "TD",
@@ -393,11 +393,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "31"
+          "value": "35"
         },
         {
           "label": "YDS",
-          "value": "329"
+          "value": "357"
         },
         {
           "label": "TD",
@@ -470,11 +470,11 @@
       "fields": [
         {
           "label": "CAR",
-          "value": "65"
+          "value": "69"
         },
         {
           "label": "YDS",
-          "value": "275"
+          "value": "287"
         },
         {
           "label": "TD",
@@ -495,11 +495,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "37"
+          "value": "41"
         },
         {
           "label": "YDS",
-          "value": "448"
+          "value": "480"
         },
         {
           "label": "TD",
@@ -554,7 +554,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "20"
+          "value": "23"
         },
         {
           "label": "SACK",
@@ -579,7 +579,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "21"
+          "value": "22"
         },
         {
           "label": "SACK",
@@ -629,7 +629,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "12"
+          "value": "16"
         },
         {
           "label": "SACK",
@@ -654,7 +654,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "26"
+          "value": "29"
         },
         {
           "label": "SACK",
@@ -679,7 +679,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "40"
+          "value": "45"
         },
         {
           "label": "SACK",
@@ -687,7 +687,7 @@
         },
         {
           "label": "INT",
-          "value": "1"
+          "value": "2"
         }
       ]
     }
@@ -704,7 +704,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "34"
+          "value": "38"
         },
         {
           "label": "SACK",
@@ -712,7 +712,7 @@
         },
         {
           "label": "INT",
-          "value": "3"
+          "value": "4"
         }
       ]
     }
@@ -754,7 +754,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "10"
+          "value": "11"
         },
         {
           "label": "SACK",
@@ -779,7 +779,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "7"
+          "value": "8"
         },
         {
           "label": "SACK",
@@ -804,7 +804,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "67"
+          "value": "72"
         },
         {
           "label": "SACK",
@@ -829,7 +829,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "5"
+          "value": "6"
         },
         {
           "label": "SACK",
@@ -854,7 +854,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "46"
+          "value": "52"
         },
         {
           "label": "SACK",
@@ -929,7 +929,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "5"
+          "value": "9"
         },
         {
           "label": "SACK",
@@ -954,7 +954,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "10"
+          "value": "15"
         },
         {
           "label": "SACK",
@@ -979,11 +979,11 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "20"
+          "value": "24"
         },
         {
           "label": "SACK",
-          "value": "5"
+          "value": "6"
         },
         {
           "label": "INT",
@@ -1004,7 +1004,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "9"
+          "value": "10"
         },
         {
           "label": "SACK",
@@ -1029,7 +1029,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "69"
+          "value": "74"
         },
         {
           "label": "SACK",
@@ -1037,7 +1037,7 @@
         },
         {
           "label": "INT",
-          "value": "0"
+          "value": "2"
         }
       ]
     }
@@ -1079,7 +1079,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "21"
+          "value": "23"
         },
         {
           "label": "SACK",
@@ -1104,7 +1104,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "18"
+          "value": "20"
         },
         {
           "label": "SACK",
@@ -1129,7 +1129,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "85"
+          "value": "89"
         },
         {
           "label": "SACK",
@@ -1154,7 +1154,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "22"
+          "value": "25"
         },
         {
           "label": "SACK",
@@ -1179,7 +1179,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "7"
+          "value": "9"
         },
         {
           "label": "SACK",
@@ -1213,11 +1213,11 @@
       "fields": [
         {
           "label": "FG",
-          "value": "22-25"
+          "value": "24-28"
         },
         {
           "label": "XP",
-          "value": "16/19"
+          "value": "19/22"
         }
       ]
     }
@@ -1234,15 +1234,15 @@
       "fields": [
         {
           "label": "PUNTS",
-          "value": "44"
+          "value": "48"
         },
         {
           "label": "AVG",
-          "value": "48.1"
+          "value": "48.5"
         },
         {
           "label": "IN20",
-          "value": "15"
+          "value": "17"
         }
       ]
     }
@@ -1413,7 +1413,23 @@
     "position": "WR",
     "espnId": "4360438",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png",
-    "stats": null
+    "stats": {
+      "season": 2024,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "25"
+        },
+        {
+          "label": "YDS",
+          "value": "374"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
   },
   {
     "slug": "byron-cowart",
@@ -1635,7 +1651,23 @@
     "position": "CB",
     "espnId": "4258209",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4258209.png",
-    "stats": null
+    "stats": {
+      "season": 2023,
+      "fields": [
+        {
+          "label": "TCKL",
+          "value": "43"
+        },
+        {
+          "label": "SACK",
+          "value": "0"
+        },
+        {
+          "label": "INT",
+          "value": "1"
+        }
+      ]
+    }
   },
   {
     "slug": "jack-westover",
