@@ -5085,6 +5085,29 @@ ${footer(sources, generatedAt)}
             '<p class="admin-chart-caption">A new reader is a browser visiting for the first time. "Came back" means it visited again on a later day. Recent weeks keep climbing as those readers return. Counting started Nov 15, 2026.</p>';
         }())));
 
+        // First visits with no referrer that never moved a mouse, touched the
+        // screen or pressed a key (track.js sets them aside under its quiet: counters).
+        // Shown so the reader numbers above can be trusted, and so a wrong
+        // call would be visible: "turned out to be people" should stay close
+        // to the real new readers, and the country list should look like
+        // data centers, not like fans.
+        tiles.push(tile('Set aside as likely crawlers', (function () {
+          var q = data.quiet || {};
+          if (!q.total && !q.confirmed) {
+            return '<p class="page-intro" style="font-size:12.5px">Nothing set aside yet. Counting started Dec 2, 2026.</p>';
+          }
+          var places = (q.countries || []).slice(0, 6);
+          return '<ul class="admin-path-list">' +
+            '<li><span class="admin-path-label">Quiet first visits, not counted</span> <strong>' + (q.total || 0) + '</strong></li>' +
+            '<li><span class="admin-path-label">Of those, today</span> <strong>' + (q.today || 0) + '</strong></li>' +
+            '<li><span class="admin-path-label">New visitors who turned out to be people</span> <strong>' + (q.confirmed || 0) + '</strong></li>' +
+            places.map(function (p) {
+              return '<li><span class="admin-path-label">Quiet visits from ' + esc(p.country) + '</span> <strong>' + p.count + '</strong></li>';
+            }).join('') +
+            '</ul>' +
+            '<p class="admin-chart-caption">A brand-new visitor with no referrer is only counted once they move the mouse, touch the screen or press a key. Crawlers load a page and leave without doing any of that. It works the same in every country. Counting started Dec 2, 2026.</p>';
+        }())));
+
         tiles.push(tile('Last 14 days', barRow(data.days, function (d) {
           return d.date + ': ' + d.count + ' view' + (d.count === 1 ? '' : 's') + ', ' + d.uniques + ' unique';
         }, function (d) { return dayLabel(d.date); }) +

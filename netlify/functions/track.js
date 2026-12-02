@@ -14,7 +14,8 @@ import { isAuthorized } from './_auth.js';
  *
  * Two event shapes share this one endpoint rather than two separate
  * functions, distinguished by `type`:
- *   - a pageview (default, `type` omitted) — { path, referrer, sid, returning, viewportWidth }
+ *   - a pageview (default, `type` omitted) — { path, referrer, sid, returning, viewportWidth },
+ *     plus `webdriver` and `alive` (see the `quiet:` counters in the handler)
  *   - an outbound click (`type: 'outbound'`) — { sourceId }
  * A single endpoint keeps the beacon wiring in site.js to one URL and lets
  * both share the underlying bump() helper and store.
@@ -37,6 +38,13 @@ const MAX_LEN = 200;
  * growing without bound.
  */
 const RECENT_MAX = 200;
+
+/**
+ * The same kind of feed for visits that were set aside as likely crawlers
+ * (see `quiet:` in the handler). Shorter, because it only has to show who
+ * is being set aside and from where, so a wrong call can be spotted.
+ */
+const QUIET_RECENT_MAX = 100;
 
 /**
  * Recognizable referring sites get a friendly label instead of their raw
@@ -377,6 +385,61 @@ export default async (req, context) => {
   const day = now.toISOString().slice(0, 10);
   const month = day.slice(0, 7);
 
+  const bucket = viaBucket(body.via) || referrerBucket(
+    typeof body.referrer === 'string' ? body.referrer.slice(0, MAX_LEN) : '',
+    req.headers.get('host'),
+  );
+  const { browser, os } = parseUserAgent(req.headers.get('user-agent'));
+  const device = deviceBucket(body.viewportWidth);
+  // Where the request came from, as Netlify resolved it. The long note on
+  // what is and isn't kept sits further down, where the counters are bumped.
+  const geo = context?.geo;
+  const done = (payload) => new Response(JSON.stringify(payload), {
+    status: 200,
+    headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
+  });
+
+  // A browser being driven by a script says so (navigator.webdriver), and
+  // site.js passes that along. Same treatment as a crawler that names itself
+  // in its User-Agent: its own bot counter, and no reader numbers.
+  if (body.webdriver === true) {
+    await bump(`bot:${encodeURIComponent('Automated browser')}`);
+    return done({ country: null, milestone: null });
+  }
+
+  // Crawlers that pose as ordinary browsers get past botFamily(). In late
+  // Nov 2026 about seven a day came from Singapore and China: always a first
+  // visit, never a referrer, one page each, a different "device" every time.
+  // Blocking by country would also turn away a real fan there, so the test is
+  // behavior, not place. A first visit with no referrer and no tag is set
+  // aside under `quiet:` until the page reports a sign of life (a mouse move,
+  // a touch, a key press; see the beacon in site.js). Then the page sends the
+  // same view again with `alive`, and it is counted in full below. Returning
+  // readers and anyone who followed a link are counted right away, as before.
+  // The country still goes back, so a real reader abroad gets their hello
+  // without having to prove anything first.
+  const firstDirect = !body.returning && bucket === 'Direct / no referrer';
+  if (firstDirect && body.alive !== true) {
+    const quietRecent = (await store.get('quiet:recent', { type: 'json' }).catch(() => null)) || [];
+    quietRecent.unshift({
+      at: now.toISOString(),
+      path,
+      country: geo?.country?.name || null,
+      state: geo?.subdivision?.name || null,
+      device,
+      browser,
+      os,
+    });
+    const quietTasks = [
+      bump('quiet:total'),
+      bump(`quiet:day:${day}`),
+      store.setJSON('quiet:recent', quietRecent.slice(0, QUIET_RECENT_MAX)),
+    ];
+    if (geo?.country?.name) quietTasks.push(bump(`quiet:country:${encodeURIComponent(geo.country.name)}`));
+    await Promise.all(quietTasks);
+    return done({ country: geo?.country?.code || null, milestone: null, cohort: null, pending: true });
+  }
+
   const tasks = [
     bump('total'),
     bump(`day:${day}`),
@@ -387,16 +450,14 @@ export default async (req, context) => {
     bump(`month:${month}`),
   ];
 
-  const bucket = viaBucket(body.via) || referrerBucket(
-    typeof body.referrer === 'string' ? body.referrer.slice(0, MAX_LEN) : '',
-    req.headers.get('host'),
-  );
+  // A set-aside first visit that turned out to be a person. Counted so the
+  // admin page can show how many of the quiet ones were real.
+  if (firstDirect) tasks.push(bump('quiet:confirmed'));
+
   if (bucket) tasks.push(bump(`ref:${encodeURIComponent(bucket)}`));
 
-  const { browser, os } = parseUserAgent(req.headers.get('user-agent'));
   tasks.push(bump(`browser:${browser}`), bump(`os:${os}`));
 
-  const device = deviceBucket(body.viewportWidth);
   if (device) tasks.push(bump(`device:${device}`));
 
   tasks.push(bump(`lang:${languageBucket(req.headers.get('accept-language'))}`));
@@ -417,7 +478,6 @@ export default async (req, context) => {
   // collide) and geo itself is skipped entirely when Netlify doesn't supply
   // it (some local/CI requests won't have it), rather than bumping a
   // misleading "Unknown".
-  const geo = context?.geo;
   if (geo?.country?.name) {
     tasks.push(bump(`country:${encodeURIComponent(geo.country.name)}`));
     if (geo.subdivision?.name) {

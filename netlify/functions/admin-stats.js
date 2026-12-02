@@ -104,6 +104,10 @@ export default async (req) => {
     topCountries,
     topStates,
     recent,
+    quietTotal,
+    quietToday,
+    quietConfirmed,
+    quietCountries,
   ] = await Promise.all([
     cohortRows().catch(() => []),
     text('total'),
@@ -131,6 +135,13 @@ export default async (req) => {
       .then((v) => (Array.isArray(v) ? v.slice(0, 60) : []))
       .then((v) => v.map((r) => (REF_ALIASES[r.referrer] ? { ...r, referrer: REF_ALIASES[r.referrer] } : r)))
       .catch(() => []),
+    // First visits with no referrer that never showed a sign of life: the
+    // shape crawlers take. track.js keeps them out of every reader number
+    // and counts them here instead (see `quiet:` there).
+    text('quiet:total'),
+    text(`quiet:day:${dayDates[DAY_WINDOW - 1]}`),
+    text('quiet:confirmed'),
+    topN('quiet:country:', 'country').catch(() => []),
   ]);
 
   // Chart keeps its original 14-day shape; only the comparison below uses
@@ -171,6 +182,7 @@ export default async (req) => {
       topCountries,
       topStates,
       recent,
+      quiet: { total: quietTotal, today: quietToday, confirmed: quietConfirmed, countries: quietCountries },
     }),
     { headers: { 'Content-Type': 'application/json' } },
   );

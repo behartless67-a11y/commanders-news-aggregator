@@ -818,39 +818,95 @@
 
   var isOwner = document.cookie.split(';').some(function (c) { return c.trim() === 'bw_owner=1'; });
   var visitor = isOwner ? null : visitorState();
+  /**
+   * The pageview beacon. `alive` is false on the first send. A brand-new
+   * visitor with no referrer is the shape crawlers take, so track.js sets
+   * that view aside and answers `pending`. The same view goes again, with
+   * `alive`, the first time this page sees something a person does (see
+   * SIGNS_OF_LIFE below), and only then is it counted. Everyone else is
+   * counted on the first send, as before.
+   */
+  function sendView(alive) {
+    return fetch('/.netlify/functions/track', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      // The second send often fires on the tap that leaves the page, so it
+      // has to be allowed to outlive it.
+      keepalive: alive,
+      body: JSON.stringify({
+        path: window.location.pathname,
+        referrer: document.referrer,
+        via: landingVia,
+        sid: sessionId(),
+        returning: visitor.returning,
+        firstVisit: visitor.firstVisit,
+        cameBackFrom: visitor.cameBackFrom,
+        // A bare number, bucketed server-side (see deviceBucket() in
+        // track.js) rather than a label chosen here — one thing this client
+        // doesn't have to decide, and one fewer arbitrary string that could
+        // reach the server.
+        viewportWidth: window.innerWidth,
+        // True in a browser that a script is driving. Those are tallied
+        // with the other bots.
+        webdriver: navigator.webdriver === true,
+        alive: alive,
+      }),
+    }).then(function (r) { return r.status === 200 ? r.json() : null; });
+  }
+
+  function afterCounted(d) {
+    if (d && d.milestone) celebrateMilestone(d.milestone, false, d.country);
+    // The week this browser first showed up, as track.js counted it. Saved
+    // so a visit on a later day can say which week came back.
+    if (d && d.cohort && visitor.firstVisit) {
+      try { localStorage.setItem('bw_cohort', d.cohort); } catch (e) {}
+    }
+  }
+
+  // Things a person does and a page-loading crawler doesn't. Scrolling is
+  // left out on purpose: scripts scroll pages to load lazy images.
+  var SIGNS_OF_LIFE = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel', 'click'];
+
   if (isOwner) {
     // Ben's own browser (bw_owner, set by the admin page): don't count it.
     // track.js checks too, since this is only the cheap early exit.
-  } else
-  fetch('/.netlify/functions/track', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      path: window.location.pathname,
-      referrer: document.referrer,
-      via: landingVia,
-      sid: sessionId(),
-      returning: visitor.returning,
-      firstVisit: visitor.firstVisit,
-      cameBackFrom: visitor.cameBackFrom,
-      // A bare number, bucketed server-side (see deviceBucket() in
-      // track.js) rather than a label chosen here — one thing this client
-      // doesn't have to decide, and one fewer arbitrary string that could
-      // reach the server.
-      viewportWidth: window.innerWidth,
-    }),
-  })
-    .then(function (r) { return r.status === 200 ? r.json() : null; })
-    .then(function (d) {
-      if (d && !forcedCountry) sayHelloAbroad(d.country);
-      if (d && d.milestone) celebrateMilestone(d.milestone, false, d.country);
-      // The week this browser first showed up, as track.js counted it. Saved
-      // so a visit on a later day can say which week came back.
-      if (d && d.cohort && visitor.firstVisit) {
-        try { localStorage.setItem('bw_cohort', d.cohort); } catch (e) {}
-      }
-    })
-    .catch(function () {});
+  } else (function () {
+    var seenLife = false;   // a person has done something on this page
+    var waiting = false;    // track.js said `pending` and is waiting on us
+    var confirmed = false;  // the `alive` send has gone out
+    function stopListening() {
+      SIGNS_OF_LIFE.forEach(function (type) { window.removeEventListener(type, onLife, true); });
+    }
+    function confirmView() {
+      if (confirmed) return;
+      confirmed = true;
+      stopListening();
+      sendView(true).then(afterCounted).catch(function () {});
+    }
+    function onLife(e) {
+      // Events a script dispatches by hand are not trusted, and don't count.
+      if (e && e.isTrusted === false) return;
+      seenLife = true;
+      if (waiting) confirmView();
+    }
+    // Listening starts before the answer comes back, so a reader who is
+    // already scrolling when it arrives is counted straight away.
+    SIGNS_OF_LIFE.forEach(function (type) {
+      window.addEventListener(type, onLife, { capture: true, passive: true });
+    });
+    sendView(false)
+      .then(function (d) {
+        if (d && !forcedCountry) sayHelloAbroad(d.country);
+        if (d && d.pending) {
+          waiting = true;
+          if (seenLife) confirmView();
+          return;
+        }
+        stopListening();
+        afterCounted(d);
+      })
+      .catch(function () { stopListening(); });
+  })();
 
   /**
    * A second, separate beacon for outbound clicks — river cards mark their
