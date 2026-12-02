@@ -14,11 +14,25 @@
     "notes": null
   },
   {
+    "name": "Andrew Wylie",
+    "position": "G",
+    "status": "Questionable",
+    "bodyPart": "Hip",
+    "notes": null
+  },
+  {
     "name": "Antonio Williams",
     "position": "WR",
-    "status": "Doubtful",
+    "status": "Out",
     "bodyPart": "Knee - Meniscus",
     "notes": "Surgery"
+  },
+  {
+    "name": "Austin Ekeler",
+    "position": "RB",
+    "status": "Questionable",
+    "bodyPart": "Knee",
+    "notes": null
   },
   {
     "name": "Daron Payne",
@@ -77,11 +91,32 @@
     "notes": "Surgery"
   },
   {
+    "name": "Lucas Patrick",
+    "position": "G",
+    "status": "Questionable",
+    "bodyPart": "Back",
+    "notes": null
+  },
+  {
     "name": "Luke McCaffrey",
     "position": "WR",
     "status": "Questionable",
     "bodyPart": "Neck",
     "notes": "Stinger"
+  },
+  {
+    "name": "Odafe Oweh",
+    "position": "LB",
+    "status": "Questionable",
+    "bodyPart": "Hip",
+    "notes": null
+  },
+  {
+    "name": "Sam Cosmi",
+    "position": "OL",
+    "status": "Questionable",
+    "bodyPart": "Knee",
+    "notes": null
   },
   {
     "name": "Terry McLaurin",

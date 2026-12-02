@@ -59,6 +59,31 @@
     }
   },
   {
+    "slug": "dyami-brown",
+    "name": "Dyami Brown",
+    "jersey": "6",
+    "position": "WR",
+    "espnId": "4361577",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361577.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "9"
+        },
+        {
+          "label": "YDS",
+          "value": "94"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
     "slug": "treylon-burks",
     "name": "Treylon Burks",
     "jersey": "13",
@@ -1243,31 +1268,6 @@
         {
           "label": "IN20",
           "value": "17"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "dyami-brown",
-    "name": "Dyami Brown",
-    "jersey": "6",
-    "position": "WR",
-    "espnId": "4361577",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361577.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "9"
-        },
-        {
-          "label": "YDS",
-          "value": "94"
-        },
-        {
-          "label": "TD",
-          "value": "0"
         }
       ]
     }
