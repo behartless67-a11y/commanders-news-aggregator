@@ -328,6 +328,15 @@
     }
   },
   {
+    "slug": "billy-kilmer",
+    "name": "Billy Kilmer",
+    "jersey": "17",
+    "position": "RB",
+    "espnId": "2548591",
+    "photo": null,
+    "stats": null
+  },
+  {
     "slug": "jaylin-lane",
     "name": "Jaylin Lane",
     "jersey": "83",
