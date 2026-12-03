@@ -8002,5 +8002,55 @@
     "images": [],
     "publishedAt": "2026-12-03T04:13:19.000Z",
     "collectedAt": "2026-12-03T09:05:43.856Z"
+  },
+  "social-c47eebdc56da": {
+    "id": "social-c47eebdc56da",
+    "url": "https://x.com/Commanders/status/2128496980150374725",
+    "text": "rumor has it he's still chewing a piece of gum 🤣 @TreyAmos01@twitter.com | @NWFCU@twitter.com",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-03T14:30:00.000Z",
+    "collectedAt": "2026-12-03T15:05:41.307Z"
+  },
+  "social-45a8081bec58": {
+    "id": "social-45a8081bec58",
+    "url": "https://x.com/john_keim/status/2128472676498854394",
+    "text": "On video with the midweek report. On Brandon Aiyuk; Jayden Daniels; slow starts and more. @ESPNRichmond@twitter.com",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-03T12:53:25.000Z",
+    "collectedAt": "2026-12-03T15:05:45.369Z"
+  },
+  "social-ad3580adca64": {
+    "id": "social-ad3580adca64",
+    "url": "https://x.com/john_keim/status/2128472125925154908",
+    "text": "Quick SC4U on slow starts. Daniels first quarter QBR compared to his 4th. Big difference. 254/commanders-hope-get-daniels-going-early?type=forYou&subType=verts&entity=Commanders&entityIcon=/i/teamlogos/nfl/500-dark/wsh.png",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-03T12:51:14.000Z",
+    "collectedAt": "2026-12-03T15:05:45.369Z"
+  },
+  "social-adfb438e84e0": {
+    "id": "social-adfb438e84e0",
+    "url": "https://x.com/BenStandig/status/2128474594382114819",
+    "text": "This isn't the weather forecast I requested for Nashville.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/722/507/606/145/669/original/dd29d11557fb6ac4.jpg"
+    ],
+    "publishedAt": "2026-12-03T13:01:03.000Z",
+    "collectedAt": "2026-12-03T15:05:46.339Z"
   }
 }

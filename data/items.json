@@ -1,196 +1,4 @@
 {
-  "athletic-commanders-ef9887f9c584": {
-    "id": "athletic-commanders-ef9887f9c584",
-    "sourceId": "athletic-commanders",
-    "sourceName": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7702260/2026/10/19/commanders-prime-time-record-monday-night-football",
-    "title": "The Commanders are on the brink. They're also in primetime. Get the popcorn",
-    "excerpt": "Washington, which has a tumultuous relationship with primetime football, is scheduled for four such games in the next six weeks.",
-    "publishedAt": "2026-10-19T10:00:02.000Z",
-    "collectedAt": "2026-10-19T10:05:35.616Z"
-  },
-  "riggos-rag-27c5ba6c52e5": {
-    "id": "riggos-rag-27c5ba6c52e5",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/stefon-diggs-playing-today-49ers-latest-updates-washington-commanders-wr-week-6",
-    "title": "Is Stefon Diggs playing today vs. 49ers? Latest updates for Commanders WR in Week 6",
-    "excerpt": "The Washington Commanders could have All-Pro wide receiver Stefon Diggs back for their Monday Night Football game against the San Francisco 49ers.",
-    "publishedAt": "2026-10-19T11:30:00.000Z",
-    "collectedAt": "2026-10-19T12:05:33.006Z"
-  },
-  "riggos-rag-8811c0425cf3": {
-    "id": "riggos-rag-8811c0425cf3",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/7-washington-commanders-hot-seat-san-francisco-49ers-monday-night-football",
-    "title": "7 Commanders on the hot seat against the 49ers on Monday Night Football",
-    "excerpt": "Which Washington Commanders are under pressure to deliver during their Week 6 game against the San Francisco 49ers?",
-    "publishedAt": "2026-10-19T10:29:42.000Z",
-    "collectedAt": "2026-10-19T12:05:33.006Z"
-  },
-  "pft-ba1fe3c44b02": {
-    "id": "pft-ba1fe3c44b02",
-    "sourceId": "pft",
-    "sourceName": "Pro Football Talk",
-    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
-    "category": "league",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-commanders-lose-nfc-east-will-be-first-division-with-zero-wins-in-back-to-back-weeks-since-merger",
-    "title": "If Commanders lose, NFC East will be first division with zero wins in back-to-back weeks since merger",
-    "excerpt": "Thanks to another rough Sunday around the NFC East, the Commanders could make some history on Monday night. \n Josh Dubow of the Associated Press points out that a Commanders loss to the 49ers at Levi's Stadium would make the NFC East the first division since the merger to win zero games over back-to-back weeks despite having all of its teams in action. \n The Eagles and Cowboys are both 0-2 over the last two weeks while the Giants followed up their Week Five tie with the Commanders by losing to…",
-    "publishedAt": "2026-10-19T12:02:01.000Z",
-    "collectedAt": "2026-10-19T12:05:38.842Z"
-  },
-  "cbs-nfl-5a75dfc2b4ce": {
-    "id": "cbs-nfl-5a75dfc2b4ce",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/nfl/news/49ers-vs-commanders-where-to-watch-tv-channel-odds-prediction",
-    "title": "49ers vs. Commanders how to watch: 'Monday Night Football' time, channel, odds and prediction",
-    "excerpt": "San Francisco can improve to 6-0 and strengthen its NFC West lead, while Washington enters Levi's Stadium looking to pull off a sizable road upset",
-    "publishedAt": "2026-10-19T11:31:45.000Z",
-    "collectedAt": "2026-10-19T12:05:38.912Z"
-  },
-  "yahoo-nfl-4277472822a1": {
-    "id": "yahoo-nfl-4277472822a1",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/watch-commanders-vs-49ers-tv-120000491.html",
-    "title": "How to watch Commanders vs 49ers: TV, radio, streaming, injury report",
-    "excerpt": "LANDOVER, MARYLAND - DECEMBER 31: Terry McLaurin #17 of the Washington Commanders catches a touchdown against Ambry Thomas #20 of the San Francisco 49ers at FedExField on December 31, 2023 in Landover, Maryland. (Photo by G Fiume/Getty Images) | Getty Images The Washington Commanders are on the road for Week 6 with a bye to follow in Week 7. They are traveling to the west coast to take on the San Francisco 49ers on Monday Night Football. A big game in primetime with a lot of implications for…",
-    "publishedAt": "2026-10-19T12:00:00.000Z",
-    "collectedAt": "2026-10-19T12:05:39.289Z"
-  },
-  "yahoo-nfl-995d1a139ca9": {
-    "id": "yahoo-nfl-995d1a139ca9",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/article/washington-commanders-vs-san-francisco-49ers-how-to-watch-monday-night-football-start-time-where-to-stream-free-and-more-102500727.html",
-    "title": "Washington Commanders vs. San Francisco 49ers: How to watch Monday Night Football, start time, where to stream free and more",
-    "excerpt": "This week on Monday Night Football, the Washington Commanders will face off against the San Francisco 49ers. The Commanders are 1-3-1, while the 49ers are undefeated so far this season. Unsurprisingly, tonight's MNF odds favor San Francisco. The Commanders vs. 49ers game will air on ESPN and ABC at 8:15 p.m. ET. Here's how to watch without cable.\n How to watch the Washington Commanders vs. San Francisco 49ers game\n \n \n \n Date: Monday, Oct. 19\n Time: 8:15 p.m. ET/5:15 p.m. PT\n TV channels: ESPN…",
-    "publishedAt": "2026-10-19T10:25:00.000Z",
-    "collectedAt": "2026-10-19T12:05:39.289Z"
-  },
-  "hogs-haven-6e1756a4c657": {
-    "id": "hogs-haven-6e1756a4c657",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-news/449836/commanders-news-links-dan-quinn-hot-seat-49ers-rachaad-white-daily-slop",
-    "title": "Commanders News: Is Dan Quinn’s job (really) in jeopardy?",
-    "excerpt": "The Daily Slop\n\n Editor’s note: Each day, Hogs Haven compiles a collection of articles, podcasts & tweets from around the web to keep you in touch with the Commanders, the NFC East, the NFL and sports in general, with a sprinkling of other stuff. Enjoy! \n\n Commanders links \n\n Articles\n\n ESP N\n\n Is Commanders coach Dan Quinn’s job in jeopardy after tie with Giants? \n\n Washington Commanders coach Dan Quinn sat at a table deep inside Northwest Stadium, trying to make sense of a moment that made…",
-    "publishedAt": "2026-10-19T13:01:10.000Z",
-    "collectedAt": "2026-10-19T14:05:32.149Z"
-  },
-  "riggos-rag-b7f1941f1e98": {
-    "id": "riggos-rag-b7f1941f1e98",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/saints-seeing-washington-commanders-never-discovered-about-chase-young",
-    "title": "Saints are seeing what Commanders never discovered about Chase Young",
-    "excerpt": "Former Washington Commanders draft pick Chase Young is finally thriving with the New Orleans Saints.",
-    "publishedAt": "2026-10-19T13:00:03.000Z",
-    "collectedAt": "2026-10-19T14:05:33.579Z"
-  },
-  "cbs-nfl-3e5f6ffb90a4": {
-    "id": "cbs-nfl-3e5f6ffb90a4",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/betting/news/49ers-vs-commanders-odds-picks-player-props-experts-best-bets-for-nfl-week-6-monday-night-football",
-    "title": "49ers vs. Commanders odds, picks, player props: Expert's best bets for NFL Week 6 Monday Night Football",
-    "excerpt": "Taking Washington with the points against undefeated San Francisco, plus prime-time props for Brock Purdy and George Kittle",
-    "publishedAt": "2026-10-19T13:26:10.000Z",
-    "collectedAt": "2026-10-19T14:05:40.483Z"
-  },
-  "cbs-nfl-e3a7680b99fb": {
-    "id": "cbs-nfl-e3a7680b99fb",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/nfl/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-49ers-vs-commanders-monday-night-football",
-    "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for 49ers vs. Commanders, Monday Night Football",
-    "excerpt": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Commanders vs. 49ers on Monday Night Football",
-    "publishedAt": "2026-10-19T13:15:24.000Z",
-    "collectedAt": "2026-10-19T14:05:40.483Z"
-  },
-  "cbs-nfl-4abe7c3b3f8f": {
-    "id": "cbs-nfl-4abe7c3b3f8f",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/nfl/news/use-draftkings-promo-code-to-get-200-in-bonus-bets-free-nba-league-pass-49ers-vs-commanders-mnf",
-    "title": "Use DraftKings promo code to get $200 in bonus bets, free NBA League Pass for 49ers vs. Commanders, MNF",
-    "excerpt": "DraftKings offers $200 in bonus bets and three free months of NBA League Pass after your first $5 wager for Commanders vs. 49ers on Monday Night Football",
-    "publishedAt": "2026-10-19T13:12:12.000Z",
-    "collectedAt": "2026-10-19T14:05:40.483Z"
-  },
-  "cbs-nfl-f22d540cf664": {
-    "id": "cbs-nfl-f22d540cf664",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/betting/news/nfl-betting-promos-49ers-commanders-claim-over-3000-in-bonuses-from-top-online-betting-apps-sportsbooks",
-    "title": "NFL betting promos, 49ers-Commanders: Claim over $3,000 in bonuses from top online betting apps, sportsbooks",
-    "excerpt": "Top Week 6 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-    "publishedAt": "2026-10-19T12:54:32.000Z",
-    "collectedAt": "2026-10-19T14:05:40.483Z"
-  },
-  "yahoo-nfl-0d71161af573": {
-    "id": "yahoo-nfl-0d71161af573",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/dan-quinn-job-really-jeopardy-130110115.html",
-    "title": "Is Dan Quinn’s job (really) in jeopardy vs. 49ers? - Commanders links",
-    "excerpt": "The Daily Slop\n Editor’s note: Each day, Hogs Haven compiles a collection of articles, podcasts & tweets from around the web to keep you in touch with the Commanders, the NFC East, the NFL and sports in general, with a sprinkling of other stuff. Enjoy! \n Commanders links \n Articles\n ESP N\n Is Commanders coach Dan Quinn’s job in jeopardy after tie with Giants? \n Washington Commanders coach Dan Quinn sat at a table deep inside Northwest Stadium, trying to make sense of a moment that made none. A…",
-    "publishedAt": "2026-10-19T13:01:10.000Z",
-    "collectedAt": "2026-10-19T14:05:40.930Z"
-  },
-  "yahoo-nfl-1ab8221af37a": {
-    "id": "yahoo-nfl-1ab8221af37a",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/49ers-vs-commanders-watch-game-123000834.html",
-    "title": "49ers vs. Commanders: How to watch, game time, and betting odds",
-    "excerpt": "LANDOVER, MARYLAND - DECEMBER 31: Brock Purdy #13 of the San Francisco 49ers calls a play against the Washington Commanders at FedExField on December 31, 2023 in Landover, Maryland. (Photo by G Fiume/Getty Images) | Getty Images The San Francisco 49ers finish off Week 6 with a primetime appearance on Monday Night Football, hosting the Washington Commanders. Sunday games created a massive opportunity for the 49ers when the Los Angeles Rams lost to the Arizona Cardinals. The Seattle Seahawks lost…",
-    "publishedAt": "2026-10-19T12:30:00.000Z",
-    "collectedAt": "2026-10-19T14:05:40.930Z"
-  },
-  "hogs-haven-c5c63814f979": {
-    "id": "hogs-haven-c5c63814f979",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-news/449852/commanders-gm-adam-peters-dan-quinn-nfc-east-trade-deadline-interview",
-    "title": "Commanders GM Adam Peters talks Dan Quinn, NFC East, trade deadline",
-    "excerpt": "Commanders general manager Adam Peters held his weekly interview with the Sports Junkies on 106.7-FM The Fan a few days later than normal, considering some travel conflicts and the later Monday night start to Washington’s Week 6 contest against the San Francisco 49ers. \n\n So, hopefullly, this was the last Commanders interview focused on what happened against the New York Giants . Fan fatigue has set in — we’ve heard you in the comments — and now all bases have been covered. Peters was largely…",
-    "publishedAt": "2026-10-19T14:43:25.000Z",
-    "collectedAt": "2026-10-19T16:05:32.885Z"
-  },
   "riggos-rag-8bed66309bb3": {
     "id": "riggos-rag-8bed66309bb3",
     "sourceId": "riggos-rag",
@@ -202,42 +10,6 @@
     "excerpt": "Former Washington Commanders wide receiver Jahan Dotson is enjoying a new lease of life with the Atlanta Falcons.",
     "publishedAt": "2026-10-19T16:00:03.000Z",
     "collectedAt": "2026-10-19T16:05:33.448Z"
-  },
-  "riggos-rag-1176177d34a0": {
-    "id": "riggos-rag-1176177d34a0",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/4-bold-washington-commanders-predictions-prime-time-showdown-49ers",
-    "title": "4 bold Commanders predictions for prime-time showdown against the 49ers",
-    "excerpt": "Bold predictions for the Washington Commanders during their Week 6 game against the San Francisco 49ers on Monday Night Football.",
-    "publishedAt": "2026-10-19T14:30:00.000Z",
-    "collectedAt": "2026-10-19T16:05:33.448Z"
-  },
-  "cbs-nfl-10068857de0f": {
-    "id": "cbs-nfl-10068857de0f",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-350-bonus-bets-commanders-49ers-monday-night-football",
-    "title": "Use FanDuel promo code to get $350 in bonus bets by targeting Commanders-49ers on Monday Night Football",
-    "excerpt": "Sign up and bet with the latest FanDuel promo code on Monday to get your bonus bets",
-    "publishedAt": "2026-10-19T14:20:04.000Z",
-    "collectedAt": "2026-10-19T16:05:40.119Z"
-  },
-  "cbs-nfl-7307faed8982": {
-    "id": "cbs-nfl-7307faed8982",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/betting/news/49ers-vs-commanders-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets",
-    "title": "49ers vs. Commanders odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
-    "excerpt": "Best bets and betting preview for Commanders vs. 49ers on Monday Night Football",
-    "publishedAt": "2026-10-19T13:36:10.000Z",
-    "collectedAt": "2026-10-19T16:05:40.119Z"
   },
   "yahoo-nfl-22e1bc7f39a3": {
     "id": "yahoo-nfl-22e1bc7f39a3",
@@ -513,18 +285,6 @@
     "title": "3 keys to a 49ers win over the Commanders: Can Raheem Morris contain Jayden Daniels?",
     "excerpt": "SEATTLE, WASHINGTON - OCTOBER 11: Brock Purdy #13 of the San Francisco 49ers in action during the game against the Seattle Seahawks at Lumen Field on October 11, 2026 in Seattle, Washington. (Photo by Alika Jenner/Getty Images) | Getty Images The San Francisco 49ers have a chance to go 6-0 on Monday night when they host the Washington Commanders at Levi’s Stadium in primetime. Heading into the game, the 49ers are 7.5-point favorites on a hefty 51.5 point total.\n San Francisco has been on a…",
     "publishedAt": "2026-10-19T21:13:05.000Z",
-    "collectedAt": "2026-10-19T22:05:39.660Z"
-  },
-  "yahoo-nfl-4836040c00da": {
-    "id": "yahoo-nfl-4836040c00da",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/article/washington-commanders-vs-san-francisco-49ers-how-to-watch-monday-night-football-tonight-start-time-where-to-stream-free-and-more-204800730.html",
-    "title": "Washington Commanders vs. San Francisco 49ers: How to watch Monday Night Football tonight, start time, where to stream free and more",
-    "excerpt": "This week on Monday Night Football, the Washington Commanders will face off against the San Francisco 49ers. The Commanders are 1-3-1, while the 49ers are undefeated so far this season. Unsurprisingly, tonight's MNF odds favor San Francisco. The Commanders vs. 49ers game will air on ESPN and ABC at 8:15 p.m. ET. Here's how to watch without cable.\n How to watch the Washington Commanders vs. San Francisco 49ers game\n \n \n \n Date: Monday, Oct. 19\n Time: 8:15 p.m. ET/5:15 p.m. PT\n TV channels: ESPN…",
-    "publishedAt": "2026-10-19T10:25:00.000Z",
     "collectedAt": "2026-10-19T22:05:39.660Z"
   },
   "yahoo-nfl-cfa9709838d6": {
@@ -1367,18 +1127,6 @@
     "publishedAt": "2026-10-20T12:53:40.000Z",
     "collectedAt": "2026-10-20T16:05:49.506Z"
   },
-  "yahoo-nfl-47e4aba97298": {
-    "id": "yahoo-nfl-47e4aba97298",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-6-142829593.html",
-    "title": "NFL news, live updates: Terry McLaurin suffers potential season-ending knee injury on MNF; Eagles QB Jalen Hurts reportedly out for season with blood clots in lungs",
-    "excerpt": "Week 6 of the NFL season is a wrap … and unfortunately, Monday night's showdown between the Washington Commanders and San Francisco 49ers wasn't without its bumps and bruises. Commanders receiver Terry McLaurin was carted off with what turned out to be a season-ending knee injury , while 49ers Pro Bowl wideout Mike Evans exited with Achilles soreness.\n But before that, Monday morning brought some unexpected news, as the Colts announced they fired GM Chris Ballard, who's been in the role since…",
-    "publishedAt": "2026-10-19T12:04:00.000Z",
-    "collectedAt": "2026-10-20T16:05:50.180Z"
-  },
   "yahoo-nfl-b3e2b7495e64": {
     "id": "yahoo-nfl-b3e2b7495e64",
     "sourceId": "yahoo-nfl",
@@ -1858,18 +1606,6 @@
     "excerpt": "Washington Commanders wide receiver Terry McLaurin deserved better than the heartbreaking goodbye fans now fear.",
     "publishedAt": "2026-10-21T14:30:00.000Z",
     "collectedAt": "2026-10-21T16:05:36.571Z"
-  },
-  "yahoo-nfl-13df76b70515": {
-    "id": "yahoo-nfl-13df76b70515",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-7-145620221.html",
-    "title": "NFL news, live updates: Terry McLaurin suffers season-ending knee injury; Eagles QB Jalen Hurts reportedly out for season with blood clots in lungs",
-    "excerpt": "Just like that, we’re gearing up for Week 7 of the 2026 NFL season. How time flies.\n Unfortunately, Week 6 wasn't without its bumps and bruises. Commanders receiver Terry McLaurin was carted off with what turned out to be a season-ending knee injury on Monday night, while 49ers Pro Bowl wideout Mike Evans exited with Achilles soreness.\n Monday morning also brought some unexpected news, as the Colts announced they fired GM Chris Ballard, who's been in the role since 2017. Indianapolis fell to…",
-    "publishedAt": "2026-10-19T12:04:00.000Z",
-    "collectedAt": "2026-10-21T16:05:43.462Z"
   },
   "yahoo-nfl-a8f246151a2c": {
     "id": "yahoo-nfl-a8f246151a2c",
@@ -17146,5 +16882,101 @@
     "excerpt": "Brandon Aiyuk has finally secured a fresh opportunity with the Washington Commanders following a lengthy and controversial split from the San Francisco 49ers. However, his exit from San Francisco was filled with drama, as the wide receiver frequently used social media to express his disappointment with the organization and openly indicate his desire to join Washington.\n\n However, Aiyuk doesn’t appear to have any regrets about how everything unfolded before he landed in Washington. After joining…",
     "publishedAt": "2026-12-03T06:37:10.000Z",
     "collectedAt": "2026-12-03T09:05:27.651Z"
+  },
+  "hogs-haven-65f55fbe096c": {
+    "id": "hogs-haven-65f55fbe096c",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-analysis/459564/stats-and-snaps-2026-week-12-commanders-cardinals",
+    "title": "Stats and Snaps – 2026 Week 12, Commanders @ Cardinals",
+    "excerpt": "GLENDALE, ARIZONA - NOVEMBER 29: Jeremy Reaves #39 of the Washington Commanders reacts after his interception against the New England Patriots during the first quarter at State Farm Stadium on November 29, 2026 in Glendale, Arizona. (Photo by Chris Coduto/Getty Images) | Getty Images \n \n For the last five weeks, the Cardiac Commanders have kept games too close for comfort, right down to the final minutes. In 4/5 cases, they have done what was needed to win. In 3 of those games, they played up…",
+    "publishedAt": "2026-12-03T15:00:00.000Z",
+    "collectedAt": "2026-12-03T15:05:30.163Z"
+  },
+  "hogs-haven-5979412e6e32": {
+    "id": "hogs-haven-5979412e6e32",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/the-5-oclock-club/459136/washington-commanders-tennessee-titans-week-13-inside-matchup-cam-ward",
+    "title": "Washington Commanders vs. Titans in Week 13: Inside the Matchup",
+    "excerpt": "Back in June and early July, HH veteran writer Bill-in-Bangkok, offered a week-by-week preview via the 5 O’Clock Club of the Washington Commanders regular season schedule for 2026. As we roll into the actual games during the regular season, Hogs Haven will revisit each of these previews with John Portis adding additional thoughts and updates as we go inside the matchup to get you ready for every opponent the Commanders face in 2026. \n From John Portis:\n Following a less-than-perfect win in the…",
+    "publishedAt": "2026-12-03T13:00:00.000Z",
+    "collectedAt": "2026-12-03T15:05:30.163Z"
+  },
+  "hogs-haven-286127d2e02a": {
+    "id": "hogs-haven-286127d2e02a",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-analysis/458990/commanders-film-session-croskey-merritt-trap-or-dive-rushing-attack",
+    "title": "Commanders Film Session: Run-game issues simple to diagnose but difficult to fix",
+    "excerpt": "During his Wednesday press conference , Washington Commanders head coach Dan Quinn acknowledged that he believes there is much more to unlock offensively over the final six games of the season, even with the team relying on backup personnel.\n\n “So often that comes from execution,” Quinn said in response to the initial question.\n\n While Quinn’s full response wasn’t necessarily centered on the run game, some of Washington’s biggest offensive deficiencies stem from its inability to consistently…",
+    "publishedAt": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T15:05:30.163Z"
+  },
+  "riggos-rag-66d886c0c235": {
+    "id": "riggos-rag-66d886c0c235",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/antonio-williams-return-hinge-washington-commanders-climb",
+    "title": "Antonio Williams’ return could hinge on how far the Commanders climb",
+    "excerpt": "Rookie wide receiver Antonio Williams' return from knee surgery could hinge on whether the Washington Commanders can chase down the New York Giants.",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "collectedAt": "2026-12-03T15:05:31.182Z"
+  },
+  "riggos-rag-5464e717cfeb": {
+    "id": "riggos-rag-5464e717cfeb",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/brandon-aiyuk-path-lasting-washington-commanders-role-runs-through-jayden-daniels",
+    "title": "Brandon Aiyuk’s path to a lasting Commanders role runs through Jayden Daniels",
+    "excerpt": "Wide receiver Brandon Aiyuk’s path to a lasting role with the Washington Commanders runs through quarterback Jayden Daniels.",
+    "publishedAt": "2026-12-03T12:30:00.000Z",
+    "collectedAt": "2026-12-03T15:05:31.182Z"
+  },
+  "riggos-rag-d410d29a3cd3": {
+    "id": "riggos-rag-d410d29a3cd3",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/7-surging-washington-commanders-standouts-powering-late-season-revival",
+    "title": "7 surging Commanders standouts powering their late-season revival",
+    "excerpt": "Which surging Washington Commanders standout are powering their late-season revival that has them firmly in the NFC East title race?",
+    "publishedAt": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T15:05:31.182Z"
+  },
+  "athletic-jhabvala-dad78e72bc97": {
+    "id": "athletic-jhabvala-dad78e72bc97",
+    "sourceId": "athletic-jhabvala",
+    "sourceName": "Nicki Jhabvala (The Athletic)",
+    "sourceHomepage": "https://www.nytimes.com/athletic/author/nicki-jhabvala/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7830990/2026/12/03/giants-cowboys-commanders-eagles-john-harbaugh-brian-schottenheimer",
+    "title": "NFC East roundtable: Are the Cowboys cooked? Can Commanders catch Giants?",
+    "excerpt": "What does Brian Schottenheimer have to do down the stretch to keep his job? Do the Eagles have something in Joe Milton III?",
+    "publishedAt": "2026-12-03T11:00:25.000Z",
+    "collectedAt": "2026-12-03T15:05:32.794Z"
+  },
+  "cbs-nfl-bddd3e417086": {
+    "id": "cbs-nfl-bddd3e417086",
+    "sourceId": "cbs-nfl",
+    "sourceName": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
+    "category": "league",
+    "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-week-13-2026",
+    "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+    "excerpt": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+    "publishedAt": "2026-12-03T13:44:22.000Z",
+    "collectedAt": "2026-12-03T15:05:39.745Z"
   }
 }
