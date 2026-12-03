@@ -7919,5 +7919,169 @@
     "images": [],
     "publishedAt": "2026-12-02T17:31:08.000Z",
     "collectedAt": "2026-12-02T21:38:41.890Z"
+  },
+  "social-8bede274c76f": {
+    "id": "social-8bede274c76f",
+    "url": "https://x.com/Commanders/status/2128309494950338591",
+    "text": "some very telling answers 🤣",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-03T02:05:00.000Z",
+    "collectedAt": "2026-12-03T03:05:38.989Z"
+  },
+  "social-046bec0dbed0": {
+    "id": "social-046bec0dbed0",
+    "url": "https://x.com/Commanders/status/2128273004434178248",
+    "text": "🗓️ Week 13: #WASvsTEN 🏟️ Nissan Stadium 📺 1pm on CBS",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/719/363/576/937/446/original/784d37d700417aa4.jpg"
+    ],
+    "publishedAt": "2026-12-02T23:40:00.000Z",
+    "collectedAt": "2026-12-03T03:05:38.990Z"
+  },
+  "social-7d651b169b97": {
+    "id": "social-7d651b169b97",
+    "url": "https://x.com/Commanders/status/2128262944723222777",
+    "text": "Treyyyy 🥶 @NWFCU@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-02T23:00:01.000Z",
+    "collectedAt": "2026-12-03T03:05:38.990Z"
+  },
+  "social-25488c3c48aa": {
+    "id": "social-25488c3c48aa",
+    "url": "https://x.com/JPFinlayNBCS/status/2128281297160130973",
+    "text": "Go inside the Commanders locker room ahead of the Titans game - full Brandon Aiyuk media session at 5 min mark",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-03T00:12:57.000Z",
+    "collectedAt": "2026-12-03T03:05:40.404Z"
+  },
+  "social-fb7872e0346a": {
+    "id": "social-fb7872e0346a",
+    "url": "https://x.com/JPFinlayNBCS/status/2128279516032225426",
+    "text": "Weather gonna be bad for Commanders/Titans, confirmed by @dougkammerer@twitter.com",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/719/459/090/038/030/original/80906a224c49eeb0.jpg"
+    ],
+    "publishedAt": "2026-12-03T00:05:52.000Z",
+    "collectedAt": "2026-12-03T03:05:40.404Z"
+  },
+  "social-79b9c2b24290": {
+    "id": "social-79b9c2b24290",
+    "url": "https://x.com/john_keim/status/2128293806592397334",
+    "text": "A midweek report. Injury updates. on Brandon Aiyuk; slow starts and more. @ESPNRichmond@twitter.com john-keim-report/id1455645619?i=1000805365182",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-03T01:02:39.000Z",
+    "collectedAt": "2026-12-03T03:05:41.699Z"
+  },
+  "social-5644bc930a9e": {
+    "id": "social-5644bc930a9e",
+    "url": "https://x.com/john_keim/status/2128253986017091961",
+    "text": "Brandon Aiyuk on the last two years (he said he has no regrets):",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-02T22:24:25.000Z",
+    "collectedAt": "2026-12-03T03:05:41.699Z"
+  },
+  "social-253b98e32ef6": {
+    "id": "social-253b98e32ef6",
+    "url": "https://x.com/BenStandig/status/2128308663475454454",
+    "text": "🎙 2 for 1 🏈 🏀 Hear Brandon Aiyuk's first comments since signing and @HousefromDC@twitter.com on the surging-ish Commanders and newsy Wizards. 👇 brandon-aiyuk-speaks/id1760952448?i=1000805372292 🏀 Extended Wizards cut with House. Winger. AD's future. Kids. Next coach avatars. 👇 p-227600115?r=5rru9i",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-03T02:01:42.000Z",
+    "collectedAt": "2026-12-03T03:05:43.123Z"
+  },
+  "social-2649f9a0476f": {
+    "id": "social-2649f9a0476f",
+    "url": "https://x.com/BenStandig/status/2128289114013270479",
+    "text": "This is @Mitch_Tischler@twitter.com 's thought. I can't come to terms with using a guy who hasn't played in two years as the punt returner. Granted, not a ton of options if McCaffrey is out.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-03T00:44:01.000Z",
+    "collectedAt": "2026-12-03T03:05:43.123Z"
+  },
+  "social-d71f109252ce": {
+    "id": "social-d71f109252ce",
+    "url": "https://x.com/BenStandig/status/2128274125273899207",
+    "text": "That's a bunch of DNPs. I wouldn't panic. Guys get beat up over a season and keep playing.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/719/375/812/594/130/original/7032c96586b4493e.jpg"
+    ],
+    "publishedAt": "2026-12-02T23:44:27.000Z",
+    "collectedAt": "2026-12-03T03:05:43.123Z"
+  },
+  "social-51e31ccdc7b1": {
+    "id": "social-51e31ccdc7b1",
+    "url": "https://x.com/BenStandig/status/2128271829307634145",
+    "text": "“I just knew I was going to be a Commander for a long time.” Brandon Aiyuk got what he wanted. Now what? The WR opens up about his messy San Francisco exit, whether he has any regrets, his relationship with Jayden Daniels, paying for \"11,\" and getting back on the field. brandon-aiyuk-willed-himself-to-washington?r=5rru9i&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/719/346/141/285/056/original/3084bcb24ee096b0.jpg"
+    ],
+    "publishedAt": "2026-12-02T23:35:20.000Z",
+    "collectedAt": "2026-12-03T03:05:43.123Z"
+  },
+  "social-58fdb079752f": {
+    "id": "social-58fdb079752f",
+    "url": "https://x.com/tashanreed/status/2128257201211068743",
+    "text": "\"Everything worked out exactly as I would want it to.\" Brandon Aiyuk had an eventful two years — he suffered a major knee injury, had to forfeit millions of dollars and hasn’t played football since — but the #Commanders ' WR wouldn’t take any of it back: /12/02/brandon-aiyuk-took-rocky-road-commanders-he-has-no-regrets/",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-02T22:37:12.000Z",
+    "collectedAt": "2026-12-03T03:05:44.460Z"
+  },
+  "social-2bb43520eb8a": {
+    "id": "social-2bb43520eb8a",
+    "url": "https://x.com/Connor_J_Hughes/status/2128249745718301066",
+    "text": "Von Miller has just one sack this season, but had 15 over the last two. That included nine as a member of the #Commanders last year. Miller has 16 pressures (PFF) so far this season. That figure would be fourth most on the Giants behind Abdul Carter (42), Kayvon Thibodeaux (22) and DJ Reader (21). #Giants",
+    "handle": "Connor_J_Hughes",
+    "author": "Connor Hughes",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-02T22:07:35.000Z",
+    "collectedAt": "2026-12-03T03:05:55.037Z"
   }
 }
