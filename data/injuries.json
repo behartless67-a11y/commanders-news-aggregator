@@ -2,14 +2,14 @@
   {
     "name": "Ale Kaho",
     "position": "LB",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Hamstring",
     "notes": null
   },
   {
     "name": "Amik Robertson",
     "position": "CB",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Ankle",
     "notes": null
   },
@@ -19,13 +19,6 @@
     "status": "Out",
     "bodyPart": "Knee - Meniscus",
     "notes": "Surgery"
-  },
-  {
-    "name": "Austin Ekeler",
-    "position": "RB",
-    "status": "Questionable",
-    "bodyPart": "Knee",
-    "notes": null
   },
   {
     "name": "Daron Payne",
@@ -93,7 +86,7 @@
   {
     "name": "Luke McCaffrey",
     "position": "WR",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Neck",
     "notes": "Stinger"
   },
@@ -103,12 +96,5 @@
     "status": "IR",
     "bodyPart": "Knee",
     "notes": "Surgery"
-  },
-  {
-    "name": "Treylon Burks",
-    "position": "WR",
-    "status": "Questionable",
-    "bodyPart": "Hip",
-    "notes": null
   }
 ]
