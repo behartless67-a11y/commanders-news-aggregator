@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T01:07:31.616Z",
+  "fetchedAt": "2026-12-04T07:06:38.392Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -7223,6 +7223,22 @@
         "abbr": "CAR",
         "flags": 8,
         "yards": 59
+      }
+    },
+    "401873096": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-04T01:15Z",
+      "referee": "Carl Cheffers",
+      "home": {
+        "abbr": "LAR",
+        "flags": 5,
+        "yards": 35
+      },
+      "away": {
+        "abbr": "KC",
+        "flags": 7,
+        "yards": 83
       }
     }
   }
