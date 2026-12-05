@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fetchText } from './http.js';
 import { log } from './log.js';
 import { DATA_DIR } from './store.js';
@@ -20,6 +21,12 @@ import { parseGameTime, TZ } from './dates.js';
  *   penalty totals, but never names a crew ahead of kickoff. The core API is
  *   used rather than the summary endpoint because a summary is 600KB per game
  *   and the two small calls here carry everything this card needs.
+ *
+ *   nflverse publishes every play of the season with its expected points
+ *   added (EPA), the morning after each game, as one free CSV per season on
+ *   GitHub. That's what turns "how many flags" into "how much the flags
+ *   mattered" (asked for on r/Commanders, Dec 5, 2026: "Flags and yards are
+ *   too crude a metric"). See fetchPenaltyPoints() below.
  *
  * Finished games never change, so each one is fetched exactly once and kept
  * in data/refcrew.json. A nightly run only ever fetches the handful of games
@@ -110,6 +117,114 @@ async function fetchGame(event, season, week) {
   };
 }
 
+/**
+ * Expected points each team gave away to its own accepted penalties, per
+ * game, from nflverse's play-by-play for one season. Keyed
+ * "week|home|away" in ESPN's abbreviations, so it lines up with the games
+ * above. Null when the download fails (it's retried next run).
+ *
+ * How a play counts: nflverse marks accepted penalties with penalty = 1
+ * (a penalty that was declined, or offset by another, isn't marked), names
+ * the team it was called on, and gives the play's EPA from the offense's
+ * side. A flag on the offense costs it that play's EPA, turned around; a
+ * flag on the defense costs the defense the offense's EPA. So a holding call
+ * that wipes out a 30-yard gain costs far more than one on a two-yard run,
+ * which is the whole point.
+ *
+ * The honest limit: EPA measures how the flagged play ended up against what
+ * was expected before the snap, not what would have happened with no flag.
+ * It's the standard way to do this, and it's what the page says too.
+ */
+const PBP_URL = (season) => `https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_${season}.csv.gz`;
+const NFLVERSE_TO_ESPN = { WAS: 'WSH', LA: 'LAR' };
+const espnAbbr = (abbr) => NFLVERSE_TO_ESPN[abbr] || abbr;
+
+/** One CSV line, quotes and all. nflverse quotes any field with a comma in it, play descriptions mostly. */
+function csvFields(line) {
+  const out = [];
+  let cur = '';
+  let quoted = false;
+  for (let i = 0; i < line.length; i += 1) {
+    const c = line[i];
+    if (quoted) {
+      if (c === '"') {
+        if (line[i + 1] === '"') { cur += '"'; i += 1; } else quoted = false;
+      } else cur += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ',') { out.push(cur); cur = ''; } else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+
+async function fetchPenaltyPoints(season) {
+  let text;
+  try {
+    const res = await fetch(PBP_URL(season), { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': 'theburgundywire.com ref watch' } });
+    if (!res.ok) return null;
+    text = zlib.gunzipSync(Buffer.from(await res.arrayBuffer())).toString('utf8');
+  } catch (err) {
+    log.warn(`ref-crew: could not read nflverse play-by-play for ${season}: ${err.message}`);
+    return null;
+  }
+  const lines = text.split('\n');
+  const head = csvFields(lines[0]);
+  const col = Object.fromEntries(['week', 'season_type', 'home_team', 'away_team', 'posteam', 'penalty', 'penalty_team', 'epa'].map((n) => [n, head.indexOf(n)]));
+  if (Object.values(col).some((i) => i < 0)) {
+    log.warn(`ref-crew: nflverse play-by-play for ${season} is missing a column this needs`);
+    return null;
+  }
+  const games = new Map();
+  for (let i = 1; i < lines.length; i += 1) {
+    if (!lines[i]) continue;
+    const r = csvFields(lines[i]);
+    if (r[col.season_type] !== 'REG') continue;
+    const home = espnAbbr(r[col.home_team]);
+    const away = espnAbbr(r[col.away_team]);
+    const key = `${Number(r[col.week])}|${home}|${away}`;
+    // Every game gets an entry, so one with no flags at all reads 0, not missing.
+    if (!games.has(key)) games.set(key, { home: 0, away: 0 });
+    if (r[col.penalty] !== '1') continue;
+    const epa = Number(r[col.epa]);
+    const on = espnAbbr(r[col.penalty_team]);
+    const offense = espnAbbr(r[col.posteam]);
+    if (!Number.isFinite(epa) || !on || !offense) continue;
+    const cost = on === offense ? -epa : epa;
+    const g = games.get(key);
+    if (on === home) g.home += cost;
+    else if (on === away) g.away += cost;
+  }
+  return games;
+}
+
+/**
+ * Adds `points` (expected points lost to their own flags) to both sides of
+ * every cached game that doesn't have it yet. A season's file is only
+ * downloaded when one of its games is missing the number, so last season is
+ * read once and this season about once a week, the morning after games.
+ * Returns how many games were filled in.
+ */
+async function addPenaltyPoints(games, seasons) {
+  let filled = 0;
+  for (const season of seasons) {
+    const missing = Object.entries(games).filter(([, g]) => g.season === season && g.home.points == null);
+    if (!missing.length) continue;
+    const byGame = await fetchPenaltyPoints(season);
+    if (!byGame) continue;
+    const round2 = (n) => Math.round(n * 100) / 100;
+    for (const [id, g] of missing) {
+      const same = byGame.get(`${g.week}|${g.home.abbr}|${g.away.abbr}`);
+      // London and other neutral-site games can list home and away the other way round.
+      const swapped = same ? null : byGame.get(`${g.week}|${g.away.abbr}|${g.home.abbr}`);
+      const pts = same || (swapped && { home: swapped.away, away: swapped.home });
+      if (!pts) continue;
+      games[id] = { ...g, home: { ...g.home, points: round2(pts.home) }, away: { ...g.away, points: round2(pts.away) } };
+      filled += 1;
+    }
+  }
+  return filled;
+}
+
 /** Every finished regular-season game in a season that isn't in the cache yet. */
 async function collectSeason(season, games) {
   let added = 0;
@@ -184,6 +299,9 @@ export async function fetchRefCrew({ season = seasonOfDate(new Date()) } = {}) {
     added += await collectSeason(s, games);
   }
 
+  const pointsAdded = await addPenaltyPoints(games, [season - 1, season]);
+  if (pointsAdded) log.info(`ref-crew: added expected points from flags to ${pointsAdded} game(s)`);
+
   const assignment = await fetchAssignment();
   if (!assignment) log.info('ref-crew: no Commanders assignment posted yet (it goes up on Tuesdays)');
 
@@ -254,6 +372,12 @@ function nextCommandersGame(schedule) {
  */
 const flagsIn = (g) => g.home.flags + g.away.flags;
 
+/** Games from before expected points were added, or not in nflverse yet, have no `points`. */
+const hasPoints = (g) => typeof g.home.points === 'number' && typeof g.away.points === 'number';
+
+/** Expected points a game, or null with nothing to average. */
+const pointsAvg = (sum, games) => (games ? round1(sum / games) : null);
+
 /**
  * Flag totals per referee over a set of games, keyed by refKey(), plus the
  * referees with enough games to rank, most flags a game first. Shared by the
@@ -264,8 +388,14 @@ function refTotals(games) {
   for (const g of games) {
     if (!g.referee) continue;
     const key = refKey(g.referee);
-    const entry = byRef.get(key) || { key, name: g.referee, games: 0, flags: 0, yards: 0, homeFlags: 0, awayFlags: 0, withUs: 0 };
+    const entry = byRef.get(key) || { key, name: g.referee, games: 0, flags: 0, yards: 0, homeFlags: 0, awayFlags: 0, withUs: 0, pointsGames: 0, points: 0, homePoints: 0, awayPoints: 0 };
     entry.games += 1;
+    if (hasPoints(g)) {
+      entry.pointsGames += 1;
+      entry.points += g.home.points + g.away.points;
+      entry.homePoints += g.home.points;
+      entry.awayPoints += g.away.points;
+    }
     entry.flags += flagsIn(g);
     entry.yards += g.home.yards + g.away.yards;
     entry.homeFlags += g.home.flags;
@@ -287,6 +417,8 @@ export function refCrewCard(cache, schedule) {
 
   const { byRef, ranked } = refTotals(window);
   const leagueFlags = window.length ? round1(window.reduce((n, g) => n + flagsIn(g), 0) / window.length) : null;
+  const withPoints = window.filter(hasPoints);
+  const leaguePoints = pointsAvg(withPoints.reduce((n, g) => n + g.home.points + g.away.points, 0), withPoints.length);
 
   const next = nextCommandersGame(schedule);
   const a = cache.assignment;
@@ -307,6 +439,17 @@ export function refCrewCard(cache, schedule) {
         awayFlagsPerGame: round1(r.awayFlags / r.games),
         rank: rank >= 0 ? rank + 1 : null,
         rankedRefs: ranked.length,
+        // Expected points the crew's flags take off the board a game, both
+        // teams together, and split home and road.
+        pointsPerGame: pointsAvg(r.points, r.pointsGames),
+        pointsRank: (() => {
+          const byPoints = ranked.filter((x) => x.pointsGames).sort((x, y) => y.points / y.pointsGames - x.points / x.pointsGames);
+          const i = byPoints.findIndex((x) => refKey(x.name) === key);
+          return i >= 0 ? i + 1 : null;
+        })(),
+        homePointsPerGame: pointsAvg(r.homePoints, r.pointsGames),
+        awayPointsPerGame: pointsAvg(r.awayPoints, r.pointsGames),
+        pointsGames: r.pointsGames,
       };
     }
     withUs = window
@@ -315,7 +458,11 @@ export function refCrewCard(cache, schedule) {
       .map((g) => {
         const us = g.home.abbr === WSH ? g.home : g.away;
         const them = g.home.abbr === WSH ? g.away : g.home;
-        return { season: g.season, week: g.week, opponent: nickname(them.abbr), ourFlags: us.flags, theirFlags: them.flags };
+        return {
+          season: g.season, week: g.week, opponent: nickname(them.abbr), ourFlags: us.flags, theirFlags: them.flags,
+          // Positive means the flags in that game cost them more than us.
+          netPoints: hasPoints(g) ? round1(them.points - us.points) : null,
+        };
       });
   }
 
@@ -344,8 +491,18 @@ export function refCrewCard(cache, schedule) {
   const teamRates = [...perTeam.entries()].map(([abbr, t]) => ({ abbr, rate: t.flags / t.games, games: t.games }));
   teamRates.sort((x, y) => y.rate - x.rate);
   const usIdx = teamRates.findIndex((t) => t.abbr === WSH);
+  // Net expected points from flags this season: what opponents' flags cost
+  // them, minus what ours cost us. Positive means the flags have helped.
+  const ourSeason = all.filter((x) => x.season === season && (x.home.abbr === WSH || x.away.abbr === WSH) && hasPoints(x));
+  const netPoints = ourSeason.length
+    ? round1(ourSeason.reduce((n, g) => {
+        const us = g.home.abbr === WSH ? g.home : g.away;
+        const them = g.home.abbr === WSH ? g.away : g.home;
+        return n + them.points - us.points;
+      }, 0))
+    : null;
   const commanders = usIdx >= 0
-    ? { flagsPerGame: round1(teamRates[usIdx].rate), games: teamRates[usIdx].games, rank: usIdx + 1, teams: teamRates.length }
+    ? { flagsPerGame: round1(teamRates[usIdx].rate), games: teamRates[usIdx].games, rank: usIdx + 1, teams: teamRates.length, netPoints, netPointsGames: ourSeason.length }
     : null;
 
   if (!assignment && !lastGame) return null;
@@ -355,6 +512,7 @@ export function refCrewCard(cache, schedule) {
     assignment,
     ref,
     leagueFlagsPerGame: leagueFlags,
+    leaguePointsPerGame: leaguePoints,
     withUs,
     lastGame,
     commanders,
@@ -392,6 +550,7 @@ export function refCrewPage(cache, schedule) {
     yardsPerGame: Math.round(r.yards / r.games),
     homeFlagsPerGame: round1(r.homeFlags / r.games),
     awayFlagsPerGame: round1(r.awayFlags / r.games),
+    pointsPerGame: pointsAvg(r.points, r.pointsGames),
   });
 
   const { byRef, ranked } = refTotals(window);
@@ -416,6 +575,7 @@ export function refCrewPage(cache, schedule) {
         away: { team: nickname(g.away.abbr), flags: g.away.flags },
         flags: flagsIn(g),
         yards: g.home.yards + g.away.yards,
+        points: hasPoints(g) ? round1(g.home.points + g.away.points) : null,
         withUs: g.home.abbr === WSH || g.away.abbr === WSH,
       }))
     : [];
@@ -442,6 +602,7 @@ export function refCrewPage(cache, schedule) {
         ourYards: us.yards,
         theirFlags: them.flags,
         theirYards: them.yards,
+        netPoints: hasPoints(g) ? round1(them.points - us.points) : null,
         result: s?.result || null,
         points: s?.points || null,
       };

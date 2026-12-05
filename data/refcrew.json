@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T07:49:57.579Z",
+  "fetchedAt": "2026-12-05T15:39:25.899Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -17,12 +17,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 9,
-        "yards": 110
+        "yards": 110,
+        "points": 7.56
       },
       "away": {
         "abbr": "DAL",
         "flags": 4,
-        "yards": 42
+        "yards": 42,
+        "points": 3.3
       }
     },
     "401772612": {
@@ -33,12 +35,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 5,
-        "yards": 44
+        "yards": 44,
+        "points": 7.74
       },
       "away": {
         "abbr": "PHI",
         "flags": 5,
-        "yards": 61
+        "yards": 61,
+        "points": 7
       }
     },
     "401772613": {
@@ -49,12 +53,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 10,
-        "yards": 105
+        "yards": 105,
+        "points": 7.93
       },
       "away": {
         "abbr": "GB",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": -0.86
       }
     },
     "401772621": {
@@ -65,12 +71,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 7,
-        "yards": 44
+        "yards": 44,
+        "points": 3.55
       },
       "away": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 1.97
       }
     },
     "401772622": {
@@ -81,12 +89,14 @@
       "home": {
         "abbr": "KC",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 2.63
       },
       "away": {
         "abbr": "DEN",
         "flags": 5,
-        "yards": 57
+        "yards": 57,
+        "points": 3.02
       }
     },
     "401772630": {
@@ -97,12 +107,14 @@
       "home": {
         "abbr": "GB",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 2.22
       },
       "away": {
         "abbr": "PHI",
         "flags": 7,
-        "yards": 61
+        "yards": 61,
+        "points": 3.93
       }
     },
     "401772631": {
@@ -113,12 +125,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 4,
-        "yards": 39
+        "yards": 39,
+        "points": 3.46
       },
       "away": {
         "abbr": "WSH",
         "flags": 6,
-        "yards": 31
+        "yards": 31,
+        "points": 3.49
       }
     },
     "401772632": {
@@ -129,12 +143,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 1.99
       },
       "away": {
         "abbr": "MIN",
         "flags": 8,
-        "yards": 82
+        "yards": 82,
+        "points": 5.95
       }
     },
     "401772633": {
@@ -145,12 +161,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 10,
-        "yards": 78
+        "yards": 78,
+        "points": 6.05
       },
       "away": {
         "abbr": "MIN",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 4.27
       }
     },
     "401772634": {
@@ -161,12 +179,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.85
       },
       "away": {
         "abbr": "DEN",
         "flags": 6,
-        "yards": 37
+        "yards": 37,
+        "points": 6.39
       }
     },
     "401772635": {
@@ -177,12 +197,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 13,
-        "yards": 119
+        "yards": 119,
+        "points": 11.7
       },
       "away": {
         "abbr": "LAR",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 3.84
       }
     },
     "401772636": {
@@ -193,12 +215,14 @@
       "home": {
         "abbr": "IND",
         "flags": 7,
-        "yards": 56
+        "yards": 56,
+        "points": 5.87
       },
       "away": {
         "abbr": "ATL",
         "flags": 3,
-        "yards": 35
+        "yards": 35,
+        "points": 0.37
       }
     },
     "401772694": {
@@ -209,12 +233,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 3.22
       },
       "away": {
         "abbr": "KC",
         "flags": 10,
-        "yards": 119
+        "yards": 119,
+        "points": 7.92
       }
     },
     "401772710": {
@@ -225,12 +251,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 10,
-        "yards": 71
+        "yards": 71,
+        "points": 7.45
       },
       "away": {
         "abbr": "DAL",
         "flags": 11,
-        "yards": 89
+        "yards": 89,
+        "points": 8.68
       }
     },
     "401772711": {
@@ -241,12 +269,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 1.58
       },
       "away": {
         "abbr": "DET",
         "flags": 5,
-        "yards": 25
+        "yards": 25,
+        "points": 2.36
       }
     },
     "401772714": {
@@ -257,12 +287,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 6,
-        "yards": 49
+        "yards": 49,
+        "points": 2.08
       },
       "away": {
         "abbr": "KC",
         "flags": 10,
-        "yards": 71
+        "yards": 71,
+        "points": 9.09
       }
     },
     "401772715": {
@@ -273,12 +305,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 4.36
       },
       "away": {
         "abbr": "TB",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 3.45
       }
     },
     "401772716": {
@@ -289,12 +323,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 7,
-        "yards": 72
+        "yards": 72,
+        "points": 4.54
       },
       "away": {
         "abbr": "CIN",
         "flags": 11,
-        "yards": 65
+        "yards": 65,
+        "points": 4.75
       }
     },
     "401772717": {
@@ -305,12 +341,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.86
       },
       "away": {
         "abbr": "CHI",
         "flags": 9,
-        "yards": 84
+        "yards": 84,
+        "points": 6.65
       }
     },
     "401772718": {
@@ -321,12 +359,14 @@
       "home": {
         "abbr": "NO",
         "flags": 13,
-        "yards": 89
+        "yards": 89,
+        "points": 7.97
       },
       "away": {
         "abbr": "ARI",
         "flags": 9,
-        "yards": 54
+        "yards": 54,
+        "points": 6.56
       }
     },
     "401772719": {
@@ -337,12 +377,14 @@
       "home": {
         "abbr": "IND",
         "flags": 4,
-        "yards": 45
+        "yards": 45,
+        "points": 0.26
       },
       "away": {
         "abbr": "MIA",
         "flags": 3,
-        "yards": 15
+        "yards": 15,
+        "points": 2.97
       }
     },
     "401772720": {
@@ -353,12 +395,14 @@
       "home": {
         "abbr": "NE",
         "flags": 8,
-        "yards": 70
+        "yards": 70,
+        "points": 5.47
       },
       "away": {
         "abbr": "LV",
         "flags": 9,
-        "yards": 77
+        "yards": 77,
+        "points": 7.15
       }
     },
     "401772721": {
@@ -369,12 +413,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 7,
-        "yards": 74
+        "yards": 74,
+        "points": 4.14
       },
       "away": {
         "abbr": "PIT",
         "flags": 4,
-        "yards": 26
+        "yards": 26,
+        "points": 2.25
       }
     },
     "401772722": {
@@ -385,12 +431,14 @@
       "home": {
         "abbr": "GB",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": 2.77
       },
       "away": {
         "abbr": "DET",
         "flags": 7,
-        "yards": 40
+        "yards": 40,
+        "points": 4.65
       }
     },
     "401772723": {
@@ -401,12 +449,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 7,
-        "yards": 60
+        "yards": 60,
+        "points": 4.99
       },
       "away": {
         "abbr": "HOU",
         "flags": 11,
-        "yards": 80
+        "yards": 80,
+        "points": 6.99
       }
     },
     "401772724": {
@@ -417,12 +467,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 10,
-        "yards": 62
+        "yards": 62,
+        "points": 6.52
       },
       "away": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 29
+        "yards": 29,
+        "points": 3.83
       }
     },
     "401772725": {
@@ -433,12 +485,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 3,
-        "yards": 29
+        "yards": 29,
+        "points": 2.44
       },
       "away": {
         "abbr": "JAX",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": 5.39
       }
     },
     "401772726": {
@@ -449,12 +503,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 6,
-        "yards": 28
+        "yards": 28,
+        "points": 3.98
       },
       "away": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 42
+        "yards": 42,
+        "points": 3.48
       }
     },
     "401772727": {
@@ -465,12 +521,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 9.6
       },
       "away": {
         "abbr": "BUF",
         "flags": 6,
-        "yards": 69
+        "yards": 69,
+        "points": 6.56
       }
     },
     "401772728": {
@@ -481,12 +539,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 10,
-        "yards": 65
+        "yards": 65,
+        "points": 5.32
       },
       "away": {
         "abbr": "NE",
         "flags": 12,
-        "yards": 75
+        "yards": 75,
+        "points": 6.46
       }
     },
     "401772729": {
@@ -497,12 +557,14 @@
       "home": {
         "abbr": "IND",
         "flags": 11,
-        "yards": 68
+        "yards": 68,
+        "points": 7
       },
       "away": {
         "abbr": "DEN",
         "flags": 8,
-        "yards": 83
+        "yards": 83,
+        "points": 5.01
       }
     },
     "401772730": {
@@ -513,12 +575,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 12,
-        "yards": 96
+        "yards": 96,
+        "points": 9.52
       },
       "away": {
         "abbr": "CAR",
         "flags": 7,
-        "yards": 83
+        "yards": 83,
+        "points": 6.89
       }
     },
     "401772731": {
@@ -529,12 +593,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 13,
-        "yards": 105
+        "yards": 105,
+        "points": 10.11
       },
       "away": {
         "abbr": "CIN",
         "flags": 4,
-        "yards": 45
+        "yards": 45,
+        "points": 2.44
       }
     },
     "401772732": {
@@ -545,12 +611,14 @@
       "home": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 6.72
       },
       "away": {
         "abbr": "PIT",
         "flags": 8,
-        "yards": 59
+        "yards": 59,
+        "points": 7.33
       }
     },
     "401772733": {
@@ -561,12 +629,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 8,
-        "yards": 68
+        "yards": 68,
+        "points": 7.07
       },
       "away": {
         "abbr": "IND",
         "flags": 4,
-        "yards": 23
+        "yards": 23,
+        "points": 4.45
       }
     },
     "401772734": {
@@ -577,12 +647,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 9,
-        "yards": 70
+        "yards": 70,
+        "points": 6.39
       },
       "away": {
         "abbr": "HOU",
         "flags": 7,
-        "yards": 66
+        "yards": 66,
+        "points": 8.28
       }
     },
     "401772735": {
@@ -593,12 +665,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 4.08
       },
       "away": {
         "abbr": "DEN",
         "flags": 10,
-        "yards": 90
+        "yards": 90,
+        "points": 10.19
       }
     },
     "401772736": {
@@ -609,12 +683,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 8,
-        "yards": 70
+        "yards": 70,
+        "points": 5.18
       },
       "away": {
         "abbr": "NO",
         "flags": 11,
-        "yards": 77
+        "yards": 77,
+        "points": 7.74
       }
     },
     "401772737": {
@@ -625,12 +701,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 8,
-        "yards": 43
+        "yards": 43,
+        "points": 6.34
       },
       "away": {
         "abbr": "LAC",
         "flags": 14,
-        "yards": 107
+        "yards": 107,
+        "points": 9.48
       }
     },
     "401772738": {
@@ -641,12 +719,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 3.53
       },
       "away": {
         "abbr": "TEN",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 2.69
       }
     },
     "401772739": {
@@ -657,12 +737,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 2.98
       },
       "away": {
         "abbr": "WSH",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 4.27
       }
     },
     "401772740": {
@@ -673,12 +755,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 11,
-        "yards": 55
+        "yards": 55,
+        "points": 1.09
       },
       "away": {
         "abbr": "NO",
         "flags": 4,
-        "yards": 41
+        "yards": 41,
+        "points": 5.57
       }
     },
     "401772741": {
@@ -689,12 +773,14 @@
       "home": {
         "abbr": "KC",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 5.4
       },
       "away": {
         "abbr": "BAL",
         "flags": 6,
-        "yards": 56
+        "yards": 56,
+        "points": 4.67
       }
     },
     "401772742": {
@@ -705,12 +791,14 @@
       "home": {
         "abbr": "LV",
         "flags": 5,
-        "yards": 36
+        "yards": 36,
+        "points": 3.09
       },
       "away": {
         "abbr": "CHI",
         "flags": 8,
-        "yards": 60
+        "yards": 60,
+        "points": 4.19
       }
     },
     "401772743": {
@@ -721,12 +809,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 9,
-        "yards": 49
+        "yards": 49,
+        "points": 7.97
       },
       "away": {
         "abbr": "HOU",
         "flags": 4,
-        "yards": 26
+        "yards": 26,
+        "points": 3.46
       }
     },
     "401772744": {
@@ -737,12 +827,14 @@
       "home": {
         "abbr": "NO",
         "flags": 7,
-        "yards": 43
+        "yards": 43,
+        "points": 3.81
       },
       "away": {
         "abbr": "NYG",
         "flags": 8,
-        "yards": 95
+        "yards": 95,
+        "points": 6.01
       }
     },
     "401772745": {
@@ -753,12 +845,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 9,
-        "yards": 55
+        "yards": 55,
+        "points": 7.09
       },
       "away": {
         "abbr": "DEN",
         "flags": 12,
-        "yards": 121
+        "yards": 121,
+        "points": 8.81
       }
     },
     "401772746": {
@@ -769,12 +863,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 7,
-        "yards": 56
+        "yards": 56,
+        "points": 4.78
       },
       "away": {
         "abbr": "TB",
         "flags": 4,
-        "yards": 37
+        "yards": 37,
+        "points": 3.55
       }
     },
     "401772747": {
@@ -785,12 +881,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 8,
-        "yards": 47
+        "yards": 47,
+        "points": 4.31
       },
       "away": {
         "abbr": "TEN",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 3.47
       }
     },
     "401772748": {
@@ -801,12 +899,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 10,
-        "yards": 59
+        "yards": 59,
+        "points": 8.94
       },
       "away": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 44
+        "yards": 44,
+        "points": 5.5
       }
     },
     "401772749": {
@@ -817,12 +917,14 @@
       "home": {
         "abbr": "TB",
         "flags": 5,
-        "yards": 31
+        "yards": 31,
+        "points": 4.69
       },
       "away": {
         "abbr": "SF",
         "flags": 9,
-        "yards": 65
+        "yards": 65,
+        "points": 10.11
       }
     },
     "401772750": {
@@ -833,12 +935,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 4,
-        "yards": 45
+        "yards": 45,
+        "points": 5.5
       },
       "away": {
         "abbr": "LAC",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 5.29
       }
     },
     "401772751": {
@@ -849,12 +953,14 @@
       "home": {
         "abbr": "NO",
         "flags": 8,
-        "yards": 67
+        "yards": 67,
+        "points": 8.74
       },
       "away": {
         "abbr": "NE",
         "flags": 11,
-        "yards": 65
+        "yards": 65,
+        "points": 5.95
       }
     },
     "401772752": {
@@ -865,12 +971,14 @@
       "home": {
         "abbr": "GB",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 2.07
       },
       "away": {
         "abbr": "CIN",
         "flags": 3,
-        "yards": 17
+        "yards": 17,
+        "points": 1.49
       }
     },
     "401772753": {
@@ -881,12 +989,14 @@
       "home": {
         "abbr": "KC",
         "flags": 5,
-        "yards": 38
+        "yards": 38,
+        "points": 3.78
       },
       "away": {
         "abbr": "LV",
         "flags": 8,
-        "yards": 58
+        "yards": 58,
+        "points": 7.06
       }
     },
     "401772754": {
@@ -897,12 +1007,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 5,
-        "yards": 37
+        "yards": 37,
+        "points": 5.38
       },
       "away": {
         "abbr": "MIA",
         "flags": 11,
-        "yards": 103
+        "yards": 103,
+        "points": 7.76
       }
     },
     "401772755": {
@@ -913,12 +1025,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 3,
-        "yards": 15
+        "yards": 15,
+        "points": 1.47
       },
       "away": {
         "abbr": "NE",
         "flags": 5,
-        "yards": 36
+        "yards": 36,
+        "points": 2.56
       }
     },
     "401772756": {
@@ -929,12 +1043,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 3.29
       },
       "away": {
         "abbr": "IND",
         "flags": 3,
-        "yards": 42
+        "yards": 42,
+        "points": 4.2
       }
     },
     "401772757": {
@@ -945,12 +1061,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 12,
-        "yards": 127
+        "yards": 127,
+        "points": 14.56
       },
       "away": {
         "abbr": "NYG",
         "flags": 8,
-        "yards": 36
+        "yards": 36,
+        "points": 5.29
       }
     },
     "401772758": {
@@ -961,12 +1079,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.12
       },
       "away": {
         "abbr": "NYJ",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 3.03
       }
     },
     "401772759": {
@@ -977,12 +1097,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.62
       },
       "away": {
         "abbr": "CHI",
         "flags": 11,
-        "yards": 79
+        "yards": 79,
+        "points": 8.19
       }
     },
     "401772760": {
@@ -993,12 +1115,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 8,
-        "yards": 76
+        "yards": 76,
+        "points": 5.36
       },
       "away": {
         "abbr": "MIA",
         "flags": 4,
-        "yards": 54
+        "yards": 54,
+        "points": 3.13
       }
     },
     "401772761": {
@@ -1009,12 +1133,14 @@
       "home": {
         "abbr": "IND",
         "flags": 3,
-        "yards": 32
+        "yards": 32,
+        "points": 4.2
       },
       "away": {
         "abbr": "TEN",
         "flags": 3,
-        "yards": 34
+        "yards": 34,
+        "points": 2.28
       }
     },
     "401772762": {
@@ -1025,12 +1151,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 7,
-        "yards": 42
+        "yards": 42,
+        "points": 5.8
       },
       "away": {
         "abbr": "DAL",
         "flags": 9,
-        "yards": 80
+        "yards": 80,
+        "points": 8.68
       }
     },
     "401772763": {
@@ -1041,12 +1169,14 @@
       "home": {
         "abbr": "NE",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 0.98
       },
       "away": {
         "abbr": "ATL",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.45
       }
     },
     "401772764": {
@@ -1057,12 +1187,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 7,
-        "yards": 60
+        "yards": 60,
+        "points": 4.76
       },
       "away": {
         "abbr": "LAC",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 0.97
       }
     },
     "401772765": {
@@ -1073,12 +1205,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 7,
-        "yards": 49
+        "yards": 49,
+        "points": 8.47
       },
       "away": {
         "abbr": "CHI",
         "flags": 7,
-        "yards": 43
+        "yards": 43,
+        "points": 4.09
       }
     },
     "401772766": {
@@ -1089,12 +1223,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 8,
-        "yards": 46
+        "yards": 46,
+        "points": 3.94
       },
       "away": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 53
+        "yards": 53,
+        "points": 3.1
       }
     },
     "401772767": {
@@ -1105,12 +1241,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 5,
-        "yards": 23
+        "yards": 23,
+        "points": 3.05
       },
       "away": {
         "abbr": "SF",
         "flags": 6,
-        "yards": 34
+        "yards": 34,
+        "points": 4.06
       }
     },
     "401772768": {
@@ -1121,12 +1259,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": 2.75
       },
       "away": {
         "abbr": "KC",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 3.17
       }
     },
     "401772769": {
@@ -1137,12 +1277,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 7,
-        "yards": 61
+        "yards": 61,
+        "points": 7.92
       },
       "away": {
         "abbr": "CLE",
         "flags": 10,
-        "yards": 78
+        "yards": 78,
+        "points": 8.3
       }
     },
     "401772770": {
@@ -1153,12 +1295,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 11,
-        "yards": 80
+        "yards": 80,
+        "points": 8.74
       },
       "away": {
         "abbr": "JAX",
         "flags": 9,
-        "yards": 90
+        "yards": 90,
+        "points": 6.85
       }
     },
     "401772771": {
@@ -1169,12 +1313,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 3.86
       },
       "away": {
         "abbr": "BUF",
         "flags": 6,
-        "yards": 67
+        "yards": 67,
+        "points": 3.86
       }
     },
     "401772772": {
@@ -1185,12 +1331,14 @@
       "home": {
         "abbr": "TB",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 3.31
       },
       "away": {
         "abbr": "NE",
         "flags": 5,
-        "yards": 49
+        "yards": 49,
+        "points": 3.16
       }
     },
     "401772773": {
@@ -1201,12 +1349,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 2.13
       },
       "away": {
         "abbr": "ARI",
         "flags": 5,
-        "yards": 37
+        "yards": 37,
+        "points": 3.32
       }
     },
     "401772774": {
@@ -1217,12 +1367,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 8,
-        "yards": 76
+        "yards": 76,
+        "points": 6.13
       },
       "away": {
         "abbr": "CIN",
         "flags": 8,
-        "yards": 67
+        "yards": 67,
+        "points": 3.99
       }
     },
     "401772775": {
@@ -1233,12 +1385,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 1,
-        "yards": 5
+        "yards": 5,
+        "points": 0.83
       },
       "away": {
         "abbr": "LAC",
         "flags": 5,
-        "yards": 71
+        "yards": 71,
+        "points": 7.98
       }
     },
     "401772776": {
@@ -1249,12 +1403,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 3.65
       },
       "away": {
         "abbr": "TB",
         "flags": 2,
-        "yards": 30
+        "yards": 30,
+        "points": 2.01
       }
     },
     "401772777": {
@@ -1265,12 +1421,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 5,
-        "yards": 41
+        "yards": 41,
+        "points": 4.64
       },
       "away": {
         "abbr": "BAL",
         "flags": 4,
-        "yards": 26
+        "yards": 26,
+        "points": 3.58
       }
     },
     "401772778": {
@@ -1281,12 +1439,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 10,
-        "yards": 147
+        "yards": 147,
+        "points": 8.68
       },
       "away": {
         "abbr": "KC",
         "flags": 10,
-        "yards": 69
+        "yards": 69,
+        "points": 8.76
       }
     },
     "401772779": {
@@ -1297,12 +1457,14 @@
       "home": {
         "abbr": "KC",
         "flags": 7,
-        "yards": 57
+        "yards": 57,
+        "points": 3.21
       },
       "away": {
         "abbr": "IND",
         "flags": 11,
-        "yards": 83
+        "yards": 83,
+        "points": 8.11
       }
     },
     "401772780": {
@@ -1313,12 +1475,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 7,
-        "yards": 83
+        "yards": 83,
+        "points": 6.78
       },
       "away": {
         "abbr": "PIT",
         "flags": 6,
-        "yards": 41
+        "yards": 41,
+        "points": 3.47
       }
     },
     "401772781": {
@@ -1329,12 +1493,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 65
+        "yards": 65,
+        "points": 5.72
       },
       "away": {
         "abbr": "NE",
         "flags": 4,
-        "yards": 52
+        "yards": 52,
+        "points": 6.33
       }
     },
     "401772782": {
@@ -1345,12 +1511,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 2.93
       },
       "away": {
         "abbr": "NYJ",
         "flags": 6,
-        "yards": 81
+        "yards": 81,
+        "points": 8.26
       }
     },
     "401772783": {
@@ -1361,12 +1529,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 7,
-        "yards": 53
+        "yards": 53,
+        "points": 4.76
       },
       "away": {
         "abbr": "JAX",
         "flags": 7,
-        "yards": 60
+        "yards": 60,
+        "points": 5.91
       }
     },
     "401772784": {
@@ -1377,12 +1547,14 @@
       "home": {
         "abbr": "LV",
         "flags": 13,
-        "yards": 109
+        "yards": 109,
+        "points": 9.36
       },
       "away": {
         "abbr": "CLE",
         "flags": 8,
-        "yards": 77
+        "yards": 77,
+        "points": 5.88
       }
     },
     "401772785": {
@@ -1393,12 +1565,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.05
       },
       "away": {
         "abbr": "SF",
         "flags": 3,
-        "yards": 11
+        "yards": 11,
+        "points": 0.99
       }
     },
     "401772786": {
@@ -1409,12 +1583,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 10,
-        "yards": 86
+        "yards": 86,
+        "points": 8.18
       },
       "away": {
         "abbr": "JAX",
         "flags": 13,
-        "yards": 98
+        "yards": 98,
+        "points": 7.42
       }
     },
     "401772787": {
@@ -1425,12 +1601,14 @@
       "home": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 33
+        "yards": 33,
+        "points": 5.53
       },
       "away": {
         "abbr": "HOU",
         "flags": 9,
-        "yards": 85
+        "yards": 85,
+        "points": 7.83
       }
     },
     "401772788": {
@@ -1441,12 +1619,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 4,
-        "yards": 27
+        "yards": 27,
+        "points": 4.11
       },
       "away": {
         "abbr": "LV",
         "flags": 4,
-        "yards": 50
+        "yards": 50,
+        "points": 4.06
       }
     },
     "401772789": {
@@ -1457,12 +1637,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 67
+        "yards": 67,
+        "points": 3.76
       },
       "away": {
         "abbr": "BUF",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 2.85
       }
     },
     "401772790": {
@@ -1473,12 +1655,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 3.82
       },
       "away": {
         "abbr": "MIA",
         "flags": 5,
-        "yards": 54
+        "yards": 54,
+        "points": 4.81
       }
     },
     "401772791": {
@@ -1489,12 +1673,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 5,
-        "yards": 39
+        "yards": 39,
+        "points": 4.52
       },
       "away": {
         "abbr": "PIT",
         "flags": 7,
-        "yards": 33
+        "yards": 33,
+        "points": 4.15
       }
     },
     "401772792": {
@@ -1505,12 +1691,14 @@
       "home": {
         "abbr": "TB",
         "flags": 7,
-        "yards": 49
+        "yards": 49,
+        "points": 4.89
       },
       "away": {
         "abbr": "NO",
         "flags": 10,
-        "yards": 82
+        "yards": 82,
+        "points": 8.95
       }
     },
     "401772793": {
@@ -1521,12 +1709,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 8,
-        "yards": 64
+        "yards": 64,
+        "points": 7.08
       },
       "away": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 3.48
       }
     },
     "401772794": {
@@ -1537,12 +1727,14 @@
       "home": {
         "abbr": "LV",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 3.19
       },
       "away": {
         "abbr": "DEN",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 6.41
       }
     },
     "401772795": {
@@ -1553,12 +1745,14 @@
       "home": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 65
+        "yards": 65,
+        "points": 5.6
       },
       "away": {
         "abbr": "BUF",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.73
       }
     },
     "401772796": {
@@ -1569,12 +1763,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 2.61
       },
       "away": {
         "abbr": "BAL",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 2.5
       }
     },
     "401772797": {
@@ -1585,12 +1781,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 5,
-        "yards": 60
+        "yards": 60,
+        "points": 7.07
       },
       "away": {
         "abbr": "NYJ",
         "flags": 6,
-        "yards": 44
+        "yards": 44,
+        "points": 2.48
       }
     },
     "401772798": {
@@ -1601,12 +1799,14 @@
       "home": {
         "abbr": "KC",
         "flags": 9,
-        "yards": 64
+        "yards": 64,
+        "points": 2.56
       },
       "away": {
         "abbr": "LAC",
         "flags": 5,
-        "yards": 50
+        "yards": 50,
+        "points": 4.86
       }
     },
     "401772799": {
@@ -1617,12 +1817,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 5,
-        "yards": 34
+        "yards": 34,
+        "points": 3.69
       },
       "away": {
         "abbr": "IND",
         "flags": 3,
-        "yards": 14
+        "yards": 14,
+        "points": 1.82
       }
     },
     "401772800": {
@@ -1633,12 +1835,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 6,
-        "yards": 60
+        "yards": 60,
+        "points": 4.75
       },
       "away": {
         "abbr": "GB",
         "flags": 10,
-        "yards": 72
+        "yards": 72,
+        "points": 6.12
       }
     },
     "401772801": {
@@ -1649,12 +1853,14 @@
       "home": {
         "abbr": "NO",
         "flags": 3,
-        "yards": 30
+        "yards": 30,
+        "points": 2.58
       },
       "away": {
         "abbr": "NYJ",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 5.56
       }
     },
     "401772802": {
@@ -1665,12 +1871,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 5,
-        "yards": 44
+        "yards": 44,
+        "points": 4.3
       },
       "away": {
         "abbr": "BUF",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 4.04
       }
     },
     "401772803": {
@@ -1681,12 +1889,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 12,
-        "yards": 82
+        "yards": 82,
+        "points": 7.65
       },
       "away": {
         "abbr": "KC",
         "flags": 10,
-        "yards": 59
+        "yards": 59,
+        "points": 6.67
       }
     },
     "401772804": {
@@ -1697,12 +1907,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 28
+        "yards": 28,
+        "points": 3.62
       },
       "away": {
         "abbr": "NE",
         "flags": 5,
-        "yards": 50
+        "yards": 50,
+        "points": 3.13
       }
     },
     "401772805": {
@@ -1713,12 +1925,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 4,
-        "yards": 29
+        "yards": 29,
+        "points": 1.58
       },
       "away": {
         "abbr": "LV",
         "flags": 9,
-        "yards": 85
+        "yards": 85,
+        "points": 8
       }
     },
     "401772806": {
@@ -1729,12 +1943,14 @@
       "home": {
         "abbr": "DET",
         "flags": 7,
-        "yards": 40
+        "yards": 40,
+        "points": 7.93
       },
       "away": {
         "abbr": "PIT",
         "flags": 8,
-        "yards": 89
+        "yards": 89,
+        "points": 6.84
       }
     },
     "401772807": {
@@ -1745,12 +1961,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 5.41
       },
       "away": {
         "abbr": "PIT",
         "flags": 4,
-        "yards": 34
+        "yards": 34,
+        "points": 3.42
       }
     },
     "401772808": {
@@ -1761,12 +1979,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 5,
-        "yards": 53
+        "yards": 53,
+        "points": 4.93
       },
       "away": {
         "abbr": "NE",
         "flags": 2,
-        "yards": 20
+        "yards": 20,
+        "points": 1.29
       }
     },
     "401772809": {
@@ -1777,12 +1997,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 2.43
       },
       "away": {
         "abbr": "NO",
         "flags": 6,
-        "yards": 84
+        "yards": 84,
+        "points": 7.26
       }
     },
     "401772810": {
@@ -1793,12 +2015,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 12,
-        "yards": 127
+        "yards": 127,
+        "points": 8.85
       },
       "away": {
         "abbr": "MIN",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 5.81
       }
     },
     "401772811": {
@@ -1809,12 +2033,14 @@
       "home": {
         "abbr": "LV",
         "flags": 5,
-        "yards": 47
+        "yards": 47,
+        "points": 4.96
       },
       "away": {
         "abbr": "LAC",
         "flags": 6,
-        "yards": 33
+        "yards": 33,
+        "points": 3.89
       }
     },
     "401772812": {
@@ -1825,12 +2051,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 3,
-        "yards": 10
+        "yards": 10,
+        "points": 1.14
       },
       "away": {
         "abbr": "DET",
         "flags": 8,
-        "yards": 68
+        "yards": 68,
+        "points": 7.32
       }
     },
     "401772813": {
@@ -1841,12 +2069,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 3.05
       },
       "away": {
         "abbr": "NYJ",
         "flags": 13,
-        "yards": 101
+        "yards": 101,
+        "points": 8.55
       }
     },
     "401772814": {
@@ -1857,12 +2087,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.31
       },
       "away": {
         "abbr": "KC",
         "flags": 13,
-        "yards": 109
+        "yards": 109,
+        "points": 10.27
       }
     },
     "401772815": {
@@ -1873,12 +2105,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 2.5
       },
       "away": {
         "abbr": "BUF",
         "flags": 8,
-        "yards": 64
+        "yards": 64,
+        "points": 5.43
       }
     },
     "401772816": {
@@ -1889,12 +2123,14 @@
       "home": {
         "abbr": "DET",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 5.37
       },
       "away": {
         "abbr": "TB",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 4.39
       }
     },
     "401772817": {
@@ -1905,12 +2141,14 @@
       "home": {
         "abbr": "KC",
         "flags": 9,
-        "yards": 95
+        "yards": 95,
+        "points": 1.02
       },
       "away": {
         "abbr": "WSH",
         "flags": 3,
-        "yards": 35
+        "yards": 35,
+        "points": 1.82
       }
     },
     "401772818": {
@@ -1921,12 +2159,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": 4.05
       },
       "away": {
         "abbr": "ARI",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 0.78
       }
     },
     "401772819": {
@@ -1937,12 +2177,14 @@
       "home": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 3.36
       },
       "away": {
         "abbr": "DAL",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": -2.89
       }
     },
     "401772820": {
@@ -1953,12 +2195,14 @@
       "home": {
         "abbr": "SF",
         "flags": 2,
-        "yards": 6
+        "yards": 6,
+        "points": 0.36
       },
       "away": {
         "abbr": "CAR",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 2.83
       }
     },
     "401772821": {
@@ -1969,12 +2213,14 @@
       "home": {
         "abbr": "NE",
         "flags": 3,
-        "yards": 30
+        "yards": 30,
+        "points": 2.76
       },
       "away": {
         "abbr": "NYG",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 2.13
       }
     },
     "401772822": {
@@ -1985,12 +2231,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 7,
-        "yards": 55
+        "yards": 55,
+        "points": 7.91
       },
       "away": {
         "abbr": "PHI",
         "flags": 6,
-        "yards": 53
+        "yards": 53,
+        "points": 6.13
       }
     },
     "401772823": {
@@ -2001,12 +2249,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.59
       },
       "away": {
         "abbr": "MIA",
         "flags": 6,
-        "yards": 31
+        "yards": 31,
+        "points": 4.46
       }
     },
     "401772824": {
@@ -2017,12 +2267,14 @@
       "home": {
         "abbr": "IND",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.22
       },
       "away": {
         "abbr": "SF",
         "flags": 2,
-        "yards": 36
+        "yards": 36,
+        "points": 2.3
       }
     },
     "401772825": {
@@ -2033,12 +2285,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 7,
-        "yards": 42
+        "yards": 42,
+        "points": -0.4
       },
       "away": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 3.27
       }
     },
     "401772826": {
@@ -2049,12 +2303,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 12,
-        "yards": 93
+        "yards": 93,
+        "points": 2.36
       },
       "away": {
         "abbr": "HOU",
         "flags": 10,
-        "yards": 105
+        "yards": 105,
+        "points": 4.35
       }
     },
     "401772827": {
@@ -2065,12 +2321,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 12,
-        "yards": 89
+        "yards": 89,
+        "points": 15.08
       },
       "away": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 4.43
       }
     },
     "401772828": {
@@ -2081,12 +2339,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 11,
-        "yards": 93
+        "yards": 93,
+        "points": 9.85
       },
       "away": {
         "abbr": "CAR",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 2.61
       }
     },
     "401772829": {
@@ -2097,12 +2357,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 7,
-        "yards": 53
+        "yards": 53,
+        "points": 4.06
       },
       "away": {
         "abbr": "CIN",
         "flags": 7,
-        "yards": 33
+        "yards": 33,
+        "points": 4.76
       }
     },
     "401772830": {
@@ -2113,12 +2375,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 8,
-        "yards": 55
+        "yards": 55,
+        "points": 4.23
       },
       "away": {
         "abbr": "TB",
         "flags": 5,
-        "yards": 60
+        "yards": 60,
+        "points": 4.08
       }
     },
     "401772831": {
@@ -2129,12 +2393,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 2.15
       },
       "away": {
         "abbr": "SF",
         "flags": 9,
-        "yards": 61
+        "yards": 61,
+        "points": 3.18
       }
     },
     "401772832": {
@@ -2145,12 +2411,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.33
       },
       "away": {
         "abbr": "TEN",
         "flags": 13,
-        "yards": 131
+        "yards": 131,
+        "points": 11.28
       }
     },
     "401772833": {
@@ -2161,12 +2429,14 @@
       "home": {
         "abbr": "NO",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 5.13
       },
       "away": {
         "abbr": "SF",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 4.58
       }
     },
     "401772834": {
@@ -2177,12 +2447,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 12,
-        "yards": 106
+        "yards": 106,
+        "points": 6.25
       },
       "away": {
         "abbr": "NYG",
         "flags": 14,
-        "yards": 160
+        "yards": 160,
+        "points": 7.99
       }
     },
     "401772835": {
@@ -2193,12 +2465,14 @@
       "home": {
         "abbr": "DET",
         "flags": 3,
-        "yards": 28
+        "yards": 28,
+        "points": 2.62
       },
       "away": {
         "abbr": "CHI",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 5.16
       }
     },
     "401772836": {
@@ -2209,12 +2483,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.37
       },
       "away": {
         "abbr": "SEA",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 1.67
       }
     },
     "401772837": {
@@ -2225,12 +2501,14 @@
       "home": {
         "abbr": "KC",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 4.69
       },
       "away": {
         "abbr": "PHI",
         "flags": 6,
-        "yards": 48
+        "yards": 48,
+        "points": 4.19
       }
     },
     "401772838": {
@@ -2241,12 +2519,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": -2.59
       },
       "away": {
         "abbr": "ATL",
         "flags": 3,
-        "yards": 23
+        "yards": 23,
+        "points": 3.46
       }
     },
     "401772839": {
@@ -2257,12 +2537,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 5,
-        "yards": 50
+        "yards": 50,
+        "points": 2.96
       },
       "away": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 41
+        "yards": 41,
+        "points": 1.88
       }
     },
     "401772840": {
@@ -2273,12 +2555,14 @@
       "home": {
         "abbr": "TB",
         "flags": 14,
-        "yards": 124
+        "yards": 124,
+        "points": 10.28
       },
       "away": {
         "abbr": "NYJ",
         "flags": 7,
-        "yards": 81
+        "yards": 81,
+        "points": 6.84
       }
     },
     "401772841": {
@@ -2289,12 +2573,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 5.2
       },
       "away": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 54
+        "yards": 54,
+        "points": 8.78
       }
     },
     "401772842": {
@@ -2305,12 +2591,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 8,
-        "yards": 90
+        "yards": 90,
+        "points": 8.01
       },
       "away": {
         "abbr": "GB",
         "flags": 14,
-        "yards": 75
+        "yards": 75,
+        "points": 8.44
       }
     },
     "401772843": {
@@ -2321,12 +2609,14 @@
       "home": {
         "abbr": "SF",
         "flags": 5,
-        "yards": 69
+        "yards": 69,
+        "points": 7.91
       },
       "away": {
         "abbr": "ARI",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 4.34
       }
     },
     "401772844": {
@@ -2337,12 +2627,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 6,
-        "yards": 41
+        "yards": 41,
+        "points": 5.19
       },
       "away": {
         "abbr": "DAL",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.76
       }
     },
     "401772845": {
@@ -2353,12 +2645,14 @@
       "home": {
         "abbr": "TB",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.39
       },
       "away": {
         "abbr": "PHI",
         "flags": 8,
-        "yards": 83
+        "yards": 83,
+        "points": 4.26
       }
     },
     "401772846": {
@@ -2369,12 +2663,14 @@
       "home": {
         "abbr": "DET",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 4.11
       },
       "away": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 44
+        "yards": 44,
+        "points": 2.88
       }
     },
     "401772847": {
@@ -2385,12 +2681,14 @@
       "home": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 3.83
       },
       "away": {
         "abbr": "CAR",
         "flags": 5,
-        "yards": 29
+        "yards": 29,
+        "points": 3.69
       }
     },
     "401772848": {
@@ -2401,12 +2699,14 @@
       "home": {
         "abbr": "SF",
         "flags": 5,
-        "yards": 54
+        "yards": 54,
+        "points": 4.74
       },
       "away": {
         "abbr": "JAX",
         "flags": 12,
-        "yards": 90
+        "yards": 90,
+        "points": 4.38
       }
     },
     "401772849": {
@@ -2417,12 +2717,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 7,
-        "yards": 63
+        "yards": 63,
+        "points": 5.75
       },
       "away": {
         "abbr": "IND",
         "flags": 11,
-        "yards": 88
+        "yards": 88,
+        "points": 5.98
       }
     },
     "401772850": {
@@ -2433,12 +2735,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 10,
-        "yards": 61
+        "yards": 61,
+        "points": 5.03
       },
       "away": {
         "abbr": "DAL",
         "flags": 11,
-        "yards": 91
+        "yards": 91,
+        "points": 1.32
       }
     },
     "401772851": {
@@ -2449,12 +2753,14 @@
       "home": {
         "abbr": "IND",
         "flags": 9,
-        "yards": 77
+        "yards": 77,
+        "points": 5.98
       },
       "away": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 65
+        "yards": 65,
+        "points": 4.74
       }
     },
     "401772852": {
@@ -2465,12 +2771,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 8,
-        "yards": 46
+        "yards": 46,
+        "points": 3.64
       },
       "away": {
         "abbr": "MIA",
         "flags": 9,
-        "yards": 64
+        "yards": 64,
+        "points": 3.17
       }
     },
     "401772853": {
@@ -2481,12 +2789,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 10,
-        "yards": 85
+        "yards": 85,
+        "points": 8.17
       },
       "away": {
         "abbr": "WSH",
         "flags": 7,
-        "yards": 48
+        "yards": 48,
+        "points": 7.1
       }
     },
     "401772854": {
@@ -2497,12 +2807,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 30
+        "yards": 30,
+        "points": 4.94
       },
       "away": {
         "abbr": "DET",
         "flags": 8,
-        "yards": 56
+        "yards": 56,
+        "points": 7.33
       }
     },
     "401772855": {
@@ -2513,12 +2825,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 80
+        "yards": 80,
+        "points": 6.58
       },
       "away": {
         "abbr": "LAR",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 4.55
       }
     },
     "401772856": {
@@ -2529,12 +2843,14 @@
       "home": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.54
       },
       "away": {
         "abbr": "ARI",
         "flags": 7,
-        "yards": 65
+        "yards": 65,
+        "points": 4.47
       }
     },
     "401772857": {
@@ -2545,12 +2861,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 10,
-        "yards": 76
+        "yards": 76,
+        "points": 7.94
       },
       "away": {
         "abbr": "SEA",
         "flags": 7,
-        "yards": 56
+        "yards": 56,
+        "points": 3.23
       }
     },
     "401772858": {
@@ -2561,12 +2879,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 6,
-        "yards": 57
+        "yards": 57,
+        "points": 10.47
       },
       "away": {
         "abbr": "DAL",
         "flags": 6,
-        "yards": 37
+        "yards": 37,
+        "points": 4.16
       }
     },
     "401772859": {
@@ -2577,12 +2897,14 @@
       "home": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 27
+        "yards": 27,
+        "points": 5.11
       },
       "away": {
         "abbr": "TEN",
         "flags": 7,
-        "yards": 34
+        "yards": 34,
+        "points": 6.12
       }
     },
     "401772860": {
@@ -2593,12 +2915,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 5,
-        "yards": 26
+        "yards": 26,
+        "points": 2.8
       },
       "away": {
         "abbr": "CAR",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.64
       }
     },
     "401772861": {
@@ -2609,12 +2933,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 10,
-        "yards": 92
+        "yards": 92,
+        "points": 10.05
       },
       "away": {
         "abbr": "NO",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 2.52
       }
     },
     "401772862": {
@@ -2625,12 +2951,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 30
+        "yards": 30,
+        "points": 4.1
       },
       "away": {
         "abbr": "PHI",
         "flags": 8,
-        "yards": 64
+        "yards": 64,
+        "points": 4.72
       }
     },
     "401772863": {
@@ -2641,12 +2969,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": 4.65
       },
       "away": {
         "abbr": "GB",
         "flags": 10,
-        "yards": 94
+        "yards": 94,
+        "points": 8.87
       }
     },
     "401772864": {
@@ -2657,12 +2987,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 10,
-        "yards": 79
+        "yards": 79,
+        "points": 8.38
       },
       "away": {
         "abbr": "WSH",
         "flags": 11,
-        "yards": 118
+        "yards": 118,
+        "points": 10.68
       }
     },
     "401772865": {
@@ -2673,12 +3005,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 2.82
       },
       "away": {
         "abbr": "BUF",
         "flags": 7,
-        "yards": 60
+        "yards": 60,
+        "points": 4.88
       }
     },
     "401772866": {
@@ -2689,12 +3023,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 8,
-        "yards": 55
+        "yards": 55,
+        "points": 5.53
       },
       "away": {
         "abbr": "SF",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 1.9
       }
     },
     "401772867": {
@@ -2705,12 +3041,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 2.79
       },
       "away": {
         "abbr": "NYG",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 5.02
       }
     },
     "401772868": {
@@ -2721,12 +3059,14 @@
       "home": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 4.31
       },
       "away": {
         "abbr": "CLE",
         "flags": 5,
-        "yards": 31
+        "yards": 31,
+        "points": 5.39
       }
     },
     "401772869": {
@@ -2737,12 +3077,14 @@
       "home": {
         "abbr": "NO",
         "flags": 8,
-        "yards": 40
+        "yards": 40,
+        "points": 3.45
       },
       "away": {
         "abbr": "TB",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.3
       }
     },
     "401772870": {
@@ -2753,12 +3095,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 4,
-        "yards": 29
+        "yards": 29,
+        "points": 4.58
       },
       "away": {
         "abbr": "DEN",
         "flags": 4,
-        "yards": 41
+        "yards": 41,
+        "points": 4.43
       }
     },
     "401772871": {
@@ -2769,12 +3113,14 @@
       "home": {
         "abbr": "DET",
         "flags": 10,
-        "yards": 76
+        "yards": 76,
+        "points": 8.06
       },
       "away": {
         "abbr": "MIN",
         "flags": 7,
-        "yards": 56
+        "yards": 56,
+        "points": 5.11
       }
     },
     "401772872": {
@@ -2785,12 +3131,14 @@
       "home": {
         "abbr": "GB",
         "flags": 7,
-        "yards": 42
+        "yards": 42,
+        "points": 4.24
       },
       "away": {
         "abbr": "CAR",
         "flags": 5,
-        "yards": 39
+        "yards": 39,
+        "points": 1.69
       }
     },
     "401772873": {
@@ -2801,12 +3149,14 @@
       "home": {
         "abbr": "LV",
         "flags": 7,
-        "yards": 55
+        "yards": 55,
+        "points": 4.29
       },
       "away": {
         "abbr": "JAX",
         "flags": 9,
-        "yards": 80
+        "yards": 80,
+        "points": 6.88
       }
     },
     "401772874": {
@@ -2817,12 +3167,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 3,
-        "yards": 32
+        "yards": 32,
+        "points": 1.43
       },
       "away": {
         "abbr": "NO",
         "flags": 5,
-        "yards": 33
+        "yards": 33,
+        "points": 5.13
       }
     },
     "401772875": {
@@ -2833,12 +3185,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 2.17
       },
       "away": {
         "abbr": "NYG",
         "flags": 10,
-        "yards": 69
+        "yards": 69,
+        "points": 3.96
       }
     },
     "401772876": {
@@ -2849,12 +3203,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 13,
-        "yards": 102
+        "yards": 102,
+        "points": 8.05
       },
       "away": {
         "abbr": "BAL",
         "flags": 5,
-        "yards": 62
+        "yards": 62,
+        "points": 4.39
       }
     },
     "401772877": {
@@ -2865,12 +3221,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 1,
-        "yards": 5
+        "yards": 5,
+        "points": 0.09
       },
       "away": {
         "abbr": "NO",
         "flags": 6,
-        "yards": 60
+        "yards": 60,
+        "points": 5.93
       }
     },
     "401772878": {
@@ -2881,12 +3239,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 8,
-        "yards": 61
+        "yards": 61,
+        "points": 5.29
       },
       "away": {
         "abbr": "DET",
         "flags": 3,
-        "yards": 1
+        "yards": 1,
+        "points": -0.51
       }
     },
     "401772879": {
@@ -2897,12 +3257,14 @@
       "home": {
         "abbr": "SF",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 4.31
       },
       "away": {
         "abbr": "LAR",
         "flags": 0,
-        "yards": 0
+        "yards": 0,
+        "points": 0
       }
     },
     "401772880": {
@@ -2913,12 +3275,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.21
       },
       "away": {
         "abbr": "CHI",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 2.84
       }
     },
     "401772881": {
@@ -2929,12 +3293,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 9,
-        "yards": 62
+        "yards": 62,
+        "points": 6.83
       },
       "away": {
         "abbr": "HOU",
         "flags": 5,
-        "yards": 53
+        "yards": 53,
+        "points": 5.33
       }
     },
     "401772882": {
@@ -2945,12 +3311,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 6,
-        "yards": 44
+        "yards": 44,
+        "points": 4.53
       },
       "away": {
         "abbr": "CAR",
         "flags": 8,
-        "yards": 49
+        "yards": 49,
+        "points": 4.95
       }
     },
     "401772883": {
@@ -2961,12 +3329,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 77
+        "yards": 77,
+        "points": 5.64
       },
       "away": {
         "abbr": "GB",
         "flags": 5,
-        "yards": 48
+        "yards": 48,
+        "points": 4.77
       }
     },
     "401772884": {
@@ -2977,12 +3347,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 6,
-        "yards": 43
+        "yards": 43,
+        "points": 3.53
       },
       "away": {
         "abbr": "SEA",
         "flags": 6,
-        "yards": 47
+        "yards": 47,
+        "points": 3.37
       }
     },
     "401772885": {
@@ -2993,12 +3365,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 17,
-        "yards": 130
+        "yards": 130,
+        "points": 8.72
       },
       "away": {
         "abbr": "SF",
         "flags": 1,
-        "yards": 15
+        "yards": 15,
+        "points": 1.95
       }
     },
     "401772886": {
@@ -3009,12 +3383,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 10,
-        "yards": 63
+        "yards": 63,
+        "points": 6.12
       },
       "away": {
         "abbr": "SEA",
         "flags": 11,
-        "yards": 69
+        "yards": 69,
+        "points": 5.06
       }
     },
     "401772887": {
@@ -3025,12 +3401,14 @@
       "home": {
         "abbr": "GB",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 0.97
       },
       "away": {
         "abbr": "MIN",
         "flags": 2,
-        "yards": 29
+        "yards": 29,
+        "points": 1.84
       }
     },
     "401772888": {
@@ -3041,12 +3419,14 @@
       "home": {
         "abbr": "DET",
         "flags": 9,
-        "yards": 81
+        "yards": 81,
+        "points": 8.42
       },
       "away": {
         "abbr": "NYG",
         "flags": 7,
-        "yards": 59
+        "yards": 59,
+        "points": 4.93
       }
     },
     "401772889": {
@@ -3057,12 +3437,14 @@
       "home": {
         "abbr": "NO",
         "flags": 4,
-        "yards": 36
+        "yards": 36,
+        "points": 4.3
       },
       "away": {
         "abbr": "ATL",
         "flags": 9,
-        "yards": 82
+        "yards": 82,
+        "points": 5.04
       }
     },
     "401772890": {
@@ -3073,12 +3455,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 8,
-        "yards": 69
+        "yards": 69,
+        "points": 6.74
       },
       "away": {
         "abbr": "PHI",
         "flags": 14,
-        "yards": 96
+        "yards": 96,
+        "points": 7.64
       }
     },
     "401772891": {
@@ -3089,12 +3473,14 @@
       "home": {
         "abbr": "DET",
         "flags": 5,
-        "yards": 22
+        "yards": 22,
+        "points": 3.31
       },
       "away": {
         "abbr": "GB",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 2.4
       }
     },
     "401772892": {
@@ -3105,12 +3491,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 3,
-        "yards": 15
+        "yards": 15,
+        "points": 1.97
       },
       "away": {
         "abbr": "NO",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 2.58
       }
     },
     "401772893": {
@@ -3121,12 +3509,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 9,
-        "yards": 59
+        "yards": 59,
+        "points": 7.12
       },
       "away": {
         "abbr": "ATL",
         "flags": 1,
-        "yards": 27
+        "yards": 27,
+        "points": 2.07
       }
     },
     "401772894": {
@@ -3137,12 +3527,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 7,
-        "yards": 70
+        "yards": 70,
+        "points": 1.23
       },
       "away": {
         "abbr": "LAR",
         "flags": 1,
-        "yards": 5
+        "yards": 5,
+        "points": 0.53
       }
     },
     "401772895": {
@@ -3153,12 +3545,14 @@
       "home": {
         "abbr": "TB",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 4.85
       },
       "away": {
         "abbr": "ARI",
         "flags": 4,
-        "yards": 33
+        "yards": 33,
+        "points": 2.24
       }
     },
     "401772896": {
@@ -3169,12 +3563,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 1.89
       },
       "away": {
         "abbr": "MIN",
         "flags": 10,
-        "yards": 80
+        "yards": 80,
+        "points": 3.68
       }
     },
     "401772897": {
@@ -3185,12 +3581,14 @@
       "home": {
         "abbr": "GB",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": 4.89
       },
       "away": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 17
+        "yards": 17,
+        "points": 2.24
       }
     },
     "401772898": {
@@ -3201,12 +3599,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 3.88
       },
       "away": {
         "abbr": "TEN",
         "flags": 11,
-        "yards": 85
+        "yards": 85,
+        "points": 8.16
       }
     },
     "401772899": {
@@ -3217,12 +3617,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 24
+        "yards": 24,
+        "points": 2.39
       },
       "away": {
         "abbr": "WSH",
         "flags": 4,
-        "yards": 34
+        "yards": 34,
+        "points": 2.2
       }
     },
     "401772900": {
@@ -3233,12 +3635,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 8,
-        "yards": 56
+        "yards": 56,
+        "points": 4.68
       },
       "away": {
         "abbr": "SEA",
         "flags": 6,
-        "yards": 60
+        "yards": 60,
+        "points": 6.67
       }
     },
     "401772901": {
@@ -3249,12 +3653,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 7,
-        "yards": 42
+        "yards": 42,
+        "points": 3.4
       },
       "away": {
         "abbr": "LAR",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 2.24
       }
     },
     "401772902": {
@@ -3265,12 +3671,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 6,
-        "yards": 68
+        "yards": 68,
+        "points": 4.56
       },
       "away": {
         "abbr": "CIN",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 6.46
       }
     },
     "401772903": {
@@ -3281,12 +3689,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 5.11
       },
       "away": {
         "abbr": "ARI",
         "flags": 2,
-        "yards": 34
+        "yards": 34,
+        "points": 2.64
       }
     },
     "401772904": {
@@ -3297,12 +3707,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.4
       },
       "away": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 21
+        "yards": 21,
+        "points": 2.25
       }
     },
     "401772905": {
@@ -3313,12 +3725,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 62
+        "yards": 62,
+        "points": 4.29
       },
       "away": {
         "abbr": "WSH",
         "flags": 11,
-        "yards": 67
+        "yards": 67,
+        "points": 6.74
       }
     },
     "401772906": {
@@ -3329,12 +3743,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 3,
-        "yards": 35
+        "yards": 35,
+        "points": 3.22
       },
       "away": {
         "abbr": "LV",
         "flags": 3,
-        "yards": 39
+        "yards": 39,
+        "points": 4.07
       }
     },
     "401772907": {
@@ -3345,12 +3761,14 @@
       "home": {
         "abbr": "SF",
         "flags": 6,
-        "yards": 30
+        "yards": 30,
+        "points": 3.36
       },
       "away": {
         "abbr": "TEN",
         "flags": 7,
-        "yards": 57
+        "yards": 57,
+        "points": 6.89
       }
     },
     "401772908": {
@@ -3361,12 +3779,14 @@
       "home": {
         "abbr": "NO",
         "flags": 9,
-        "yards": 78
+        "yards": 78,
+        "points": 4.8
       },
       "away": {
         "abbr": "CAR",
         "flags": 11,
-        "yards": 103
+        "yards": 103,
+        "points": 10.99
       }
     },
     "401772909": {
@@ -3377,12 +3797,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 2,
-        "yards": 8
+        "yards": 8,
+        "points": 3.31
       },
       "away": {
         "abbr": "DET",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.3
       }
     },
     "401772910": {
@@ -3393,12 +3815,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.25
       },
       "away": {
         "abbr": "LAC",
         "flags": 4,
-        "yards": 34
+        "yards": 34,
+        "points": 3.66
       }
     },
     "401772911": {
@@ -3409,12 +3833,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 11,
-        "yards": 74
+        "yards": 74,
+        "points": 8.55
       },
       "away": {
         "abbr": "MIN",
         "flags": 11,
-        "yards": 90
+        "yards": 90,
+        "points": 10.27
       }
     },
     "401772912": {
@@ -3425,12 +3851,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 5.64
       },
       "away": {
         "abbr": "TB",
         "flags": 8,
-        "yards": 56
+        "yards": 56,
+        "points": 4.17
       }
     },
     "401772913": {
@@ -3441,12 +3869,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 6,
-        "yards": 61
+        "yards": 61,
+        "points": 6.22
       },
       "away": {
         "abbr": "JAX",
         "flags": 2,
-        "yards": 20
+        "yards": 20,
+        "points": 1.81
       }
     },
     "401772914": {
@@ -3457,12 +3887,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 5,
-        "yards": 14
+        "yards": 14,
+        "points": 3.54
       },
       "away": {
         "abbr": "ATL",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 2.68
       }
     },
     "401772915": {
@@ -3473,12 +3905,14 @@
       "home": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 3.74
       },
       "away": {
         "abbr": "JAX",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": 4.08
       }
     },
     "401772916": {
@@ -3489,12 +3923,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 10,
-        "yards": 77
+        "yards": 77,
+        "points": 4.18
       },
       "away": {
         "abbr": "TB",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 2.99
       }
     },
     "401772917": {
@@ -3505,12 +3941,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": 3.88
       },
       "away": {
         "abbr": "PHI",
         "flags": 3,
-        "yards": 36
+        "yards": 36,
+        "points": 3.3
       }
     },
     "401772918": {
@@ -3521,12 +3959,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 5,
-        "yards": 38
+        "yards": 38,
+        "points": 3.67
       },
       "away": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 51
+        "yards": 51,
+        "points": 6.9
       }
     },
     "401772919": {
@@ -3537,12 +3977,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 5.16
       },
       "away": {
         "abbr": "ATL",
         "flags": 5,
-        "yards": 29
+        "yards": 29,
+        "points": 2.44
       }
     },
     "401772920": {
@@ -3553,12 +3995,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 7,
-        "yards": 82
+        "yards": 82,
+        "points": 6.44
       },
       "away": {
         "abbr": "KC",
         "flags": 8,
-        "yards": 85
+        "yards": 85,
+        "points": 7.64
       }
     },
     "401772921": {
@@ -3569,12 +4013,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 11,
-        "yards": 95
+        "yards": 95,
+        "points": 9.46
       },
       "away": {
         "abbr": "GB",
         "flags": 7,
-        "yards": 53
+        "yards": 53,
+        "points": 4.97
       }
     },
     "401772922": {
@@ -3585,12 +4031,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 11,
-        "yards": 90
+        "yards": 90,
+        "points": 7.8
       },
       "away": {
         "abbr": "NE",
         "flags": 8,
-        "yards": 93
+        "yards": 93,
+        "points": 7.06
       }
     },
     "401772923": {
@@ -3601,12 +4049,14 @@
       "home": {
         "abbr": "KC",
         "flags": 0,
-        "yards": 0
+        "yards": 0,
+        "points": 0
       },
       "away": {
         "abbr": "DET",
         "flags": 4,
-        "yards": 38
+        "yards": 38,
+        "points": 4.65
       }
     },
     "401772924": {
@@ -3617,12 +4067,14 @@
       "home": {
         "abbr": "SF",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 2.91
       },
       "away": {
         "abbr": "ATL",
         "flags": 6,
-        "yards": 43
+        "yards": 43,
+        "points": 5
       }
     },
     "401772925": {
@@ -3633,12 +4085,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 6,
-        "yards": 65
+        "yards": 65,
+        "points": 5.18
       },
       "away": {
         "abbr": "GB",
         "flags": 5,
-        "yards": 47
+        "yards": 47,
+        "points": 4.51
       }
     },
     "401772926": {
@@ -3649,12 +4103,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 8,
-        "yards": 87
+        "yards": 87,
+        "points": 7.58
       },
       "away": {
         "abbr": "SEA",
         "flags": 5,
-        "yards": 44
+        "yards": 44,
+        "points": 3.89
       }
     },
     "401772927": {
@@ -3665,12 +4121,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 8,
-        "yards": 55
+        "yards": 55,
+        "points": 4.06
       },
       "away": {
         "abbr": "PIT",
         "flags": 4,
-        "yards": 29
+        "yards": 29,
+        "points": 2.58
       }
     },
     "401772928": {
@@ -3681,12 +4139,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 9,
-        "yards": 78
+        "yards": 78,
+        "points": 6.09
       },
       "away": {
         "abbr": "DET",
         "flags": 5,
-        "yards": 48
+        "yards": 48,
+        "points": 1.8
       }
     },
     "401772929": {
@@ -3697,12 +4157,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 32
+        "yards": 32,
+        "points": 5.07
       },
       "away": {
         "abbr": "TB",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 1.07
       }
     },
     "401772930": {
@@ -3713,12 +4175,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 53
+        "yards": 53,
+        "points": 4.88
       },
       "away": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 3.43
       }
     },
     "401772931": {
@@ -3729,12 +4193,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 3.82
       },
       "away": {
         "abbr": "DEN",
         "flags": 5,
-        "yards": 33
+        "yards": 33,
+        "points": 5.81
       }
     },
     "401772932": {
@@ -3745,12 +4211,14 @@
       "home": {
         "abbr": "KC",
         "flags": 5,
-        "yards": 20
+        "yards": 20,
+        "points": 2.78
       },
       "away": {
         "abbr": "HOU",
         "flags": 8,
-        "yards": 59
+        "yards": 59,
+        "points": 6.24
       }
     },
     "401772933": {
@@ -3761,12 +4229,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 7,
-        "yards": 58
+        "yards": 58,
+        "points": 5.34
       },
       "away": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 17
+        "yards": 17,
+        "points": 1.73
       }
     },
     "401772934": {
@@ -3777,12 +4247,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 2.34
       },
       "away": {
         "abbr": "CIN",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 0.85
       }
     },
     "401772935": {
@@ -3793,12 +4265,14 @@
       "home": {
         "abbr": "SF",
         "flags": 5,
-        "yards": 55
+        "yards": 55,
+        "points": 3.62
       },
       "away": {
         "abbr": "CHI",
         "flags": 7,
-        "yards": 39
+        "yards": 39,
+        "points": 5.03
       }
     },
     "401772936": {
@@ -3809,12 +4283,14 @@
       "home": {
         "abbr": "GB",
         "flags": 10,
-        "yards": 77
+        "yards": 77,
+        "points": 9.46
       },
       "away": {
         "abbr": "WSH",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 2.78
       }
     },
     "401772937": {
@@ -3825,12 +4301,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 3,
-        "yards": 35
+        "yards": 35,
+        "points": 1.97
       },
       "away": {
         "abbr": "MIA",
         "flags": 6,
-        "yards": 57
+        "yards": 57,
+        "points": 5.26
       }
     },
     "401772938": {
@@ -3841,12 +4319,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 7,
-        "yards": 46
+        "yards": 46,
+        "points": 6.09
       },
       "away": {
         "abbr": "SEA",
         "flags": 6,
-        "yards": 74
+        "yards": 74,
+        "points": 5.87
       }
     },
     "401772939": {
@@ -3857,12 +4337,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 5,
-        "yards": 36
+        "yards": 36,
+        "points": 3.96
       },
       "away": {
         "abbr": "SF",
         "flags": 8,
-        "yards": 44
+        "yards": 44,
+        "points": 4.45
       }
     },
     "401772940": {
@@ -3873,12 +4355,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 55
+        "yards": 55,
+        "points": 3
       },
       "away": {
         "abbr": "PHI",
         "flags": 4,
-        "yards": 46
+        "yards": 46,
+        "points": 4.37
       }
     },
     "401772941": {
@@ -3889,12 +4373,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 3.11
       },
       "away": {
         "abbr": "PIT",
         "flags": 7,
-        "yards": 59
+        "yards": 59,
+        "points": 4.56
       }
     },
     "401772942": {
@@ -3905,12 +4391,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 8,
-        "yards": 46
+        "yards": 46,
+        "points": 2.32
       },
       "away": {
         "abbr": "MIN",
         "flags": 8,
-        "yards": 66
+        "yards": 66,
+        "points": 5.98
       }
     },
     "401772943": {
@@ -3921,12 +4409,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 5.98
       },
       "away": {
         "abbr": "BAL",
         "flags": 5,
-        "yards": 56
+        "yards": 56,
+        "points": 3.31
       }
     },
     "401772944": {
@@ -3937,12 +4427,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 11,
-        "yards": 78
+        "yards": 78,
+        "points": 7.01
       },
       "away": {
         "abbr": "LV",
         "flags": 11,
-        "yards": 83
+        "yards": 83,
+        "points": 8.02
       }
     },
     "401772945": {
@@ -3953,12 +4445,14 @@
       "home": {
         "abbr": "NE",
         "flags": 2,
-        "yards": 20
+        "yards": 20,
+        "points": 1.43
       },
       "away": {
         "abbr": "NYJ",
         "flags": 7,
-        "yards": 62
+        "yards": 62,
+        "points": 5.29
       }
     },
     "401772946": {
@@ -3969,12 +4463,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": -1.64
       },
       "away": {
         "abbr": "BUF",
         "flags": 6,
-        "yards": 54
+        "yards": 54,
+        "points": 4.06
       }
     },
     "401772947": {
@@ -3985,12 +4481,14 @@
       "home": {
         "abbr": "DET",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 3.68
       },
       "away": {
         "abbr": "DAL",
         "flags": 7,
-        "yards": 76
+        "yards": 76,
+        "points": 6.66
       }
     },
     "401772948": {
@@ -4001,12 +4499,14 @@
       "home": {
         "abbr": "TB",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 3.44
       },
       "away": {
         "abbr": "ATL",
         "flags": 19,
-        "yards": 125
+        "yards": 125,
+        "points": 12.55
       }
     },
     "401772949": {
@@ -4017,12 +4517,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 4.58
       },
       "away": {
         "abbr": "LAR",
         "flags": 8,
-        "yards": 54
+        "yards": 54,
+        "points": 6.52
       }
     },
     "401772950": {
@@ -4033,12 +4535,14 @@
       "home": {
         "abbr": "LV",
         "flags": 5,
-        "yards": 41
+        "yards": 41,
+        "points": 4
       },
       "away": {
         "abbr": "NYG",
         "flags": 8,
-        "yards": 58
+        "yards": 58,
+        "points": -4.25
       }
     },
     "401772951": {
@@ -4049,12 +4553,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 2.66
       },
       "away": {
         "abbr": "HOU",
         "flags": 8,
-        "yards": 70
+        "yards": 70,
+        "points": 5.76
       }
     },
     "401772952": {
@@ -4065,12 +4571,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 3.39
       },
       "away": {
         "abbr": "SEA",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": 3.19
       }
     },
     "401772953": {
@@ -4081,12 +4589,14 @@
       "home": {
         "abbr": "GB",
         "flags": 5,
-        "yards": 38
+        "yards": 38,
+        "points": 4.73
       },
       "away": {
         "abbr": "BAL",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 5.39
       }
     },
     "401772954": {
@@ -4097,12 +4607,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 5,
-        "yards": 38
+        "yards": 38,
+        "points": 2.94
       },
       "away": {
         "abbr": "ARI",
         "flags": 6,
-        "yards": 51
+        "yards": 51,
+        "points": 3.69
       }
     },
     "401772955": {
@@ -4113,12 +4625,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 1.92
       },
       "away": {
         "abbr": "ARI",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.77
       }
     },
     "401772956": {
@@ -4129,12 +4643,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 1,
-        "yards": 5
+        "yards": 5,
+        "points": 0.41
       },
       "away": {
         "abbr": "LAC",
         "flags": 5,
-        "yards": 25
+        "yards": 25,
+        "points": 2.36
       }
     },
     "401772957": {
@@ -4145,12 +4661,14 @@
       "home": {
         "abbr": "LV",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 0.77
       },
       "away": {
         "abbr": "KC",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 2.83
       }
     },
     "401772958": {
@@ -4161,12 +4679,14 @@
       "home": {
         "abbr": "NE",
         "flags": 4,
-        "yards": 52
+        "yards": 52,
+        "points": 4.08
       },
       "away": {
         "abbr": "MIA",
         "flags": 7,
-        "yards": 52
+        "yards": 52,
+        "points": 5.62
       }
     },
     "401772959": {
@@ -4177,12 +4697,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 9,
-        "yards": 123
+        "yards": 123,
+        "points": 9.97
       },
       "away": {
         "abbr": "WSH",
         "flags": 4,
-        "yards": 19
+        "yards": 19,
+        "points": 2.51
       }
     },
     "401772960": {
@@ -4193,12 +4715,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 3.49
       },
       "away": {
         "abbr": "BAL",
         "flags": 9,
-        "yards": 78
+        "yards": 78,
+        "points": 3.79
       }
     },
     "401772961": {
@@ -4209,12 +4733,14 @@
       "home": {
         "abbr": "SF",
         "flags": 3,
-        "yards": 31
+        "yards": 31,
+        "points": 3.83
       },
       "away": {
         "abbr": "SEA",
         "flags": 5,
-        "yards": 25
+        "yards": 25,
+        "points": 2.95
       }
     },
     "401772962": {
@@ -4225,12 +4751,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 7,
-        "yards": 77
+        "yards": 77,
+        "points": 5.87
       },
       "away": {
         "abbr": "IND",
         "flags": 7,
-        "yards": 81
+        "yards": 81,
+        "points": 5.38
       }
     },
     "401772963": {
@@ -4241,12 +4769,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 7,
-        "yards": 63
+        "yards": 63,
+        "points": 5.44
       },
       "away": {
         "abbr": "DAL",
         "flags": 9,
-        "yards": 94
+        "yards": 94,
+        "points": 10.61
       }
     },
     "401772964": {
@@ -4257,12 +4787,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 4.13
       },
       "away": {
         "abbr": "CLE",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": -16.83
       }
     },
     "401772965": {
@@ -4273,12 +4805,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 3.41
       },
       "away": {
         "abbr": "DET",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 6.65
       }
     },
     "401772966": {
@@ -4289,12 +4823,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 5,
-        "yards": 42
+        "yards": 42,
+        "points": 4.8
       },
       "away": {
         "abbr": "NO",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 4.7
       }
     },
     "401772967": {
@@ -4305,12 +4841,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 3,
-        "yards": 28
+        "yards": 28,
+        "points": 0.02
       },
       "away": {
         "abbr": "NYJ",
         "flags": 4,
-        "yards": 27
+        "yards": 27,
+        "points": 4.22
       }
     },
     "401772968": {
@@ -4321,12 +4859,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 2,
-        "yards": 20
+        "yards": 20,
+        "points": 1.51
       },
       "away": {
         "abbr": "GB",
         "flags": 4,
-        "yards": 47
+        "yards": 47,
+        "points": 3.16
       }
     },
     "401772969": {
@@ -4337,12 +4877,14 @@
       "home": {
         "abbr": "TB",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.54
       },
       "away": {
         "abbr": "CAR",
         "flags": 5,
-        "yards": 46
+        "yards": 46,
+        "points": 3.62
       }
     },
     "401772970": {
@@ -4353,12 +4895,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 1.65
       },
       "away": {
         "abbr": "TEN",
         "flags": 6,
-        "yards": 67
+        "yards": 67,
+        "points": 4.23
       }
     },
     "401872656": {
@@ -4369,12 +4913,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 10,
-        "yards": 98
+        "yards": 98,
+        "points": 10.87
       },
       "away": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 3.9
       }
     },
     "401872657": {
@@ -4385,12 +4931,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 43
+        "yards": 43,
+        "points": 3.24
       },
       "away": {
         "abbr": "SF",
         "flags": 2,
-        "yards": 21
+        "yards": 21,
+        "points": 2.93
       }
     },
     "401872658": {
@@ -4401,12 +4949,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 7,
-        "yards": 52
+        "yards": 52,
+        "points": 5.62
       },
       "away": {
         "abbr": "ATL",
         "flags": 9,
-        "yards": 96
+        "yards": 96,
+        "points": 6.33
       }
     },
     "401872659": {
@@ -4417,12 +4967,14 @@
       "home": {
         "abbr": "IND",
         "flags": 4,
-        "yards": 29
+        "yards": 29,
+        "points": 1.52
       },
       "away": {
         "abbr": "BAL",
         "flags": 10,
-        "yards": 86
+        "yards": 86,
+        "points": 7.81
       }
     },
     "401872660": {
@@ -4433,12 +4985,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 7,
-        "yards": 106
+        "yards": 106,
+        "points": 7.6
       },
       "away": {
         "abbr": "BUF",
         "flags": 10,
-        "yards": 85
+        "yards": 85,
+        "points": 6.77
       }
     },
     "401872661": {
@@ -4449,12 +5003,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 11,
-        "yards": 84
+        "yards": 84,
+        "points": 9.18
       },
       "away": {
         "abbr": "CHI",
         "flags": 12,
-        "yards": 57
+        "yards": 57,
+        "points": 8.28
       }
     },
     "401872922": {
@@ -4465,12 +5021,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.39
       },
       "away": {
         "abbr": "CLE",
         "flags": 11,
-        "yards": 75
+        "yards": 75,
+        "points": 5.88
       }
     },
     "401872923": {
@@ -4481,12 +5039,14 @@
       "home": {
         "abbr": "DET",
         "flags": 8,
-        "yards": 61
+        "yards": 61,
+        "points": 7.62
       },
       "away": {
         "abbr": "NO",
         "flags": 6,
-        "yards": 53
+        "yards": 53,
+        "points": 4.46
       }
     },
     "401872924": {
@@ -4497,12 +5057,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.71
       },
       "away": {
         "abbr": "NYJ",
         "flags": 8,
-        "yards": 48
+        "yards": 48,
+        "points": 6.5
       }
     },
     "401872925": {
@@ -4513,12 +5075,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 7,
-        "yards": 47
+        "yards": 47,
+        "points": 5.29
       },
       "away": {
         "abbr": "TB",
         "flags": 8,
-        "yards": 39
+        "yards": 39,
+        "points": 3.99
       }
     },
     "401872926": {
@@ -4529,12 +5093,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 7,
-        "yards": 64
+        "yards": 64,
+        "points": 4.53
       },
       "away": {
         "abbr": "ARI",
         "flags": 8,
-        "yards": 111
+        "yards": 111,
+        "points": 6.71
       }
     },
     "401872927": {
@@ -4545,12 +5111,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 15
+        "yards": 15,
+        "points": 1.91
       },
       "away": {
         "abbr": "GB",
         "flags": 12,
-        "yards": 98
+        "yards": 98,
+        "points": 11.42
       }
     },
     "401872928": {
@@ -4561,12 +5129,14 @@
       "home": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 29
+        "yards": 29,
+        "points": 1.89
       },
       "away": {
         "abbr": "MIA",
         "flags": 8,
-        "yards": 61
+        "yards": 61,
+        "points": 5.39
       }
     },
     "401872929": {
@@ -4577,12 +5147,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.39
       },
       "away": {
         "abbr": "WSH",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": -0.06
       }
     },
     "401872930": {
@@ -4593,12 +5165,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 10,
-        "yards": 114
+        "yards": 114,
+        "points": 10.93
       },
       "away": {
         "abbr": "DAL",
         "flags": 9,
-        "yards": 90
+        "yards": 90,
+        "points": 5.3
       }
     },
     "401872931": {
@@ -4609,12 +5183,14 @@
       "home": {
         "abbr": "KC",
         "flags": 7,
-        "yards": 60
+        "yards": 60,
+        "points": 4.17
       },
       "away": {
         "abbr": "DEN",
         "flags": 7,
-        "yards": 52
+        "yards": 52,
+        "points": 6.67
       }
     },
     "401872932": {
@@ -4625,12 +5201,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 5,
-        "yards": 46
+        "yards": 46,
+        "points": 7.45
       },
       "away": {
         "abbr": "DET",
         "flags": 10,
-        "yards": 58
+        "yards": 58,
+        "points": 7.3
       }
     },
     "401872933": {
@@ -4641,12 +5219,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 6,
-        "yards": 39
+        "yards": 39,
+        "points": 7.38
       },
       "away": {
         "abbr": "CAR",
         "flags": 9,
-        "yards": 63
+        "yards": 63,
+        "points": 6.25
       }
     },
     "401872934": {
@@ -4657,12 +5237,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 9,
-        "yards": 83
+        "yards": 83,
+        "points": 5.73
       },
       "away": {
         "abbr": "CIN",
         "flags": 12,
-        "yards": 78
+        "yards": 78,
+        "points": 7.6
       }
     },
     "401872935": {
@@ -4673,12 +5255,14 @@
       "home": {
         "abbr": "TB",
         "flags": 6,
-        "yards": 62
+        "yards": 62,
+        "points": 5.46
       },
       "away": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 6.01
       }
     },
     "401872936": {
@@ -4689,12 +5273,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 13,
-        "yards": 156
+        "yards": 156,
+        "points": 12.77
       },
       "away": {
         "abbr": "GB",
         "flags": 14,
-        "yards": 133
+        "yards": 133,
+        "points": 8.7
       }
     },
     "401872937": {
@@ -4705,12 +5291,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 8,
-        "yards": 58
+        "yards": 58,
+        "points": 4.14
       },
       "away": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 2.27
       }
     },
     "401872938": {
@@ -4721,12 +5309,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 34
+        "yards": 34,
+        "points": 4.72
       },
       "away": {
         "abbr": "NO",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 1.2
       }
     },
     "401872939": {
@@ -4737,12 +5327,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 6.19
       },
       "away": {
         "abbr": "PHI",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 2.5
       }
     },
     "401872940": {
@@ -4753,12 +5345,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 10,
-        "yards": 53
+        "yards": 53,
+        "points": 4.79
       },
       "away": {
         "abbr": "JAX",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": 3.2
       }
     },
     "401872941": {
@@ -4769,12 +5363,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 8,
-        "yards": 45
+        "yards": 45,
+        "points": 7.29
       },
       "away": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 42
+        "yards": 42,
+        "points": 4.97
       }
     },
     "401872942": {
@@ -4785,12 +5381,14 @@
       "home": {
         "abbr": "SF",
         "flags": 7,
-        "yards": 78
+        "yards": 78,
+        "points": 6.61
       },
       "away": {
         "abbr": "MIA",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 5.09
       }
     },
     "401872943": {
@@ -4801,12 +5399,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 6,
-        "yards": 48
+        "yards": 48,
+        "points": 5.48
       },
       "away": {
         "abbr": "SEA",
         "flags": 3,
-        "yards": 26
+        "yards": 26,
+        "points": 2.02
       }
     },
     "401872944": {
@@ -4817,12 +5417,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 5,
-        "yards": 32
+        "yards": 32,
+        "points": 3.79
       },
       "away": {
         "abbr": "WSH",
         "flags": 5,
-        "yards": 38
+        "yards": 38,
+        "points": 4.21
       }
     },
     "401872945": {
@@ -4833,12 +5435,14 @@
       "home": {
         "abbr": "KC",
         "flags": 8,
-        "yards": 86
+        "yards": 86,
+        "points": 7.93
       },
       "away": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 30
+        "yards": 30,
+        "points": 2.64
       }
     },
     "401872946": {
@@ -4849,12 +5453,14 @@
       "home": {
         "abbr": "NE",
         "flags": 6,
-        "yards": 31
+        "yards": 31,
+        "points": 2.95
       },
       "away": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 59
+        "yards": 59,
+        "points": -1.09
       }
     },
     "401872947": {
@@ -4865,12 +5471,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 4.81
       },
       "away": {
         "abbr": "NYG",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 1.76
       }
     },
     "401872948": {
@@ -4881,12 +5489,14 @@
       "home": {
         "abbr": "GB",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.65
       },
       "away": {
         "abbr": "ATL",
         "flags": 6,
-        "yards": 83
+        "yards": 83,
+        "points": 6.81
       }
     },
     "401872949": {
@@ -4897,12 +5507,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 12,
-        "yards": 84
+        "yards": 84,
+        "points": 9.27
       },
       "away": {
         "abbr": "CAR",
         "flags": 7,
-        "yards": 63
+        "yards": 63,
+        "points": 5.32
       }
     },
     "401872950": {
@@ -4913,12 +5525,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 37
+        "yards": 37,
+        "points": 2.84
       },
       "away": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 5.34
       }
     },
     "401872951": {
@@ -4929,12 +5543,14 @@
       "home": {
         "abbr": "IND",
         "flags": 6,
-        "yards": 41
+        "yards": 41,
+        "points": 3.42
       },
       "away": {
         "abbr": "HOU",
         "flags": 2,
-        "yards": 14
+        "yards": 14,
+        "points": 1.16
       }
     },
     "401872952": {
@@ -4945,12 +5561,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 8,
-        "yards": 64
+        "yards": 64,
+        "points": 6.47
       },
       "away": {
         "abbr": "KC",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 6.31
       }
     },
     "401872953": {
@@ -4961,12 +5579,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 10,
-        "yards": 88
+        "yards": 88,
+        "points": 3.57
       },
       "away": {
         "abbr": "LAC",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 5.89
       }
     },
     "401872954": {
@@ -4977,12 +5597,14 @@
       "home": {
         "abbr": "DET",
         "flags": 4,
-        "yards": 41
+        "yards": 41,
+        "points": 4.03
       },
       "away": {
         "abbr": "NYJ",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 2.5
       }
     },
     "401872955": {
@@ -4993,12 +5615,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 9,
-        "yards": 57
+        "yards": 57,
+        "points": -2.23
       },
       "away": {
         "abbr": "SEA",
         "flags": 8,
-        "yards": 53
+        "yards": 53,
+        "points": 5.61
       }
     },
     "401872956": {
@@ -5009,12 +5633,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 10,
-        "yards": 88
+        "yards": 88,
+        "points": 2.76
       },
       "away": {
         "abbr": "TEN",
         "flags": 7,
-        "yards": 63
+        "yards": 63,
+        "points": 6.16
       }
     },
     "401872957": {
@@ -5025,12 +5651,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 7,
-        "yards": 56
+        "yards": 56,
+        "points": 7.25
       },
       "away": {
         "abbr": "NE",
         "flags": 9,
-        "yards": 68
+        "yards": 68,
+        "points": 6.93
       }
     },
     "401872958": {
@@ -5041,12 +5669,14 @@
       "home": {
         "abbr": "SF",
         "flags": 7,
-        "yards": 69
+        "yards": 69,
+        "points": 5.67
       },
       "away": {
         "abbr": "ARI",
         "flags": 10,
-        "yards": 86
+        "yards": 86,
+        "points": 8.11
       }
     },
     "401872959": {
@@ -5057,12 +5687,14 @@
       "home": {
         "abbr": "TB",
         "flags": 8,
-        "yards": 81
+        "yards": 81,
+        "points": 5.53
       },
       "away": {
         "abbr": "MIN",
         "flags": 9,
-        "yards": 95
+        "yards": 95,
+        "points": 1.07
       }
     },
     "401872960": {
@@ -5073,12 +5705,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 7,
-        "yards": 88
+        "yards": 88,
+        "points": 9.02
       },
       "away": {
         "abbr": "BAL",
         "flags": 9,
-        "yards": 78
+        "yards": 78,
+        "points": 9.73
       }
     },
     "401872961": {
@@ -5089,12 +5723,14 @@
       "home": {
         "abbr": "NO",
         "flags": 8,
-        "yards": 36
+        "yards": 36,
+        "points": 4.96
       },
       "away": {
         "abbr": "LV",
         "flags": 5,
-        "yards": 19
+        "yards": 19,
+        "points": 2.14
       }
     },
     "401872962": {
@@ -5105,12 +5741,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 5,
-        "yards": 38
+        "yards": 38,
+        "points": 3.08
       },
       "away": {
         "abbr": "LAR",
         "flags": 13,
-        "yards": 91
+        "yards": 91,
+        "points": 10.15
       }
     },
     "401872963": {
@@ -5121,12 +5759,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 2.86
       },
       "away": {
         "abbr": "PHI",
         "flags": 10,
-        "yards": 61
+        "yards": 61,
+        "points": 9.51
       }
     },
     "401872964": {
@@ -5137,12 +5777,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 14,
-        "yards": 88
+        "yards": 88,
+        "points": 11.61
       },
       "away": {
         "abbr": "PIT",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 5.15
       }
     },
     "401872965": {
@@ -5153,12 +5795,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 10,
-        "yards": 84
+        "yards": 84,
+        "points": 8.23
       },
       "away": {
         "abbr": "IND",
         "flags": 1,
-        "yards": 5
+        "yards": 5,
+        "points": 2.14
       }
     },
     "401872966": {
@@ -5169,12 +5813,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 44
+        "yards": 44,
+        "points": 5.11
       },
       "away": {
         "abbr": "ARI",
         "flags": 7,
-        "yards": 55
+        "yards": 55,
+        "points": 2.5
       }
     },
     "401872967": {
@@ -5185,12 +5831,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 13,
-        "yards": 90
+        "yards": 90,
+        "points": 13.19
       },
       "away": {
         "abbr": "DAL",
         "flags": 6,
-        "yards": 47
+        "yards": 47,
+        "points": 5.39
       }
     },
     "401872968": {
@@ -5201,12 +5849,14 @@
       "home": {
         "abbr": "TB",
         "flags": 4,
-        "yards": 17
+        "yards": 17,
+        "points": 3.69
       },
       "away": {
         "abbr": "GB",
         "flags": 10,
-        "yards": 68
+        "yards": 68,
+        "points": 4.46
       }
     },
     "401872969": {
@@ -5217,12 +5867,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 11,
-        "yards": 108
+        "yards": 108,
+        "points": 8.38
       },
       "away": {
         "abbr": "JAX",
         "flags": 13,
-        "yards": 125
+        "yards": 125,
+        "points": 11.57
       }
     },
     "401872970": {
@@ -5233,12 +5885,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 10,
-        "yards": 57
+        "yards": 57,
+        "points": 5.38
       },
       "away": {
         "abbr": "LAR",
         "flags": 8,
-        "yards": 100
+        "yards": 100,
+        "points": 5.41
       }
     },
     "401872971": {
@@ -5249,12 +5903,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 5,
-        "yards": 31
+        "yards": 31,
+        "points": 4.35
       },
       "away": {
         "abbr": "NE",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 4.38
       }
     },
     "401872972": {
@@ -5265,12 +5921,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 29
+        "yards": 29,
+        "points": 3.48
       },
       "away": {
         "abbr": "NYJ",
         "flags": 12,
-        "yards": 76
+        "yards": 76,
+        "points": 8.35
       }
     },
     "401872973": {
@@ -5281,12 +5939,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 13,
-        "yards": 131
+        "yards": 131,
+        "points": 9.87
       },
       "away": {
         "abbr": "TEN",
         "flags": 5,
-        "yards": 32
+        "yards": 32,
+        "points": 1.77
       }
     },
     "401872974": {
@@ -5297,12 +5957,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 11,
-        "yards": 85
+        "yards": 85,
+        "points": 6.3
       },
       "away": {
         "abbr": "MIA",
         "flags": 9,
-        "yards": 55
+        "yards": 55,
+        "points": 4.55
       }
     },
     "401872975": {
@@ -5313,12 +5975,14 @@
       "home": {
         "abbr": "SF",
         "flags": 1,
-        "yards": 5
+        "yards": 5,
+        "points": 0.45
       },
       "away": {
         "abbr": "DEN",
         "flags": 7,
-        "yards": 44
+        "yards": 44,
+        "points": 3.99
       }
     },
     "401872976": {
@@ -5329,12 +5993,14 @@
       "home": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 30
+        "yards": 30,
+        "points": 6.86
       },
       "away": {
         "abbr": "KC",
         "flags": 8,
-        "yards": 59
+        "yards": 59,
+        "points": 4.3
       }
     },
     "401872977": {
@@ -5345,12 +6011,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 14,
-        "yards": 150
+        "yards": 150,
+        "points": 13.8
       },
       "away": {
         "abbr": "LAC",
         "flags": 16,
-        "yards": 130
+        "yards": 130,
+        "points": 14.93
       }
     },
     "401872978": {
@@ -5361,12 +6029,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 8,
-        "yards": 60
+        "yards": 60,
+        "points": 5.22
       },
       "away": {
         "abbr": "DET",
         "flags": 9,
-        "yards": 67
+        "yards": 67,
+        "points": 4.44
       }
     },
     "401872979": {
@@ -5377,12 +6047,14 @@
       "home": {
         "abbr": "NO",
         "flags": 8,
-        "yards": 49
+        "yards": 49,
+        "points": 6.3
       },
       "away": {
         "abbr": "ATL",
         "flags": 8,
-        "yards": 70
+        "yards": 70,
+        "points": 6.36
       }
     },
     "401872980": {
@@ -5393,12 +6065,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 7,
-        "yards": 57
+        "yards": 57,
+        "points": 5.85
       },
       "away": {
         "abbr": "TB",
         "flags": 14,
-        "yards": 92
+        "yards": 92,
+        "points": 8.32
       }
     },
     "401872981": {
@@ -5409,12 +6083,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 13,
-        "yards": 100
+        "yards": 100,
+        "points": 11.65
       },
       "away": {
         "abbr": "PHI",
         "flags": 7,
-        "yards": 43
+        "yards": 43,
+        "points": 3.81
       }
     },
     "401872982": {
@@ -5425,12 +6101,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 7,
-        "yards": 30
+        "yards": 30,
+        "points": 3.71
       },
       "away": {
         "abbr": "CIN",
         "flags": 4,
-        "yards": 39
+        "yards": 39,
+        "points": 1.11
       }
     },
     "401872983": {
@@ -5441,12 +6119,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 10,
-        "yards": 102
+        "yards": 102,
+        "points": 7.73
       },
       "away": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 30
+        "yards": 30,
+        "points": 2.18
       }
     },
     "401872984": {
@@ -5457,12 +6137,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 7,
-        "yards": 83
+        "yards": 83,
+        "points": 5.39
       },
       "away": {
         "abbr": "HOU",
         "flags": 11,
-        "yards": 95
+        "yards": 95,
+        "points": 6.98
       }
     },
     "401872985": {
@@ -5473,12 +6155,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 3.89
       },
       "away": {
         "abbr": "IND",
         "flags": 9,
-        "yards": 59
+        "yards": 59,
+        "points": 5.89
       }
     },
     "401872986": {
@@ -5489,12 +6173,14 @@
       "home": {
         "abbr": "NE",
         "flags": 12,
-        "yards": 116
+        "yards": 116,
+        "points": 10.21
       },
       "away": {
         "abbr": "LV",
         "flags": 8,
-        "yards": 101
+        "yards": 101,
+        "points": 6.44
       }
     },
     "401872987": {
@@ -5505,12 +6191,14 @@
       "home": {
         "abbr": "NO",
         "flags": 6,
-        "yards": 41
+        "yards": 41,
+        "points": 2.82
       },
       "away": {
         "abbr": "MIN",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 3.16
       }
     },
     "401872988": {
@@ -5521,12 +6209,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 9,
-        "yards": 69
+        "yards": 69,
+        "points": 7.56
       },
       "away": {
         "abbr": "NYG",
         "flags": 7,
-        "yards": 35
+        "yards": 35,
+        "points": 3.09
       }
     },
     "401872989": {
@@ -5537,12 +6227,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 9,
-        "yards": 93
+        "yards": 93,
+        "points": 7.35
       },
       "away": {
         "abbr": "DEN",
         "flags": 7,
-        "yards": 40
+        "yards": 40,
+        "points": 3.5
       }
     },
     "401872990": {
@@ -5553,12 +6245,14 @@
       "home": {
         "abbr": "GB",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.62
       },
       "away": {
         "abbr": "CHI",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 1.57
       }
     },
     "401872991": {
@@ -5569,12 +6263,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 5.56
       },
       "away": {
         "abbr": "DET",
         "flags": 4,
-        "yards": 31
+        "yards": 31,
+        "points": 1.35
       }
     },
     "401872992": {
@@ -5585,12 +6281,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 5,
-        "yards": 46
+        "yards": 46,
+        "points": 5.35
       },
       "away": {
         "abbr": "SF",
         "flags": 8,
-        "yards": 70
+        "yards": 70,
+        "points": 6.25
       }
     },
     "401872993": {
@@ -5601,12 +6299,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 7,
-        "yards": 67
+        "yards": 67,
+        "points": 4.2
       },
       "away": {
         "abbr": "BAL",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 2.14
       }
     },
     "401872994": {
@@ -5617,12 +6317,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 11,
-        "yards": 84
+        "yards": 84,
+        "points": 9.06
       },
       "away": {
         "abbr": "BUF",
         "flags": 13,
-        "yards": 112
+        "yards": 112,
+        "points": 9.14
       }
     },
     "401872995": {
@@ -5633,12 +6335,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 8,
-        "yards": 42
+        "yards": 42,
+        "points": 3.82
       },
       "away": {
         "abbr": "SEA",
         "flags": 7,
-        "yards": 75
+        "yards": 75,
+        "points": 7.7
       }
     },
     "401872996": {
@@ -5649,12 +6353,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 6,
-        "yards": 66
+        "yards": 66,
+        "points": 9.23
       },
       "away": {
         "abbr": "HOU",
         "flags": 6,
-        "yards": 40
+        "yards": 40,
+        "points": 4.95
       }
     },
     "401872997": {
@@ -5665,12 +6371,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 5.87
       },
       "away": {
         "abbr": "BAL",
         "flags": 6,
-        "yards": 29
+        "yards": 29,
+        "points": 2.96
       }
     },
     "401872998": {
@@ -5681,12 +6389,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 11,
-        "yards": 84
+        "yards": 84,
+        "points": 10.94
       },
       "away": {
         "abbr": "CAR",
         "flags": 13,
-        "yards": 149
+        "yards": 149,
+        "points": 8.67
       }
     },
     "401872999": {
@@ -5697,12 +6407,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 4,
-        "yards": 31
+        "yards": 31,
+        "points": 2.51
       },
       "away": {
         "abbr": "CHI",
         "flags": 12,
-        "yards": 133
+        "yards": 133,
+        "points": 7.96
       }
     },
     "401873000": {
@@ -5713,12 +6425,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 10,
-        "yards": 73
+        "yards": 73,
+        "points": 4.29
       },
       "away": {
         "abbr": "NO",
         "flags": 7,
-        "yards": 52
+        "yards": 52,
+        "points": 5.03
       }
     },
     "401873001": {
@@ -5729,12 +6443,14 @@
       "home": {
         "abbr": "NE",
         "flags": 5,
-        "yards": 57
+        "yards": 57,
+        "points": 5.17
       },
       "away": {
         "abbr": "NYJ",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 3.46
       }
     },
     "401873002": {
@@ -5745,12 +6461,14 @@
       "home": {
         "abbr": "TB",
         "flags": 4,
-        "yards": 38
+        "yards": 38,
+        "points": 3.06
       },
       "away": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 62
+        "yards": 62,
+        "points": 2.65
       }
     },
     "401873003": {
@@ -5761,12 +6479,14 @@
       "home": {
         "abbr": "IND",
         "flags": 5,
-        "yards": 61
+        "yards": 61,
+        "points": 4.12
       },
       "away": {
         "abbr": "TEN",
         "flags": 8,
-        "yards": 54
+        "yards": 54,
+        "points": 1.2
       }
     },
     "401873004": {
@@ -5777,12 +6497,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 4,
-        "yards": 31
+        "yards": 31,
+        "points": 3.56
       },
       "away": {
         "abbr": "ARI",
         "flags": 5,
-        "yards": 51
+        "yards": 51,
+        "points": 4.17
       }
     },
     "401873005": {
@@ -5793,12 +6515,14 @@
       "home": {
         "abbr": "LV",
         "flags": 7,
-        "yards": 62
+        "yards": 62,
+        "points": 6.69
       },
       "away": {
         "abbr": "BUF",
         "flags": 8,
-        "yards": 77
+        "yards": 77,
+        "points": 5.65
       }
     },
     "401873006": {
@@ -5809,12 +6533,14 @@
       "home": {
         "abbr": "KC",
         "flags": 8,
-        "yards": 89
+        "yards": 89,
+        "points": 8.02
       },
       "away": {
         "abbr": "LAC",
         "flags": 7,
-        "yards": 59
+        "yards": 59,
+        "points": 4.35
       }
     },
     "401873007": {
@@ -5825,12 +6551,14 @@
       "home": {
         "abbr": "GB",
         "flags": 11,
-        "yards": 96
+        "yards": 96,
+        "points": 7.17
       },
       "away": {
         "abbr": "DAL",
         "flags": 11,
-        "yards": 108
+        "yards": 108,
+        "points": 7.33
       }
     },
     "401873008": {
@@ -5841,12 +6569,14 @@
       "home": {
         "abbr": "SF",
         "flags": 11,
-        "yards": 88
+        "yards": 88,
+        "points": 11.22
       },
       "away": {
         "abbr": "WSH",
         "flags": 7,
-        "yards": 66
+        "yards": 66,
+        "points": 5.24
       }
     },
     "401873009": {
@@ -5857,12 +6587,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 5,
-        "yards": 45
+        "yards": 45,
+        "points": 2.9
       },
       "away": {
         "abbr": "DAL",
         "flags": 8,
-        "yards": 47
+        "yards": 47,
+        "points": 6.84
       }
     },
     "401873010": {
@@ -5873,12 +6605,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 9,
-        "yards": 69
+        "yards": 69,
+        "points": 6.3
       },
       "away": {
         "abbr": "NE",
         "flags": 10,
-        "yards": 71
+        "yards": 71,
+        "points": 8.91
       }
     },
     "401873011": {
@@ -5889,12 +6623,14 @@
       "home": {
         "abbr": "NO",
         "flags": 5,
-        "yards": 39
+        "yards": 39,
+        "points": 3.68
       },
       "away": {
         "abbr": "PIT",
         "flags": 6,
-        "yards": 57
+        "yards": 57,
+        "points": 1.83
       }
     },
     "401873012": {
@@ -5905,12 +6641,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 10,
-        "yards": 57
+        "yards": 57,
+        "points": 5.93
       },
       "away": {
         "abbr": "CIN",
         "flags": 1,
-        "yards": 15
+        "yards": 15,
+        "points": 0.97
       }
     },
     "401873013": {
@@ -5921,12 +6659,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 3.89
       },
       "away": {
         "abbr": "CLE",
         "flags": 8,
-        "yards": 48
+        "yards": 48,
+        "points": 6.05
       }
     },
     "401873014": {
@@ -5937,12 +6677,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 4,
-        "yards": 24
+        "yards": 24,
+        "points": 1.39
       },
       "away": {
         "abbr": "IND",
         "flags": 6,
-        "yards": 46
+        "yards": 46,
+        "points": 3.5
       }
     },
     "401873015": {
@@ -5953,12 +6695,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 6,
-        "yards": 36
+        "yards": 36,
+        "points": 7.24
       },
       "away": {
         "abbr": "MIA",
         "flags": 5,
-        "yards": 26
+        "yards": 26,
+        "points": 2.96
       }
     },
     "401873016": {
@@ -5969,12 +6713,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 10,
-        "yards": 80
+        "yards": 80,
+        "points": 6.3
       },
       "away": {
         "abbr": "NYG",
         "flags": 4,
-        "yards": 50
+        "yards": 50,
+        "points": 3.58
       }
     },
     "401873017": {
@@ -5985,12 +6731,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 5,
-        "yards": 39
+        "yards": 39,
+        "points": 3.28
       },
       "away": {
         "abbr": "SF",
         "flags": 7,
-        "yards": 55
+        "yards": 55,
+        "points": 6.52
       }
     },
     "401873018": {
@@ -6001,12 +6749,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 4,
-        "yards": 56
+        "yards": 56,
+        "points": 6.37
       },
       "away": {
         "abbr": "TB",
         "flags": 6,
-        "yards": 35
+        "yards": 35,
+        "points": 2.95
       }
     },
     "401873019": {
@@ -6017,12 +6767,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 9,
-        "yards": 59
+        "yards": 59,
+        "points": 5.77
       },
       "away": {
         "abbr": "DEN",
         "flags": 11,
-        "yards": 114
+        "yards": 114,
+        "points": 9.88
       }
     },
     "401873020": {
@@ -6033,12 +6785,14 @@
       "home": {
         "abbr": "DET",
         "flags": 5,
-        "yards": 50
+        "yards": 50,
+        "points": 3.41
       },
       "away": {
         "abbr": "GB",
         "flags": 8,
-        "yards": 81
+        "yards": 81,
+        "points": 8.36
       }
     },
     "401873021": {
@@ -6049,12 +6803,14 @@
       "home": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 64
+        "yards": 64,
+        "points": 5.76
       },
       "away": {
         "abbr": "LAR",
         "flags": 7,
-        "yards": 90
+        "yards": 90,
+        "points": 6.26
       }
     },
     "401873022": {
@@ -6065,12 +6821,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 2.12
       },
       "away": {
         "abbr": "KC",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.2
       }
     },
     "401873023": {
@@ -6081,12 +6839,14 @@
       "home": {
         "abbr": "GB",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 4.31
       },
       "away": {
         "abbr": "CAR",
         "flags": 5,
-        "yards": 41
+        "yards": 41,
+        "points": 4.48
       }
     },
     "401873024": {
@@ -6097,12 +6857,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 6.01
       },
       "away": {
         "abbr": "ARI",
         "flags": 9,
-        "yards": 77
+        "yards": 77,
+        "points": 10.53
       }
     },
     "401873025": {
@@ -6113,12 +6875,14 @@
       "home": {
         "abbr": "TB",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 2.82
       },
       "away": {
         "abbr": "ATL",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 5.81
       }
     },
     "401873026": {
@@ -6129,12 +6893,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 10,
-        "yards": 87
+        "yards": 87,
+        "points": 8.11
       },
       "away": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 38
+        "yards": 38,
+        "points": 4.82
       }
     },
     "401873027": {
@@ -6145,12 +6911,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 5,
-        "yards": 47
+        "yards": 47,
+        "points": 3.36
       },
       "away": {
         "abbr": "CLE",
         "flags": 9,
-        "yards": 85
+        "yards": 85,
+        "points": 7.9
       }
     },
     "401873028": {
@@ -6161,12 +6929,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 8,
-        "yards": 65
+        "yards": 65,
+        "points": 4.86
       },
       "away": {
         "abbr": "IND",
         "flags": 9,
-        "yards": 54
+        "yards": 54,
+        "points": 5.65
       }
     },
     "401873029": {
@@ -6177,12 +6947,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 6,
-        "yards": 32
+        "yards": 32,
+        "points": 5.24
       },
       "away": {
         "abbr": "LV",
         "flags": 5,
-        "yards": 37
+        "yards": 37,
+        "points": 4.99
       }
     },
     "401873030": {
@@ -6193,12 +6965,14 @@
       "home": {
         "abbr": "DET",
         "flags": 7,
-        "yards": 76
+        "yards": 76,
+        "points": 0.99
       },
       "away": {
         "abbr": "MIN",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 4.11
       }
     },
     "401873031": {
@@ -6209,12 +6983,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 8,
-        "yards": 67
+        "yards": 67,
+        "points": 5.74
       },
       "away": {
         "abbr": "TEN",
         "flags": 10,
-        "yards": 73
+        "yards": 73,
+        "points": 6.8
       }
     },
     "401873032": {
@@ -6225,12 +7001,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 8,
-        "yards": 40
+        "yards": 40,
+        "points": 5.81
       },
       "away": {
         "abbr": "LAC",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 1.32
       }
     },
     "401873033": {
@@ -6241,12 +7019,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 2.9
       },
       "away": {
         "abbr": "KC",
         "flags": 11,
-        "yards": 105
+        "yards": 105,
+        "points": 7.96
       }
     },
     "401873034": {
@@ -6257,12 +7037,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 4.17
       },
       "away": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 46
+        "yards": 46,
+        "points": 5.18
       }
     },
     "401873035": {
@@ -6273,12 +7055,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 9,
-        "yards": 70
+        "yards": 70,
+        "points": 5.32
       },
       "away": {
         "abbr": "PHI",
         "flags": 6,
-        "yards": 30
+        "yards": 30,
+        "points": 2.17
       }
     },
     "401873036": {
@@ -6289,12 +7073,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 5,
-        "yards": 43
+        "yards": 43,
+        "points": 3.79
       },
       "away": {
         "abbr": "CHI",
         "flags": 10,
-        "yards": 85
+        "yards": 85,
+        "points": 6.36
       }
     },
     "401873037": {
@@ -6305,12 +7091,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 7,
-        "yards": 46
+        "yards": 46,
+        "points": 6.03
       },
       "away": {
         "abbr": "JAX",
         "flags": 4,
-        "yards": 24
+        "yards": 24,
+        "points": 1.94
       }
     },
     "401873038": {
@@ -6321,12 +7109,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 12,
-        "yards": 88
+        "yards": 88,
+        "points": 9.13
       },
       "away": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 43
+        "yards": 43,
+        "points": 5.67
       }
     },
     "401873039": {
@@ -6337,12 +7127,14 @@
       "home": {
         "abbr": "NO",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 3.41
       },
       "away": {
         "abbr": "CLE",
         "flags": 10,
-        "yards": 58
+        "yards": 58,
+        "points": 5.29
       }
     },
     "401873040": {
@@ -6353,12 +7145,14 @@
       "home": {
         "abbr": "IND",
         "flags": 9,
-        "yards": 67
+        "yards": 67,
+        "points": 7.46
       },
       "away": {
         "abbr": "DAL",
         "flags": 14,
-        "yards": 153
+        "yards": 153,
+        "points": 6.76
       }
     },
     "401873041": {
@@ -6369,12 +7163,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 13,
-        "yards": 119
+        "yards": 119,
+        "points": 9.87
       },
       "away": {
         "abbr": "DEN",
         "flags": 8,
-        "yards": 50
+        "yards": 50,
+        "points": 8.01
       }
     },
     "401873042": {
@@ -6385,12 +7181,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 11,
-        "yards": 87
+        "yards": 87,
+        "points": 7.63
       },
       "away": {
         "abbr": "DET",
         "flags": 9,
-        "yards": 63
+        "yards": 63,
+        "points": 3.77
       }
     },
     "401873043": {
@@ -6401,12 +7199,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 6,
-        "yards": 39
+        "yards": 39,
+        "points": 3.22
       },
       "away": {
         "abbr": "LAR",
         "flags": 10,
-        "yards": 70
+        "yards": 70,
+        "points": 5.83
       }
     },
     "401873044": {
@@ -6417,12 +7217,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 6,
-        "yards": 56
+        "yards": 56,
+        "points": 5.81
       },
       "away": {
         "abbr": "NYG",
         "flags": 9,
-        "yards": 86
+        "yards": 86,
+        "points": 5.49
       }
     },
     "401873045": {
@@ -6433,12 +7235,14 @@
       "home": {
         "abbr": "KC",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 2.66
       },
       "away": {
         "abbr": "NYJ",
         "flags": 9,
-        "yards": 57
+        "yards": 57,
+        "points": 6.49
       }
     },
     "401873046": {
@@ -6449,12 +7253,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 9,
-        "yards": 79
+        "yards": 79,
+        "points": 6.23
       },
       "away": {
         "abbr": "HOU",
         "flags": 6,
-        "yards": 36
+        "yards": 36,
+        "points": 3.39
       }
     },
     "401873047": {
@@ -6465,12 +7271,14 @@
       "home": {
         "abbr": "SF",
         "flags": 7,
-        "yards": 59
+        "yards": 59,
+        "points": 5.92
       },
       "away": {
         "abbr": "LV",
         "flags": 5,
-        "yards": 29
+        "yards": 29,
+        "points": 4.8
       }
     },
     "401873048": {
@@ -6481,12 +7289,14 @@
       "home": {
         "abbr": "SEA",
         "flags": 9,
-        "yards": 83
+        "yards": 83,
+        "points": 4.93
       },
       "away": {
         "abbr": "ARI",
         "flags": 9,
-        "yards": 97
+        "yards": 97,
+        "points": 9.25
       }
     },
     "401873049": {
@@ -6497,12 +7307,14 @@
       "home": {
         "abbr": "NE",
         "flags": 5,
-        "yards": 31
+        "yards": 31,
+        "points": 3.25
       },
       "away": {
         "abbr": "GB",
         "flags": 3,
-        "yards": 14
+        "yards": 14,
+        "points": 2.66
       }
     },
     "401873050": {
@@ -6513,12 +7325,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 9,
-        "yards": 74
+        "yards": 74,
+        "points": 7.14
       },
       "away": {
         "abbr": "TB",
         "flags": 8,
-        "yards": 45
+        "yards": 45,
+        "points": 3.38
       }
     },
     "401873051": {
@@ -6529,12 +7343,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 1.65
       },
       "away": {
         "abbr": "BUF",
         "flags": 8,
-        "yards": 62
+        "yards": 62,
+        "points": 5.17
       }
     },
     "401873052": {
@@ -6545,12 +7361,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 62
+        "yards": 62,
+        "points": 3.37
       },
       "away": {
         "abbr": "WSH",
         "flags": 4,
-        "yards": 17
+        "yards": 17,
+        "points": 1.63
       }
     },
     "401873053": {
@@ -6561,12 +7379,14 @@
       "home": {
         "abbr": "DET",
         "flags": 7,
-        "yards": 75
+        "yards": 75,
+        "points": 8.44
       },
       "away": {
         "abbr": "NE",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 4.6
       }
     },
     "401873054": {
@@ -6577,12 +7397,14 @@
       "home": {
         "abbr": "NYJ",
         "flags": 7,
-        "yards": 53
+        "yards": 53,
+        "points": 5.44
       },
       "away": {
         "abbr": "BUF",
         "flags": 7,
-        "yards": 35
+        "yards": 35,
+        "points": 3.68
       }
     },
     "401873055": {
@@ -6593,12 +7415,14 @@
       "home": {
         "abbr": "NO",
         "flags": 3,
-        "yards": 46
+        "yards": 46,
+        "points": 3.5
       },
       "away": {
         "abbr": "CAR",
         "flags": 17,
-        "yards": 152
+        "yards": 152,
+        "points": 10.42
       }
     },
     "401873056": {
@@ -6609,12 +7433,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 2,
-        "yards": 47
+        "yards": 47,
+        "points": 3.63
       },
       "away": {
         "abbr": "HOU",
         "flags": 13,
-        "yards": 112
+        "yards": 112,
+        "points": 5.07
       }
     },
     "401873057": {
@@ -6625,12 +7451,14 @@
       "home": {
         "abbr": "TEN",
         "flags": 5,
-        "yards": 27
+        "yards": 27,
+        "points": 3.15
       },
       "away": {
         "abbr": "JAX",
         "flags": 2,
-        "yards": 20
+        "yards": 20,
+        "points": 2.52
       }
     },
     "401873058": {
@@ -6641,12 +7469,14 @@
       "home": {
         "abbr": "ATL",
         "flags": 9,
-        "yards": 65
+        "yards": 65,
+        "points": 6.33
       },
       "away": {
         "abbr": "KC",
         "flags": 7,
-        "yards": 61
+        "yards": 61,
+        "points": 4.52
       }
     },
     "401873059": {
@@ -6657,12 +7487,14 @@
       "home": {
         "abbr": "IND",
         "flags": 13,
-        "yards": 83
+        "yards": 83,
+        "points": 9.63
       },
       "away": {
         "abbr": "MIA",
         "flags": 3,
-        "yards": 30
+        "yards": 30,
+        "points": 2.9
       }
     },
     "401873060": {
@@ -6673,12 +7505,14 @@
       "home": {
         "abbr": "GB",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.89
       },
       "away": {
         "abbr": "MIN",
         "flags": 7,
-        "yards": 75
+        "yards": 75,
+        "points": 5.31
       }
     },
     "401873061": {
@@ -6689,12 +7523,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 4.02
       },
       "away": {
         "abbr": "LAR",
         "flags": 5,
-        "yards": 15
+        "yards": 15,
+        "points": 3.37
       }
     },
     "401873062": {
@@ -6705,12 +7541,14 @@
       "home": {
         "abbr": "LV",
         "flags": 0,
-        "yards": 0
+        "yards": 0,
+        "points": 0
       },
       "away": {
         "abbr": "SEA",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.19
       }
     },
     "401873063": {
@@ -6721,12 +7559,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 3.17
       },
       "away": {
         "abbr": "SF",
         "flags": 11,
-        "yards": 100
+        "yards": 100,
+        "points": 8.66
       }
     },
     "401873064": {
@@ -6737,12 +7577,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 8,
-        "yards": 80
+        "yards": 80,
+        "points": 5.63
       },
       "away": {
         "abbr": "PIT",
         "flags": 4,
-        "yards": 46
+        "yards": 46,
+        "points": 3.52
       }
     },
     "401873065": {
@@ -6753,12 +7595,14 @@
       "home": {
         "abbr": "BAL",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 3.17
       },
       "away": {
         "abbr": "LAC",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 1.22
       }
     },
     "401873066": {
@@ -6769,12 +7613,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 4,
-        "yards": 23
+        "yards": 23,
+        "points": 2.1
       },
       "away": {
         "abbr": "IND",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.66
       }
     },
     "401873067": {
@@ -6785,12 +7631,14 @@
       "home": {
         "abbr": "KC",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.22
       },
       "away": {
         "abbr": "ARI",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.1
       }
     },
     "401873068": {
@@ -6801,12 +7649,14 @@
       "home": {
         "abbr": "CAR",
         "flags": 6,
-        "yards": 54
+        "yards": 54,
+        "points": 3.73
       },
       "away": {
         "abbr": "BAL",
         "flags": 5,
-        "yards": 41
+        "yards": 41,
+        "points": 2.01
       }
     },
     "401873069": {
@@ -6817,12 +7667,14 @@
       "home": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 46
+        "yards": 46,
+        "points": 4.6
       },
       "away": {
         "abbr": "JAX",
         "flags": 13,
-        "yards": 107
+        "yards": 107,
+        "points": 10.01
       }
     },
     "401873070": {
@@ -6833,12 +7685,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 7,
-        "yards": 48
+        "yards": 48,
+        "points": 4.36
       },
       "away": {
         "abbr": "MIA",
         "flags": 3,
-        "yards": 25
+        "yards": 25,
+        "points": 1.44
       }
     },
     "401873071": {
@@ -6849,12 +7703,14 @@
       "home": {
         "abbr": "CHI",
         "flags": 3,
-        "yards": 15
+        "yards": 15,
+        "points": 1.25
       },
       "away": {
         "abbr": "NO",
         "flags": 7,
-        "yards": 30
+        "yards": 30,
+        "points": 4.44
       }
     },
     "401873072": {
@@ -6865,12 +7721,14 @@
       "home": {
         "abbr": "DET",
         "flags": 8,
-        "yards": 72
+        "yards": 72,
+        "points": 4.94
       },
       "away": {
         "abbr": "TB",
         "flags": 8,
-        "yards": 58
+        "yards": 58,
+        "points": 5.05
       }
     },
     "401873073": {
@@ -6881,12 +7739,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 11,
-        "yards": 128
+        "yards": 128,
+        "points": 7.9
       },
       "away": {
         "abbr": "TEN",
         "flags": 8,
-        "yards": 60
+        "yards": 60,
+        "points": 5.17
       }
     },
     "401873074": {
@@ -6897,12 +7757,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 6,
-        "yards": 50
+        "yards": 50,
+        "points": 1.73
       },
       "away": {
         "abbr": "NYJ",
         "flags": 4,
-        "yards": 18
+        "yards": 18,
+        "points": 3.84
       }
     },
     "401873075": {
@@ -6913,12 +7775,14 @@
       "home": {
         "abbr": "DEN",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 0.94
       },
       "away": {
         "abbr": "LV",
         "flags": 9,
-        "yards": 63
+        "yards": 63,
+        "points": 7.3
       }
     },
     "401873076": {
@@ -6929,12 +7793,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 3.12
       },
       "away": {
         "abbr": "PIT",
         "flags": 6,
-        "yards": 49
+        "yards": 49,
+        "points": 3.87
       }
     },
     "401873077": {
@@ -6945,12 +7811,14 @@
       "home": {
         "abbr": "SF",
         "flags": 6,
-        "yards": 49
+        "yards": 49,
+        "points": 4.04
       },
       "away": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 23
+        "yards": 23,
+        "points": 2.25
       }
     },
     "401873078": {
@@ -6961,12 +7829,14 @@
       "home": {
         "abbr": "WSH",
         "flags": 5,
-        "yards": 40
+        "yards": 40,
+        "points": 3.25
       },
       "away": {
         "abbr": "CIN",
         "flags": 5,
-        "yards": 39
+        "yards": 39,
+        "points": 2.5
       }
     },
     "401873079": {
@@ -6977,12 +7847,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 4.42
       },
       "away": {
         "abbr": "GB",
         "flags": 8,
-        "yards": 78
+        "yards": 78,
+        "points": 6.3
       }
     },
     "401873080": {
@@ -6993,12 +7865,14 @@
       "home": {
         "abbr": "DAL",
         "flags": 11,
-        "yards": 86
+        "yards": 86,
+        "points": 7.47
       },
       "away": {
         "abbr": "PHI",
         "flags": 8,
-        "yards": 86
+        "yards": 86,
+        "points": 5.98
       }
     },
     "401873081": {
@@ -7009,12 +7883,14 @@
       "home": {
         "abbr": "DET",
         "flags": 9,
-        "yards": 70
+        "yards": 70,
+        "points": -3.38
       },
       "away": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 5.19
       }
     },
     "401873082": {
@@ -7025,12 +7901,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 3,
-        "yards": 24
+        "yards": 24,
+        "points": 2.57
       },
       "away": {
         "abbr": "KC",
         "flags": 8,
-        "yards": 68
+        "yards": 68,
+        "points": 8.05
       }
     },
     "401873083": {
@@ -7041,12 +7919,14 @@
       "home": {
         "abbr": "PIT",
         "flags": 2,
-        "yards": 20
+        "yards": 20,
+        "points": 2.32
       },
       "away": {
         "abbr": "DEN",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 4.61
       }
     },
     "401873084": {
@@ -7057,12 +7937,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 2.07
       },
       "away": {
         "abbr": "ATL",
         "flags": 12,
-        "yards": 65
+        "yards": 65,
+        "points": 8
       }
     },
     "401873085": {
@@ -7073,12 +7955,14 @@
       "home": {
         "abbr": "HOU",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 1.24
       },
       "away": {
         "abbr": "BAL",
         "flags": 4,
-        "yards": 35
+        "yards": 35,
+        "points": 3.24
       }
     },
     "401873086": {
@@ -7089,12 +7973,14 @@
       "home": {
         "abbr": "CLE",
         "flags": 7,
-        "yards": 45
+        "yards": 45,
+        "points": 3.36
       },
       "away": {
         "abbr": "LV",
         "flags": 6,
-        "yards": 45
+        "yards": 45,
+        "points": 4.24
       }
     },
     "401873087": {
@@ -7105,12 +7991,14 @@
       "home": {
         "abbr": "CIN",
         "flags": 7,
-        "yards": 81
+        "yards": 81,
+        "points": 9.45
       },
       "away": {
         "abbr": "NO",
         "flags": 8,
-        "yards": 66
+        "yards": 66,
+        "points": 7.5
       }
     },
     "401873088": {
@@ -7121,12 +8009,14 @@
       "home": {
         "abbr": "IND",
         "flags": 4,
-        "yards": 30
+        "yards": 30,
+        "points": 3.06
       },
       "away": {
         "abbr": "NYG",
         "flags": 6,
-        "yards": 51
+        "yards": 51,
+        "points": 4.22
       }
     },
     "401873089": {
@@ -7137,12 +8027,14 @@
       "home": {
         "abbr": "MIA",
         "flags": 9,
-        "yards": 61
+        "yards": 61,
+        "points": 5.35
       },
       "away": {
         "abbr": "NYJ",
         "flags": 9,
-        "yards": 54
+        "yards": 54,
+        "points": 7.27
       }
     },
     "401873090": {
@@ -7153,12 +8045,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 7,
-        "yards": 50
+        "yards": 50,
+        "points": 3.99
       },
       "away": {
         "abbr": "TEN",
         "flags": 2,
-        "yards": 10
+        "yards": 10,
+        "points": 2.52
       }
     },
     "401873091": {
@@ -7169,12 +8063,14 @@
       "home": {
         "abbr": "SF",
         "flags": 7,
-        "yards": 73
+        "yards": 73,
+        "points": 5.35
       },
       "away": {
         "abbr": "SEA",
         "flags": 10,
-        "yards": 69
+        "yards": 69,
+        "points": 4.52
       }
     },
     "401873092": {
@@ -7185,12 +8081,14 @@
       "home": {
         "abbr": "ARI",
         "flags": 2,
-        "yards": 15
+        "yards": 15,
+        "points": 1.52
       },
       "away": {
         "abbr": "WSH",
         "flags": 0,
-        "yards": 0
+        "yards": 0,
+        "points": 0
       }
     },
     "401873093": {
@@ -7201,12 +8099,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 7,
-        "yards": 56
+        "yards": 56,
+        "points": 4.98
       },
       "away": {
         "abbr": "NE",
         "flags": 5,
-        "yards": 41
+        "yards": 41,
+        "points": 6.93
       }
     },
     "401873094": {
@@ -7217,12 +8117,14 @@
       "home": {
         "abbr": "TB",
         "flags": 9,
-        "yards": 50
+        "yards": 50,
+        "points": 8.3
       },
       "away": {
         "abbr": "CAR",
         "flags": 8,
-        "yards": 59
+        "yards": 59,
+        "points": 0.04
       }
     },
     "401873096": {
@@ -7233,12 +8135,14 @@
       "home": {
         "abbr": "LAR",
         "flags": 5,
-        "yards": 35
+        "yards": 35,
+        "points": 2.29
       },
       "away": {
         "abbr": "KC",
         "flags": 7,
-        "yards": 83
+        "yards": 83,
+        "points": 5.36
       }
     }
   }

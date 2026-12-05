@@ -4306,6 +4306,12 @@ ${footer(sources, generatedAt)}
  * `note` is Ben's own line for the week, from config/ref-notes.js. The page
  * reads fine without one.
  */
+/** "+3.2", "-0.4", "0": net expected points, signed so the direction reads at a glance. */
+function signedPoints(n) {
+  if (n == null) return '<span class="data-faint">&ndash;</span>';
+  return n > 0 ? `+${n}` : String(n);
+}
+
 function refsPageTitle(card, vs = 'vs.') {
   const a = card?.assignment;
   const opp = card?.nextOpponent;
@@ -4320,8 +4326,8 @@ function refsPageTitle(card, vs = 'vs.') {
  * often each has had a Washington game.
  */
 function refsRankingsTable(page) {
-  const rows = page.referees.map((r) => `<tr${r.assigned ? ' class="is-assigned"' : ''}>${dataCell(r.rank || '<span class="data-faint">&ndash;</span>', { num: true })}${dataCell(escapeHtml(r.name) + (r.assigned ? ' <span class="data-tag">This week</span>' : ''))}${dataCell(r.games, { num: true })}${dataCell(r.flagsPerGame, { num: true })}${dataCell(r.yardsPerGame, { num: true })}${dataCell(`${r.homeFlagsPerGame} / ${r.awayFlagsPerGame}`, { num: true })}${dataCell(r.withUs || '<span class="data-faint">0</span>', { num: true })}</tr>`);
-  return dataTable([['#', true], ['Referee'], ['Games', true], ['Flags a game', true], ['Yards a game', true], ['Home / road', true], ['With us', true]], rows);
+  const rows = page.referees.map((r) => `<tr${r.assigned ? ' class="is-assigned"' : ''}>${dataCell(r.rank || '<span class="data-faint">&ndash;</span>', { num: true })}${dataCell(escapeHtml(r.name) + (r.assigned ? ' <span class="data-tag">This week</span>' : ''))}${dataCell(r.games, { num: true })}${dataCell(r.flagsPerGame, { num: true })}${dataCell(r.yardsPerGame, { num: true })}${dataCell(r.pointsPerGame ?? '<span class="data-faint">&ndash;</span>', { num: true })}${dataCell(`${r.homeFlagsPerGame} / ${r.awayFlagsPerGame}`, { num: true })}${dataCell(r.withUs || '<span class="data-faint">0</span>', { num: true })}</tr>`);
+  return dataTable([['#', true], ['Referee'], ['Games', true], ['Flags a game', true], ['Yards a game', true], ['Points a game', true], ['Home / road', true], ['With us', true]], rows);
 }
 
 /** `page` is refCrewPage(): the tables under the answer. The card alone still makes a page. */
@@ -4360,6 +4366,7 @@ export function renderRefsPage({ siteName, siteUrl, sources, generatedAt, hasWee
         <li>${rankPhrase(ref.rank, ref.rankedRefs)} for flags a game, over ${ref.games} games in ${seasons}.</li>
         <li>${ref.yardsPerGame} penalty yards a game.</li>
         <li>Home teams draw ${escapeHtml(String(ref.homeFlagsPerGame))} flags a game from this crew, road teams ${escapeHtml(String(ref.awayFlagsPerGame))}.</li>
+        ${ref.pointsPerGame != null ? `<li>Those flags cost the two teams ${escapeHtml(String(ref.pointsPerGame))} expected points a game${ref.pointsRank ? `, ${ref.pointsRank === 1 ? 'the most' : `${escapeHtml(ordinalOf(ref.pointsRank))} most`} of ${ref.rankedRefs}` : ''} (league average ${escapeHtml(String(card.leaguePointsPerGame))}). Home teams lose ${escapeHtml(String(ref.homePointsPerGame))} a game to them, road teams ${escapeHtml(String(ref.awayPointsPerGame))}. <a href="#how-points">What's an expected point?</a></li>` : ''}
       </ul>`);
     } else if (ref) {
       sections.push(`<p class="page-intro">${ref.games} game${ref.games === 1 ? '' : 's'} in ${seasons} so far, ${escapeHtml(String(ref.flagsPerGame))} flags a game. Too few to rank against the other referees yet.</p>`);
@@ -4378,7 +4385,7 @@ export function renderRefsPage({ siteName, siteUrl, sources, generatedAt, hasWee
     const history = card.withUs || [];
     const items = history.length
       ? `<ul class="refs-facts">${history
-          .map((g) => `<li>${g.season} Week ${g.week} vs. the ${escapeHtml(g.opponent)}: ${flagsWord(g.ourFlags)} on Washington, ${g.theirFlags} on the ${escapeHtml(g.opponent)}.</li>`)
+          .map((g) => `<li>${g.season} Week ${g.week} vs. the ${escapeHtml(g.opponent)}: ${flagsWord(g.ourFlags)} on Washington, ${g.theirFlags} on the ${escapeHtml(g.opponent)}.${g.netPoints == null ? '' : g.netPoints === 0 ? ' The flags came out even.' : ` Net, the flags were worth ${escapeHtml(String(Math.abs(g.netPoints)))} expected points to ${g.netPoints > 0 ? 'us' : `the ${escapeHtml(g.opponent)}`}.`}</li>`)
           .join('')}</ul>`
       : `<p class="page-intro">${escapeHtml(a.referee)} hasn't had a Commanders game in ${seasons}.</p>`;
     sections.push(`<h2 class="refs-h2">${escapeHtml(a.referee)} and Washington</h2>\n${items}`);
@@ -4390,8 +4397,8 @@ export function renderRefsPage({ siteName, siteUrl, sources, generatedAt, hasWee
     sections.push(`<h2 class="refs-h2">${escapeHtml(a.referee)}'s last ${recent.length === 1 ? 'game' : `${recent.length} games`}</h2>
     <p class="data-sub">Newest first. Flags on the home team, then the road team.</p>
     ${dataTable(
-      [['Game'], ['Matchup'], ['Home', true], ['Road', true], ['Total', true], ['Yards', true]],
-      recent.map((g) => `<tr${g.withUs ? ' class="is-us"' : ''}>${dataCell(`${g.season} Wk ${g.week}`)}${dataCell(`${escapeHtml(g.away.team)} at ${escapeHtml(g.home.team)}`)}${dataCell(g.home.flags, { num: true })}${dataCell(g.away.flags, { num: true })}${dataCell(g.flags, { num: true })}${dataCell(g.yards, { num: true })}</tr>`),
+      [['Game'], ['Matchup'], ['Home', true], ['Road', true], ['Total', true], ['Yards', true], ['Points', true]],
+      recent.map((g) => `<tr${g.withUs ? ' class="is-us"' : ''}>${dataCell(`${g.season} Wk ${g.week}`)}${dataCell(`${escapeHtml(g.away.team)} at ${escapeHtml(g.home.team)}`)}${dataCell(g.home.flags, { num: true })}${dataCell(g.away.flags, { num: true })}${dataCell(g.flags, { num: true })}${dataCell(g.yards, { num: true })}${dataCell(g.points ?? '<span class="data-faint">&ndash;</span>', { num: true })}</tr>`),
     )}`);
   }
 
@@ -4402,10 +4409,10 @@ export function renderRefsPage({ siteName, siteUrl, sources, generatedAt, hasWee
   if (page?.ourGames?.length) {
     const score = (g) => (g.result && g.points ? `${g.result} ${g.points.replace(/\s+/g, '')}` : '');
     sections.push(`<h2 class="refs-h2">The Commanders' flags in ${card.season}, game by game</h2>
-    ${us ? `<p class="data-sub">${escapeHtml(String(us.flagsPerGame))} flags a game on us, ${escapeHtml(ordinalOf(us.rank))} most of ${us.teams} teams.</p>` : ''}
+    ${us ? `<p class="data-sub">${escapeHtml(String(us.flagsPerGame))} flags a game on us, ${escapeHtml(ordinalOf(us.rank))} most of ${us.teams} teams.${us.netPoints != null ? ` Net, flags have been worth ${escapeHtml(signedPoints(us.netPoints))} expected points to us this season${us.netPoints > 0 ? ', so the refs are not, in fact, out to get us' : ''}. "Net pts" below is what the other team's flags cost them minus what ours cost us.` : ''}</p>` : ''}
     ${dataTable(
-      [['Wk', true], ['Game'], ['Result'], ['Referee'], ['On us', true], ['On them', true]],
-      page.ourGames.map((g) => `<tr>${dataCell(g.week, { num: true })}${dataCell(`${g.homeAway === 'AT' ? 'at' : 'vs.'} ${escapeHtml(g.opponent)}`)}${dataCell(escapeHtml(score(g)))}${dataCell(g.referee ? escapeHtml(g.referee) : '<span class="data-faint">not listed</span>')}${dataCell(g.ourFlags, { num: true })}${dataCell(g.theirFlags, { num: true })}</tr>`),
+      [['Wk', true], ['Game'], ['Result'], ['Referee'], ['On us', true], ['On them', true], ['Net pts', true]],
+      page.ourGames.map((g) => `<tr>${dataCell(g.week, { num: true })}${dataCell(`${g.homeAway === 'AT' ? 'at' : 'vs.'} ${escapeHtml(g.opponent)}`)}${dataCell(escapeHtml(score(g)))}${dataCell(g.referee ? escapeHtml(g.referee) : '<span class="data-faint">not listed</span>')}${dataCell(g.ourFlags, { num: true })}${dataCell(g.theirFlags, { num: true })}${dataCell(signedPoints(g.netPoints), { num: true })}</tr>`),
     )}`);
   } else if (lg || us) {
     const lines = [];
@@ -4417,11 +4424,12 @@ export function renderRefsPage({ siteName, siteUrl, sources, generatedAt, hasWee
   if (page?.referees?.length) {
     const rankedCount = page.referees.filter((r) => r.rank).length;
     sections.push(`<h2 class="refs-h2">Every referee, most flags to fewest</h2>
-    <p class="data-sub">${seasons} regular seasons, ${page.gamesInWindow} games. League average: ${escapeHtml(String(card.leagueFlagsPerGame))} flags a game. Flags are accepted penalties on both teams.${rankedCount < page.referees.length ? ' A referee needs five games to be ranked; the rest are at the bottom.' : ''}</p>
+    <p class="data-sub">${seasons} regular seasons, ${page.gamesInWindow} games. League average: ${escapeHtml(String(card.leagueFlagsPerGame))} flags a game. Flags are accepted penalties on both teams. "Points a game" is the expected points those flags cost the two teams together (league average ${escapeHtml(String(card.leaguePointsPerGame ?? ''))}), which says how much a crew's flags matter, not just how many there are.${rankedCount < page.referees.length ? ' A referee needs five games to be ranked; the rest are at the bottom.' : ''}</p>
     ${refsRankingsTable(page)}`);
   }
 
-  sections.push(`<h2 class="refs-h2">Where this comes from</h2>
+  sections.push(`<h2 class="refs-h2" id="how-points">Where this comes from</h2>
+    <p class="page-intro"><strong>Expected points</strong> measure how much a play changed a team's chances of scoring, based on the down, distance and field position. A holding call that wipes out a 30-yard gain costs a lot more than one on a two-yard run, and a flag count treats them the same. So for every accepted penalty, the play's expected points count against the team the flag was on. One honest limit: it measures how the flagged play actually ended up, not what would have happened with no flag. The play-by-play comes from <a href="https://github.com/nflverse" target="_blank" rel="noopener noreferrer">nflverse</a>, which posts each game the morning after. Thanks to the r/Commanders reader who suggested it.</p>
     <p class="page-intro">The assignment is from <a href="${escapeHtml(a?.url || 'https://www.footballzebras.com/category/assignments/')}" target="_blank" rel="noopener noreferrer">Football Zebras</a>, which posts every week's referees on Tuesday. The flags are ESPN's box scores: every accepted penalty in every game of the last two seasons, counted for the referee whose crew worked it. Updated every night${card?.fetchedAt ? `, last on ${escapeHtml(formatLongDate(card.fetchedAt))}` : ''}.</p>`);
 
   const pollBlock = poll ? predictionWidget(poll, { id: 'call-your-shot-refs', className: 'post-poll', heading: 'Call your shot' }) : '';
