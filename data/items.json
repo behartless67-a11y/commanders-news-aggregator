@@ -1,52 +1,4 @@
 {
-  "pft-8794781714f1": {
-    "id": "pft-8794781714f1",
-    "sourceId": "pft",
-    "sourceName": "Pro Football Talk",
-    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
-    "category": "league",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-commanders-stays-in-prime-time-for-week-8",
-    "title": "Eagles-Commanders stays in prime time for Week 8",
-    "excerpt": "The NFL considered moving the Week 8 Eagles-Commanders game out of prime time. In the end, the NFL decided to stay put.\n Via multiple reports, the rematch of the Week 1 game between NFC East rivals will be televised nationally by NBC and Peacock on Sunday night, November 1.\n Rob Tornoe of the Philadelphia Inquirer , who first reported that the NFL was thinking about moving Eagles-Commanders out of the Sunday night spot, reports that the league strongly considered replacing it with Browns at…",
-    "publishedAt": "2026-10-20T23:36:36.000Z",
-    "collectedAt": "2026-10-21T00:05:36.322Z"
-  },
-  "yahoo-nfl-ea2718a5870c": {
-    "id": "yahoo-nfl-ea2718a5870c",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/article/dan-quinn-says-he-talked-to-jayden-daniels-about-ill-advised-fourth-down-throwaway-vs-49ers-wants-qb-to-take-his-shot-233900445.html",
-    "title": "Dan Quinn says he talked to Jayden Daniels about ill-advised fourth-down throwaway vs. 49ers, wants QB to take his 'shot'",
-    "excerpt": "There were stretches of Jayden Daniels' magical 2024 campaign during which the No. 2 overall pick hardly looked like a rookie . His spellbinding play guided the Washington Commanders to their first NFC title game in 33 years.\n Two seasons later — after a litany of injuries stunted his stardom — what most would classify as \"rookie mistakes\" have reared their head in Year 3.\n With no timeouts remaining in overtime of a Week 5 showdown with the New York Giants, Daniels notoriously took a costly…",
-    "publishedAt": "2026-10-20T23:39:00.000Z",
-    "collectedAt": "2026-10-21T00:05:36.978Z"
-  },
-  "yahoo-nfl-de31acb4669e": {
-    "id": "yahoo-nfl-de31acb4669e",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/eagles-commanders-week-8-game-034727149.html",
-    "title": "Eagles-Commanders Week 8 game will NOT be flexed out of Sunday night",
-    "excerpt": "PHILADELPHIA, PENNSYLVANIA - SEPTEMBER 13: Saquon Barkley #26 of the Philadelphia Eagles runs the ball against Quan Martin #20 of the Washington Commanders during the second quarter at Lincoln Financial Field on September 13, 2026 in Philadelphia, Pennsylvania. (Photo by Mitchell Leff/Getty Images) | Getty Images The Philadelphia Eagles’ Week 8 road game against the Washington Commanders will remain on Sunday Night Football despite previous reporting that it was in consideration to be flexed.…",
-    "publishedAt": "2026-10-21T03:47:27.000Z",
-    "collectedAt": "2026-10-21T06:05:38.150Z"
-  },
-  "clutchpoints-3ac7a6080291": {
-    "id": "clutchpoints-3ac7a6080291",
-    "sourceId": "clutchpoints",
-    "sourceName": "ClutchPoints",
-    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
-    "category": "team",
-    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-dan-quinn-reveals-message-jayden-daniels-baffling-4th-down-blunder",
-    "title": "Commanders HC Dan Quinn reveals message to Jayden Daniels after baffling 4th-down blunder",
-    "excerpt": "For the second back-to-back week, the Washington Commanders failed to secure a win despite remaining competitive in their matchup. Jayden Daniels’ fourth-down blunder in the loss to the San Francisco 49ers was particularly notable, and head coach Dan Quinn also had a message for the Commanders quarterback following the game.\n\n When asked about Daniels’ fourth-down mistake, Quinn revealed what he told his quarterback about the costly decision.\n\n “Even when you know there’s a penalty, you still…",
-    "publishedAt": "2026-10-21T07:14:40.000Z",
-    "collectedAt": "2026-10-21T08:05:31.104Z"
-  },
   "hogs-haven-801753f6d13c": {
     "id": "hogs-haven-801753f6d13c",
     "sourceId": "hogs-haven",
@@ -16078,5 +16030,29 @@
     "excerpt": "During his Friday press conference , held hours from the NFL-mandated time to do so, head coach Dan Quinn just announced some injury updates that he had been holding close to his chest.\n Quinn didn't break any shocking news, though. As expected, four Commanders won't travel to Nashville and will, therefore, be unavailable for Sunday's clash against the Tennessee Titans. \n Receiver Luke McCaffrey (stinger), cornerback Amik Robertson (ankle), linebacker Ale Kaho (hamstring) and receiver Antonio…",
     "publishedAt": "2026-12-04T21:07:14.000Z",
     "collectedAt": "2026-12-04T23:16:14.309Z"
+  },
+  "athletic-commanders-639eac91e387": {
+    "id": "athletic-commanders-639eac91e387",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections",
+    "title": "Washington Commanders 2026 NFL Playoff Simulator",
+    "excerpt": "",
+    "publishedAt": "2026-12-05T00:00:49.000Z",
+    "collectedAt": "2026-12-05T07:48:52.150Z"
+  },
+  "commanders-youtube-b11be7eb8ec9": {
+    "id": "commanders-youtube-b11be7eb8ec9",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=RFVAabDVQ0o",
+    "title": "Music City Takeover for Week 13 vs. Titans + S Nick Cross I The Players Club I Washington Commanders",
+    "excerpt": "",
+    "publishedAt": "2026-12-05T05:05:23.000Z",
+    "collectedAt": "2026-12-05T07:48:53.604Z"
   }
 }
