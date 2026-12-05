@@ -24,6 +24,8 @@ export const BEN_PICKS = {
   '2026-11-23-CIN': { commanders: 35, opponent: 30 },
   // "30-17 Us. Decisive, For Once." (data/originals/decisive-for-once.json), Nov 28: "we finally win a decisive victory."
   '2026-11-29-AZ': { commanders: 30, opponent: 17 },
+  // "30-17 Us. Again. It's Time." (data/originals/its-time.json), Dec 5: "its TIME, were FINALLY freaking due."
+  '2026-12-06-TEN': { commanders: 30, opponent: 17 },
 };
 
 /**

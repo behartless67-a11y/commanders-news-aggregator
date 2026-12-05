@@ -4514,6 +4514,44 @@ main.layout.page-admin{
   gap: 10px;
 }
 
+/* The "Published posts (N)" dropdown under Blog drafts. Same look as the
+   roster page's quiet list (.roster-quiet-section), but written with child
+   selectors: each post inside has its own "Read full draft" dropdown, and
+   that one must keep its own style instead of inheriting this one's. */
+.admin-draft-group{
+  margin-top: 4px;
+}
+
+.admin-draft-group > summary{
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 13.5px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border-soft);
+  list-style: none;
+}
+
+.admin-draft-group > summary::-webkit-details-marker{
+  display: none;
+}
+
+.admin-draft-group > summary::before{
+  content: '▸ ';
+  color: var(--gold);
+}
+
+.admin-draft-group[open] > summary::before{
+  content: '▾ ';
+}
+
+.admin-draft-group > summary:hover{
+  color: var(--text);
+}
+
+.admin-draft-group[open] > summary{
+  margin-bottom: 6px;
+}
+
 .admin-draft-actions .roster-more{
   margin: 8px 0 0;
 }

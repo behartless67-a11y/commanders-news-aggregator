@@ -296,9 +296,11 @@ function itemCard(item, index, rosterIndex) {
   // The hardcoded "24 hours" was fine until a post could ask to stay up
   // longer (pinHours, see pinFreshBlogPosts in build.js); the note would
   // then have been confidently wrong on exactly the posts that matter most.
-  const pinDays = Number(item.pinHours) > 24 ? Math.round(Number(item.pinHours) / 24) : 0;
+  // Under two days it says hours, so a 30-hour pin doesn't read as "1 days".
+  const pinHours = Number(item.pinHours) > 24 ? Math.round(Number(item.pinHours)) : 24;
+  const pinLength = pinHours >= 48 ? `${Math.round(pinHours / 24)} days` : `${pinHours} hours`;
   const pinNote = item.pinned
-    ? `<p class="card-pin-note">Pinned for ${pinDays ? `${pinDays} days` : '24 hours'}, then it fends for itself</p>`
+    ? `<p class="card-pin-note">Pinned for ${pinLength}, then it fends for itself</p>`
     : '';
   // A pinned post of ours is the one card a regular would otherwise scan past
   // as just another headline (they read the river and rarely click in), so it
@@ -5159,7 +5161,7 @@ ${footer(sources, generatedAt)}
           draftsEl.innerHTML = '<p class="page-intro">No drafts yet.</p>';
           return;
         }
-        draftsEl.innerHTML = data.records.map(function (r) {
+        var card = function (r) {
           var typeLabel = r.type === 'preview' ? 'Preview' : 'Weekly';
           var bodyHtml = (r.body || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
           return (
@@ -5181,7 +5183,19 @@ ${footer(sources, generatedAt)}
                 : '') +
             '</div>'
           );
-        }).join('');
+        };
+        // Drafts waiting on Ben stay open at the top. Everything already
+        // decided folds into one closed dropdown, so the sections under this
+        // one (mailbag, roll call, readers abroad) aren't a long scroll away.
+        // A native details element, styled like the roster page's quiet list.
+        var waiting = data.records.filter(function (r) { return r.status === 'draft'; });
+        var done = data.records.filter(function (r) { return r.status !== 'draft'; });
+        draftsEl.innerHTML =
+          (waiting.length ? waiting.map(card).join('') : '<p class="page-intro">No drafts waiting on you.</p>') +
+          (done.length
+            ? '<details class="admin-draft-group"><summary>Published posts (' + done.length + ')</summary>' +
+                done.map(card).join('') + '</details>'
+            : '');
       })
       .catch(function () { draftsEl.innerHTML = '<p class="page-intro">Could not load drafts.</p>'; });
   }
