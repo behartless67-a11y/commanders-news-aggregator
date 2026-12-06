@@ -402,7 +402,7 @@
   {
     "slug": "luke-mccaffrey",
     "name": "Luke McCaffrey",
-    "jersey": "11",
+    "jersey": "15",
     "position": "WR",
     "espnId": "4426948",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426948.png",
@@ -470,7 +470,7 @@
   {
     "slug": "esa-pole",
     "name": "Esa Pole",
-    "jersey": "",
+    "jersey": "77",
     "position": "OT",
     "espnId": "5153070",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
@@ -643,6 +643,15 @@
         }
       ]
     }
+  },
+  {
+    "slug": "ricky-barber",
+    "name": "Ricky Barber",
+    "jersey": "50",
+    "position": "DT",
+    "espnId": "4428343",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
+    "stats": null
   },
   {
     "slug": "percy-butler",

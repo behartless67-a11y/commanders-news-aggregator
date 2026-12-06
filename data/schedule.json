@@ -209,9 +209,9 @@
     "opponent": "Tennessee Titans",
     "opponentShort": "Titans",
     "venue": "Nissan Stadium",
-    "result": null,
-    "points": null,
-    "broadcast": "CBS",
+    "result": "L",
+    "points": "20 - 27",
+    "broadcast": null,
     "isBye": false
   },
   {

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T13:32:40.965Z",
+  "fetchedAt": "2026-12-06T22:49:14.076Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8127,6 +8127,24 @@
         "points": 0.04
       }
     },
+    "401873095": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Land Clark",
+      "home": {
+        "abbr": "NYG",
+        "flags": 7,
+        "yards": 78,
+        "points": 7.82
+      },
+      "away": {
+        "abbr": "SF",
+        "flags": 8,
+        "yards": 47,
+        "points": 5.43
+      }
+    },
     "401873096": {
       "season": 2026,
       "week": 13,
@@ -8143,6 +8161,114 @@
         "flags": 7,
         "yards": 83,
         "points": 5.36
+      }
+    },
+    "401873097": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Alex Moore",
+      "home": {
+        "abbr": "CLE",
+        "flags": 6,
+        "yards": 35,
+        "points": 4.94
+      },
+      "away": {
+        "abbr": "CIN",
+        "flags": 9,
+        "yards": 83,
+        "points": 11.28
+      }
+    },
+    "401873098": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Bill Vinovich",
+      "home": {
+        "abbr": "ATL",
+        "flags": 4,
+        "yards": 29,
+        "points": 2.02
+      },
+      "away": {
+        "abbr": "DET",
+        "flags": 6,
+        "yards": 38,
+        "points": 3.84
+      }
+    },
+    "401873099": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Craig Wrolstad",
+      "home": {
+        "abbr": "NO",
+        "flags": 6,
+        "yards": 55,
+        "points": 3.94
+      },
+      "away": {
+        "abbr": "GB",
+        "flags": 6,
+        "yards": 46,
+        "points": 2.71
+      }
+    },
+    "401873100": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Alex Kemp",
+      "home": {
+        "abbr": "CHI",
+        "flags": 9,
+        "yards": 74,
+        "points": 4.65
+      },
+      "away": {
+        "abbr": "JAX",
+        "flags": 5,
+        "yards": 34,
+        "points": 2.47
+      }
+    },
+    "401873101": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Clay Martin",
+      "home": {
+        "abbr": "TB",
+        "flags": 5,
+        "yards": 30,
+        "points": 2.04
+      },
+      "away": {
+        "abbr": "LAC",
+        "flags": 1,
+        "yards": 5,
+        "points": 0.3
+      }
+    },
+    "401873102": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T18:00Z",
+      "referee": "Shawn Hochuli",
+      "home": {
+        "abbr": "TEN",
+        "flags": 4,
+        "yards": 35,
+        "points": 1.53
+      },
+      "away": {
+        "abbr": "WSH",
+        "flags": 4,
+        "yards": 34,
+        "points": 2.19
       }
     }
   }
