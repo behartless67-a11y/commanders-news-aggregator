@@ -1,66 +1,4 @@
 {
-  "social-20e9e6c61bc7": {
-    "id": "social-20e9e6c61bc7",
-    "url": "https://x.com/Commanders/status/2125771527434203260",
-    "text": "individual player runouts 📈",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-26T02:00:01.000Z",
-    "collectedAt": "2026-11-26T05:05:36.301Z"
-  },
-  "social-223d714a8030": {
-    "id": "social-223d714a8030",
-    "url": "https://x.com/BenStandig/status/2125787371300069680",
-    "text": "U2 rules. That's the tweet.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-26T03:02:59.000Z",
-    "collectedAt": "2026-11-26T05:05:40.343Z"
-  },
-  "social-66849d7bed3e": {
-    "id": "social-66849d7bed3e",
-    "url": "https://x.com/BenStandig/status/2125775420385611869",
-    "text": "I'm not Nate Silver, but my interpretation of this poll is that y'all want Brandon Aiyuk.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-26T02:15:29.000Z",
-    "collectedAt": "2026-11-26T05:05:40.343Z"
-  },
-  "social-b73b5f57c5b1": {
-    "id": "social-b73b5f57c5b1",
-    "url": "https://x.com/BenStandig/status/2125774135053758776",
-    "text": "Wednesday's injury report",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/680/332/396/867/505/original/fb877b80c7ed908a.jpg"
-    ],
-    "publishedAt": "2026-11-26T02:10:23.000Z",
-    "collectedAt": "2026-11-26T05:05:40.343Z"
-  },
-  "social-241036d35a47": {
-    "id": "social-241036d35a47",
-    "url": "https://x.com/LanceMedow/status/2125771681323250007",
-    "text": "here's the 16 teams : AFC (7) East (2) #Dolphins #Patriots North (3) #Ravens #Browns #Steelers South (1) #Colts West (1) #Raiders NFC (9) East (3) #NYG #Eagles #Commanders North (2) #Bears #Vikings South (2) #Falcons #Bucs West (2) #AZCardinals #Seahawks",
-    "handle": "LanceMedow",
-    "author": "Lance Medow",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-11-26T02:00:38.000Z",
-    "collectedAt": "2026-11-26T05:05:52.321Z"
-  },
   "social-35b3922dd6c6": {
     "id": "social-35b3922dd6c6",
     "url": "https://x.com/john_keim/status/2125947667192672619",
@@ -72,30 +10,6 @@
     "images": [],
     "publishedAt": "2026-11-26T13:39:56.000Z",
     "collectedAt": "2026-11-26T13:55:33.710Z"
-  },
-  "social-4fe4fa59f600": {
-    "id": "social-4fe4fa59f600",
-    "url": "https://x.com/john_keim/status/2125940727729234210",
-    "text": "My SC4U video on Daniels and Aiyuk and on-field chemistry. 450/jayden-daniels-confident-reunion-brandon-aiyuk?type=forYou&subType=sc4u&entity=Commanders&entityIcon=/i/teamlogos/nfl/500-dark/wsh.png",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-26T13:12:22.000Z",
-    "collectedAt": "2026-11-26T13:55:33.710Z"
-  },
-  "social-8066d63c88a6": {
-    "id": "social-8066d63c88a6",
-    "url": "https://x.com/BenStandig/status/2125941566896238808",
-    "text": "🎙 It finally happened. Brandon Aiyuk is joining the Commanders. Hear from Adam Peters, Austin Ekeler, and me on a wild day in Ashburn. yes-that-really-is-brandon-aiyuks-music/id1760952448?i=1000804101901",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-26T13:15:42.000Z",
-    "collectedAt": "2026-11-26T13:55:35.381Z"
   },
   "social-e52f2ddadb24": {
     "id": "social-e52f2ddadb24",
@@ -5736,5 +5650,29 @@
     "images": [],
     "publishedAt": "2026-12-05T17:46:56.066Z",
     "collectedAt": "2026-12-06T01:42:17.799Z"
+  },
+  "social-ce26ee5a7b8e": {
+    "id": "social-ce26ee5a7b8e",
+    "url": "https://x.com/Commanders/status/2129395404898976100",
+    "text": "one game at a time @BankofAmerica@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-06T02:00:01.000Z",
+    "collectedAt": "2026-12-06T13:31:41.482Z"
+  },
+  "social-787d642b6377": {
+    "id": "social-787d642b6377",
+    "url": "https://x.com/BenStandig/status/2129398797042061504",
+    "text": "@Ihartitz@twitter.com That's also not original. Steve Watson for the old heads.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-06T02:13:30.000Z",
+    "collectedAt": "2026-12-06T13:31:45.719Z"
   }
 }

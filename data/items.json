@@ -1,64 +1,4 @@
 {
-  "riggos-rag-9cca0244d61d": {
-    "id": "riggos-rag-9cca0244d61d",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/8-washington-commanders-could-traded-post-bye-losses-force-adam-peters-hand",
-    "title": "8 Commanders who could be traded if post-bye losses force Adam Peters’ hand",
-    "excerpt": "Which Washington Commanders players could be traded if they cannot get out of their slump after the bye week?",
-    "publishedAt": "2026-10-22T10:00:00.000Z",
-    "collectedAt": "2026-10-22T10:05:31.666Z"
-  },
-  "athletic-commanders-8f99091366f5": {
-    "id": "athletic-commanders-8f99091366f5",
-    "sourceId": "athletic-commanders",
-    "sourceName": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7710940/2026/10/22/nfl-hot-seat-week-6-bo-nix-mike-mcdaniel-dan-quinn",
-    "title": "Who has the hottest seat in the NFL? Bo Nix, Mike McDaniel, Dan Quinn and more",
-    "excerpt": "The Broncos might be winning games, but Nix isn't getting it done at quarterback. McDaniel and Quinn could be on their way out.",
-    "publishedAt": "2026-10-22T09:30:45.000Z",
-    "collectedAt": "2026-10-22T10:05:33.160Z"
-  },
-  "hogs-haven-ac2f44f92be3": {
-    "id": "hogs-haven-ac2f44f92be3",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-news/450407/nfc-east-offers-turnaround-chance-for-one-struggling-team-jayden-daniels-dan-quinn-antonio-williams",
-    "title": "Commanders News: NFC East offers turnaround chance for one struggling team",
-    "excerpt": "PHILADELPHIA, PENNSYLVANIA - SEPTEMBER 13: Jayden Daniels #5 of the Washington Commanders looks to pass against the Philadelphia Eagles in the first quarter of a game at Lincoln Financial Field on September 13, 2026 in Philadelphia, Pennsylvania. (Photo by Emilee Chinn/Getty Images) | Getty Images \n \n The Daily Slop – 22 October 2026\n\n Editor’s note: Each day, Hogs Haven compiles a collection of articles, podcasts & tweets from around the web to keep you in touch with the Commanders, the NFC…",
-    "publishedAt": "2026-10-22T11:30:00.000Z",
-    "collectedAt": "2026-10-22T12:05:33.875Z"
-  },
-  "riggos-rag-4970a09347bc": {
-    "id": "riggos-rag-4970a09347bc",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/stefon-diggs-carry-washington-commanders-passing-attack-built-terry-mclaurin",
-    "title": "Stefon Diggs must now carry a Commanders passing attack built for Terry McLaurin",
-    "excerpt": "Stefon Diggs must now carry a Washington Commanders passing attack built for injured wide receiver Terry McLaurin.",
-    "publishedAt": "2026-10-22T11:30:00.000Z",
-    "collectedAt": "2026-10-22T12:05:34.411Z"
-  },
-  "hogs-haven-e4e28f9bd687": {
-    "id": "hogs-haven-e4e28f9bd687",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-analysis/450328/jayden-daniels-film-session-evaluation-2026-nfl-season-doug-fararr",
-    "title": "Commanders QB Jayden Daniels is back, but will it matter in 2026?",
-    "excerpt": "In the first half of Washington’s Monday night game against the San Francisco 49ers, Jayden Daniels completed 7-of-10 passes for 88 yards and no touchdowns. As the 49ers put a whupping on the Commanders defense, the halftime score of 20-3 in San Francisco’s favor indicated that the then 1-3-1 Commanders were going to endure yet another disappointment.\n\n But, in the second half, Daniels went off.\n\n He looked much like he did back in 2024, when he had perhaps the greatest rookie quarterback…",
-    "publishedAt": "2026-10-22T13:15:00.000Z",
-    "collectedAt": "2026-10-22T16:38:22.657Z"
-  },
   "riggos-rag-d8cfe316a3e8": {
     "id": "riggos-rag-d8cfe316a3e8",
     "sourceId": "riggos-rag",
@@ -82,30 +22,6 @@
     "excerpt": "Washington Commanders wide receiver Terry McLaurin's expected exit from the franchise may not be a foregone conclusion.",
     "publishedAt": "2026-10-22T14:30:00.000Z",
     "collectedAt": "2026-10-22T16:38:23.779Z"
-  },
-  "riggos-rag-46cac73ffab1": {
-    "id": "riggos-rag-46cac73ffab1",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/steve-wilks-late-washington-commanders-arrival-makes-dan-quinn-plan-harder-defend",
-    "title": "Steve Wilks' late Commanders arrival makes Dan Quinn's plan harder to defend",
-    "excerpt": "Steve Wilks' late arrival to the Washington Commanders makes head coach Dan Quinn's plan harder to defend.",
-    "publishedAt": "2026-10-22T13:00:00.000Z",
-    "collectedAt": "2026-10-22T16:38:23.779Z"
-  },
-  "commanders-youtube-9f45673739cb": {
-    "id": "commanders-youtube-9f45673739cb",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=yDGMdwcVNKE",
-    "title": "The Greatest Upset | Hail Tales: Stories from Washington Football History | Washington Commanders...",
-    "excerpt": "",
-    "publishedAt": "2026-10-22T13:16:48.000Z",
-    "collectedAt": "2026-10-22T16:38:26.607Z"
   },
   "hogs-haven-4f004f3bb5ee": {
     "id": "hogs-haven-4f004f3bb5ee",
@@ -2205,18 +2121,6 @@
     "title": "Commanders Film Review: Pass Rush Issues",
     "excerpt": "The bye week always provides an opportunity for teams to reflect on what they’ve done well and what they need to improve. Given the Commanders record, there’s a lot more improvement needed in Washington. On the defensive side of the ball, one of the things that will have disappointed the Commanders coaches and fans alike is the lack of pass rush. The Commanders hired Daronte Jones to bring across the ultra aggressive Brian Flores defensive scheme from the Vikings.\n While Jones hasn’t been as…",
     "publishedAt": "2026-10-26T10:55:35.000Z",
-    "collectedAt": "2026-10-31T10:05:29.767Z"
-  },
-  "bullock-film-room-518e373d3a3d": {
-    "id": "bullock-film-room-518e373d3a3d",
-    "sourceId": "bullock-film-room",
-    "sourceName": "Bullock's Film Room",
-    "sourceHomepage": "https://markbullock.substack.com/",
-    "category": "team",
-    "url": "https://markbullock.substack.com/p/commanders-film-review-defense-vs",
-    "title": "Commanders Film Review: Defense vs 49ers",
-    "excerpt": "It felt like a tale of two halves for the Washington Commanders defense against the San Francisco 49ers on Monday night. In the first half, the 49ers offense dominated, scoring touchdowns on three of their first five possessions and were well on their way to another score on the fourth possession before K’Lavon Chaisson punched the ball out and the Commanders got a turnover. In the second half, the 49ers scored a field goal on their first possession and then went three and out on three…",
-    "publishedAt": "2026-10-22T10:55:38.000Z",
     "collectedAt": "2026-10-31T10:05:29.767Z"
   },
   "commanders-youtube-628f68bdea01": {
@@ -16030,5 +15934,149 @@
     "excerpt": "Brandon Aiyuk's Commanders debut will not come this weekend. \n Via multiple reports, Aiyuk will not be elevated off the practice squad or signed to the 53-man roster for Sunday's game against the Titans. \n Head coach Dan Quinn told reporters on Friday that a decision on Aiyuk's status would come on Saturday. \n Aiyuk will now have more time to get into football shape and get familiar with Washington's playbook before getting on the field. He just joined the Commanders last week. \n Aiyuk has not…",
     "publishedAt": "2026-12-05T17:43:29.000Z",
     "collectedAt": "2026-12-06T01:41:58.989Z"
+  },
+  "hogs-haven-97bec47d67f8": {
+    "id": "hogs-haven-97bec47d67f8",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-news/460040/gameday-news-commanders-aim-for-1st-winning-record-of-season-vs-titans-treylon-burks-chig-okonkwo-dyami-brown-brandon-aiyuk",
+    "title": "Gameday News: Commanders aim for 1st winning record of season vs Titans",
+    "excerpt": "London, United Kingdom - October 4: Treylon Burks of Washington Commanders and Chig Okonkwo of Washington Commanders celebrate during the Indianapolis Colts and Washington Commanders match between Indianapolis Colts and Washington Commanders at Tottenham Hotspur Stadium on October 4, 2026 in London, United Kingdom. (Photo by Vince Mignott/DeFodi Images/DeFodi via Getty Images) | DeFodi Images via Getty Images \n \n The Daily Slop – 6 December 2026\n\n Editor’s note: Each day, Hogs Haven compiles a…",
+    "publishedAt": "2026-12-06T12:00:00.000Z",
+    "collectedAt": "2026-12-06T13:31:32.421Z"
+  },
+  "riggos-rag-65619e71dad9": {
+    "id": "riggos-rag-65619e71dad9",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/titans-built-test-flaw-washington-commanders-jayden-daniels-still-cant-shake",
+    "title": "Titans are built to test the flaw Commanders' Jayden Daniels still can't shake",
+    "excerpt": "Jayden Daniels must shed his underrated weakness when the Washington Commanders face the Tennessee Titans in Week 13.",
+    "publishedAt": "2026-12-06T13:09:14.000Z",
+    "collectedAt": "2026-12-06T13:31:32.858Z"
+  },
+  "riggos-rag-7ffd4dfac11b": {
+    "id": "riggos-rag-7ffd4dfac11b",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/sonny-styles-gives-washington-commanders-shut-down-titans-two-best-weapons",
+    "title": "Sonny Styles gives Commanders a way to shut down Titans’ two best weapons",
+    "excerpt": "Washington Commanders rookie linebacker Sonny Styles can play an essential role as a spy against the Tennessee Titans in Week 13.",
+    "publishedAt": "2026-12-06T12:42:10.000Z",
+    "collectedAt": "2026-12-06T13:31:32.858Z"
+  },
+  "riggos-rag-8e72997b9587": {
+    "id": "riggos-rag-8e72997b9587",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/predicting-washington-commanders-next-5-games-wild-card-berth-play",
+    "title": "Predicting the Commanders’ next 5 games with a wild-card berth in play",
+    "excerpt": "Predicting the Washington Commanders' next five games with a potential wild-card berth and NFC East title challenge firmly in play.",
+    "publishedAt": "2026-12-06T11:31:17.000Z",
+    "collectedAt": "2026-12-06T13:31:32.858Z"
+  },
+  "athletic-commanders-9946bd01cefb": {
+    "id": "athletic-commanders-9946bd01cefb",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7839924/2026/12/06/commanders-vs-titans-stream-how-to-watch-dec-6",
+    "title": "How to watch Commanders vs. Titans: TV channel and streaming options for December 6",
+    "excerpt": "Find out how to watch the Washington Commanders play the Tennessee Titans, with time, TV channel and streaming information.",
+    "publishedAt": "2026-12-06T10:31:07.000Z",
+    "collectedAt": "2026-12-06T13:31:36.196Z"
+  },
+  "commanders-youtube-72d7979386f3": {
+    "id": "commanders-youtube-72d7979386f3",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=Fm3ZxAXBzXA",
+    "title": "HC Dan Quinn Previews Commanders Vs. Titans Game | Washington Commanders | The Gameplan | NFL",
+    "excerpt": "",
+    "publishedAt": "2026-12-06T05:00:32.000Z",
+    "collectedAt": "2026-12-06T13:31:37.955Z"
+  },
+  "commanders-youtube-2c39d70f8df1": {
+    "id": "commanders-youtube-2c39d70f8df1",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/shorts/q5_b9wfb3a8",
+    "title": "one game at a time #NFL #hype",
+    "excerpt": "",
+    "publishedAt": "2026-12-06T02:00:30.000Z",
+    "collectedAt": "2026-12-06T13:31:37.955Z"
+  },
+  "wjla-commanders-ecf1810fc0db": {
+    "id": "wjla-commanders-ecf1810fc0db",
+    "sourceId": "wjla-commanders",
+    "sourceName": "WJLA (ABC7)",
+    "sourceHomepage": "https://wjla.com/sports/washington-commanders",
+    "category": "team",
+    "url": "https://wjla.com/sports/washington-commanders/maryland-man-convicted-of-murder-after-suspecting-victim-was-dating-his-girlfriend",
+    "title": "Maryland man convicted of murder after suspecting victim was dating his girlfriend",
+    "excerpt": "A jury found a Silver Spring man guilty of murder in the death of 28-year-old Nathaniel Potts, according to the Montgomery County State's Attorney's Office.Jason Duane Moore, 49, faces up to life in prison plus 20 years",
+    "publishedAt": "2026-12-05T13:31:28.000Z",
+    "collectedAt": "2026-12-06T13:31:39.356Z"
+  },
+  "pft-cebe6e463b67": {
+    "id": "pft-cebe6e463b67",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-monday-night-loss-to-49ers-commanders-have-surged",
+    "title": "Since Week 6 loss to 49ers, Commanders have surged",
+    "excerpt": "In the marathon of a football season, some teams get worse — and some teams get better.\n Since bottoming out at 1-4-1 after a Week 6 Monday night loss to the 49ers, the Commanders have become one of the hottest teams in the entire NFL.\n They're 4-1 since the Week 7 bye, with wins over the Eagles, Giants, Bengals, and Cardinals. The only loss happened four weeks ago tomorrow, against the Rams.\n Now 5-5-1, the Commanders are in great position down the stretch. Yes, they're two games behind the…",
+    "publishedAt": "2026-12-06T03:57:24.000Z",
+    "collectedAt": "2026-12-06T13:31:39.511Z"
+  },
+  "cbs-nfl-8560c4de7b36": {
+    "id": "cbs-nfl-8560c4de7b36",
+    "sourceId": "cbs-nfl",
+    "sourceName": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
+    "category": "league",
+    "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-today-spreads-betting-lines-week-13-2026",
+    "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+    "excerpt": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+    "publishedAt": "2026-12-06T12:20:53.000Z",
+    "collectedAt": "2026-12-06T13:31:39.556Z"
+  },
+  "cbs-nfl-4ba32ce0fb35": {
+    "id": "cbs-nfl-4ba32ce0fb35",
+    "sourceId": "cbs-nfl",
+    "sourceName": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
+    "category": "league",
+    "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller",
+    "title": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+    "excerpt": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
+    "publishedAt": "2026-12-06T10:00:54.000Z",
+    "collectedAt": "2026-12-06T13:31:39.556Z"
+  },
+  "yahoo-nfl-c2da8b9b848a": {
+    "id": "yahoo-nfl-c2da8b9b848a",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/game-day-commanders-aim-1st-120000446.html",
+    "title": "Game Day! Commanders aim for 1st winning record of ’26 season in Tennessee with thunderstorms in forecast - Daily Slop",
+    "excerpt": "London, United Kingdom - October 4: Treylon Burks of Washington Commanders and Chig Okonkwo of Washington Commanders celebrate during the Indianapolis Colts and Washington Commanders match between Indianapolis Colts and Washington Commanders at Tottenham Hotspur Stadium on October 4, 2026 in London, United Kingdom. (Photo by Vince Mignott/DeFodi Images/DeFodi via Getty Images) | DeFodi Images via Getty Images The Daily Slop – 6 December 2026\n Editor’s note: Each day, Hogs Haven compiles a…",
+    "publishedAt": "2026-12-06T12:00:00.000Z",
+    "collectedAt": "2026-12-06T13:31:40.049Z"
   }
 }
