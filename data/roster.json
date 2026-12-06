@@ -190,6 +190,15 @@
     }
   },
   {
+    "slug": "nick-degennaro",
+    "name": "Nick DeGennaro",
+    "jersey": "88",
+    "position": "WR",
+    "espnId": "4692796",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4692796.png",
+    "stats": null
+  },
+  {
     "slug": "stefon-diggs",
     "name": "Stefon Diggs",
     "jersey": "3",
@@ -459,6 +468,15 @@
     "stats": null
   },
   {
+    "slug": "esa-pole",
+    "name": "Esa Pole",
+    "jersey": "",
+    "position": "OT",
+    "espnId": "5153070",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
+    "stats": null
+  },
+  {
     "slug": "ben-sinnott",
     "name": "Ben Sinnott",
     "jersey": "82",
@@ -627,31 +645,6 @@
     }
   },
   {
-    "slug": "ricky-barber",
-    "name": "Ricky Barber",
-    "jersey": "50",
-    "position": "DT",
-    "espnId": "4428343",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "2"
-        },
-        {
-          "label": "SACK",
-          "value": "0"
-        },
-        {
-          "label": "INT",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "percy-butler",
     "name": "Percy Butler",
     "jersey": "35",
@@ -802,18 +795,18 @@
     }
   },
   {
-    "slug": "ale-kaho",
-    "name": "Ale Kaho",
-    "jersey": "51",
+    "slug": "austin-keys",
+    "name": "Austin Keys",
+    "jersey": "57",
     "position": "LB",
-    "espnId": "4361090",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361090.png",
+    "espnId": "4429185",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429185.png",
     "stats": {
       "season": 2026,
       "fields": [
         {
           "label": "TCKL",
-          "value": "8"
+          "value": "2"
         },
         {
           "label": "SACK",
@@ -1307,6 +1300,31 @@
     }
   },
   {
+    "slug": "ale-kaho",
+    "name": "Ale Kaho",
+    "jersey": "51",
+    "position": "LB",
+    "espnId": "4361090",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361090.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "TCKL",
+          "value": "8"
+        },
+        {
+          "label": "SACK",
+          "value": "0"
+        },
+        {
+          "label": "INT",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
     "slug": "javon-kinlaw",
     "name": "Javon Kinlaw",
     "jersey": "99",
@@ -1475,15 +1493,6 @@
     "stats": null
   },
   {
-    "slug": "nick-degennaro",
-    "name": "Nick DeGennaro",
-    "jersey": "88",
-    "position": "WR",
-    "espnId": "4692796",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4692796.png",
-    "stats": null
-  },
-  {
     "slug": "daniel-ekuale",
     "name": "Daniel Ekuale",
     "jersey": "",
@@ -1535,31 +1544,6 @@
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4432333.png",
     "stats": {
       "season": 2025,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "2"
-        },
-        {
-          "label": "SACK",
-          "value": "0"
-        },
-        {
-          "label": "INT",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "austin-keys",
-    "name": "Austin Keys",
-    "jersey": "57",
-    "position": "LB",
-    "espnId": "4429185",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429185.png",
-    "stats": {
-      "season": 2026,
       "fields": [
         {
           "label": "TCKL",
@@ -1634,15 +1618,6 @@
         }
       ]
     }
-  },
-  {
-    "slug": "esa-pole",
-    "name": "Esa Pole",
-    "jersey": "",
-    "position": "OT",
-    "espnId": "5153070",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
-    "stats": null
   },
   {
     "slug": "trent-scott",

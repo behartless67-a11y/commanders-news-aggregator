@@ -1,540 +1,4 @@
 {
-  "social-2bebb6493069": {
-    "id": "social-2bebb6493069",
-    "url": "https://x.com/Commanders/status/2125652425906516147",
-    "text": "we may have taken the Blackout thing a little too seriously",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-25T18:06:45.000Z",
-    "collectedAt": "2026-11-25T19:05:39.193Z"
-  },
-  "social-25bfe3c2229a": {
-    "id": "social-25bfe3c2229a",
-    "url": "https://x.com/JPFinlayNBCS/status/2125660934429704535",
-    "text": "Timing of the Aiyuk signing could be advantageous for Washington. This is a big story right now. But there's a game tonight, 3 tomorrow and 1 on Friday. BA to DC is the lead story around the NFL for about 4 hours until kickoff of Rams/Packers",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-11-25T18:40:34.000Z",
-    "collectedAt": "2026-11-25T19:05:40.874Z"
-  },
-  "social-0192a68dfec4": {
-    "id": "social-0192a68dfec4",
-    "url": "https://x.com/AdamSchefter/status/2125655337848209439",
-    "text": "Free-agent WR Brandon Aiyuk is signing with the Washington Commanders practice squad, per his agent Drew Rosenhaus. Aiyuk once again becomes teammates with his Commanders QB Jayden Daniels.",
-    "handle": "AdamSchefter",
-    "author": "Adam Schefter",
-    "label": "",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/678/455/036/149/062/original/f0a018b1d7200e2b.jpg"
-    ],
-    "publishedAt": "2026-11-25T18:18:19.000Z",
-    "collectedAt": "2026-11-25T19:05:40.874Z"
-  },
-  "social-f634fdda6293": {
-    "id": "social-f634fdda6293",
-    "url": "https://x.com/AdamSchefter/status/2125648398376399073",
-    "text": "Free agent WR Brandon Aiyuk and his agent Drew Rosenhaus finished visiting today with the Washington Commanders. “Discussions are ongoing and positive,” Rosenhaus said, while adding there “probably (will be) no decision today.”",
-    "handle": "AdamSchefter",
-    "author": "Adam Schefter",
-    "label": "",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-11-25T17:50:45.000Z",
-    "collectedAt": "2026-11-25T19:05:40.874Z"
-  },
-  "social-3afab6b626d1": {
-    "id": "social-3afab6b626d1",
-    "url": "https://x.com/john_keim/status/2125655518110789702",
-    "text": "lol. By soon that apparently meant “in the next 30 seconds”",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T18:19:02.000Z",
-    "collectedAt": "2026-11-25T19:05:41.852Z"
-  },
-  "social-ded6dd071314": {
-    "id": "social-ded6dd071314",
-    "url": "https://x.com/john_keim/status/2125654555505676381",
-    "text": "Was told doesn’t appear anything will happen “soon”. Now we wait.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T18:15:13.000Z",
-    "collectedAt": "2026-11-25T19:05:41.852Z"
-  },
-  "social-879fb4d22dda": {
-    "id": "social-879fb4d22dda",
-    "url": "https://x.com/BenStandig/status/2125665681765281894",
-    "text": "Sources: Commanders agree to a practice squad spot with Brandon Aiyuk source-commanders-agree-to-a-practice",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/678/617/211/748/862/original/a04348cee49a2d6a.jpg"
-    ],
-    "publishedAt": "2026-11-25T18:59:26.000Z",
-    "collectedAt": "2026-11-25T19:05:43.428Z"
-  },
-  "social-ad04a8566fb1": {
-    "id": "social-ad04a8566fb1",
-    "url": "https://x.com/BenStandig/status/2125656843775287452",
-    "text": "LOL. Update required. The Commanders have agreed to a spot on their practice squad with free agent WR Brandon Aiyuk, per source. No deal is signed so nothing official. What a world.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-25T18:24:19.000Z",
-    "collectedAt": "2026-11-25T19:05:43.428Z"
-  },
-  "social-8234e099245d": {
-    "id": "social-8234e099245d",
-    "url": "https://x.com/BenStandig/status/2125650558795292853",
-    "text": "Brandon Aiyuk and his agent, Drew Rosenhaus, visited the Commanders today, source confirms. Conversations are ongoing, but no decision is expected today, I'm told. Could extend into next week.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-25T17:59:20.000Z",
-    "collectedAt": "2026-11-25T19:05:43.428Z"
-  },
-  "social-5319f915d1a8": {
-    "id": "social-5319f915d1a8",
-    "url": "https://x.com/BenStandig/status/2125640102579699885",
-    "text": "This has been the case. Nobody wants to believe it, leading to reports acting like this is news.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-25T17:17:47.000Z",
-    "collectedAt": "2026-11-25T19:05:43.428Z"
-  },
-  "social-3003385092c7": {
-    "id": "social-3003385092c7",
-    "url": "https://x.com/tashanreed/status/2125658393834586217",
-    "text": "I can confirm the #Commanders have signed WR Brandon Aiyuk to their practice squad. Wild.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T18:30:28.000Z",
-    "collectedAt": "2026-11-25T19:05:44.623Z"
-  },
-  "social-8b5f34514877": {
-    "id": "social-8b5f34514877",
-    "url": "https://x.com/RapSheet/status/2125660878553170428",
-    "text": "The signing of Brandon Aiyuk should take place in the future, but he agreed today to join the #Commanders practice squad.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "",
-    "sourceKey": "@RapSheet",
-    "images": [],
-    "publishedAt": "2026-11-25T18:40:20.000Z",
-    "collectedAt": "2026-11-25T19:05:49.362Z"
-  },
-  "social-011377ae1074": {
-    "id": "social-011377ae1074",
-    "url": "https://x.com/RapSheet/status/2125648750014001314",
-    "text": "With a short week coming off the MNF game, the #Commanders will take their time. But the interest remains strong.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "",
-    "sourceKey": "@RapSheet",
-    "images": [],
-    "publishedAt": "2026-11-25T17:52:09.000Z",
-    "collectedAt": "2026-11-25T19:05:49.362Z"
-  },
-  "social-67bde4b9c375": {
-    "id": "social-67bde4b9c375",
-    "url": "https://x.com/pfrumors/status/2125656920665256065",
-    "text": "The #Commanders are signing WR Brandon Aiyuk to their practice squad commanders-to-sign-wr-brandon-aiyuk",
-    "handle": "pfrumors",
-    "author": "Pro Football Rumors",
-    "label": "",
-    "sourceKey": "@pfrumors",
-    "images": [],
-    "publishedAt": "2026-11-25T18:24:37.000Z",
-    "collectedAt": "2026-11-25T19:05:53.414Z"
-  },
-  "social-a55907073283": {
-    "id": "social-a55907073283",
-    "url": "https://x.com/MySportsUpdate/status/2125655699904401764",
-    "text": "He’s back: The #Commanders are signing WR Brandon Aiyuk to their practice squad, per @AdamSchefter .",
-    "handle": "MySportsUpdate",
-    "author": "Ari Meirov",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/678/470/263/326/010/original/436a7bb9ed95b022.jpg"
-    ],
-    "publishedAt": "2026-11-25T18:19:46.000Z",
-    "collectedAt": "2026-11-25T19:05:55.728Z"
-  },
-  "social-afb16499b9fd": {
-    "id": "social-afb16499b9fd",
-    "url": "https://x.com/Commanders/status/2125744845348278343",
-    "text": "Better every day @NWFCU@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/679/859/940/025/339/original/b2d0ed35e267d08c.jpg"
-    ],
-    "publishedAt": "2026-11-26T00:14:00.000Z",
-    "collectedAt": "2026-11-26T00:22:19.724Z"
-  },
-  "social-7783a9fb5d71": {
-    "id": "social-7783a9fb5d71",
-    "url": "https://x.com/Commanders/status/2125731255727554801",
-    "text": "showing out 📈 @Gatorade@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/679/646/259/353/410/original/0eb17961e68cba1d.jpg"
-    ],
-    "publishedAt": "2026-11-25T23:20:00.000Z",
-    "collectedAt": "2026-11-26T00:22:19.725Z"
-  },
-  "social-ca01d3b3c2dd": {
-    "id": "social-ca01d3b3c2dd",
-    "url": "https://x.com/Commanders/status/2125720796861698355",
-    "text": "Wednesday injury report #WASvsAZ | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/679/481/911/769/879/original/59d58269e96f6811.jpg"
-    ],
-    "publishedAt": "2026-11-25T22:38:26.000Z",
-    "collectedAt": "2026-11-26T00:22:19.725Z"
-  },
-  "social-e456176c868b": {
-    "id": "social-e456176c868b",
-    "url": "https://x.com/Commanders/status/2125715904814268717",
-    "text": "Drew = clutch 🦵 @Visa@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-25T22:19:00.000Z",
-    "collectedAt": "2026-11-26T00:22:19.725Z"
-  },
-  "social-af619c1ef4ae": {
-    "id": "social-af619c1ef4ae",
-    "url": "https://x.com/Commanders/status/2125696427103842658",
-    "text": "LIVE: QB Jayden Daniels speaks to the media after practice Lob",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-25T21:01:36.000Z",
-    "collectedAt": "2026-11-26T00:22:19.725Z"
-  },
-  "social-268f216b1298": {
-    "id": "social-268f216b1298",
-    "url": "https://x.com/Commanders/status/2125669635135607208",
-    "text": "LIVE: HC Dan Quinn speaks to the media before practice qBk",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-25T19:15:08.000Z",
-    "collectedAt": "2026-11-26T00:22:19.726Z"
-  },
-  "social-326fee735bd9": {
-    "id": "social-326fee735bd9",
-    "url": "https://x.com/john_keim/status/2125724500180316458",
-    "text": "Jayden Daniels on repairing things with Brandon Aiyuk:",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T22:53:09.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-ff727b7778de": {
-    "id": "social-ff727b7778de",
-    "url": "https://x.com/john_keim/status/2125680764910239883",
-    "text": "WR Stefon Diggs (personal) was not at practice today.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T19:59:22.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-f3fb80a5b3fa": {
-    "id": "social-f3fb80a5b3fa",
-    "url": "https://x.com/john_keim/status/2125677927840805306",
-    "text": "Combo effort on Aiyuk. Why now? What happened in SF? Potential impact and more. 41/brandon-aiyuk-commanders-questions",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T19:48:05.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-9137f469b954": {
-    "id": "social-9137f469b954",
-    "url": "https://x.com/john_keim/status/2125675271277973513",
-    "text": "Quinn said they don’t know how long it’ll take Aiyuk to get in position to play in a game. Has to learn the language in the system. Learn the route combos. “In the workout he was strong and fast,” Quinn said .",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T19:37:32.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-1c196ef83e2f": {
-    "id": "social-1c196ef83e2f",
-    "url": "https://x.com/john_keim/status/2125672191517962244",
-    "text": "CB Amik Robertson (ankle) will not practice today, per Dan Quinn",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T19:25:18.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-98f6c207282a": {
-    "id": "social-98f6c207282a",
-    "url": "https://x.com/john_keim/status/2125671276647989322",
-    "text": "Quinn on Aiyuk: \"...guy is hungry to play ball and hungry to be there. That should mean something and it does.\"",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T19:21:40.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-23d21c01c9c4": {
-    "id": "social-23d21c01c9c4",
-    "url": "https://x.com/john_keim/status/2125670099210121443",
-    "text": "Dan Quinn said they expect Aiyuk to sign tomorrow.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-25T19:16:59.000Z",
-    "collectedAt": "2026-11-26T00:22:22.600Z"
-  },
-  "social-7427988f9b28": {
-    "id": "social-7427988f9b28",
-    "url": "https://x.com/BenStandig/status/2125737774540345532",
-    "text": "Considering Brandon Aiyuk’s availability was an open secret for months, I asked Adam Peters how long he's imagined signing the WR. (The \"local\" part means he really did buy a house!)",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-25T23:45:54.000Z",
-    "collectedAt": "2026-11-26T00:22:23.972Z"
-  },
-  "social-a24b8504fbd9": {
-    "id": "social-a24b8504fbd9",
-    "url": "https://x.com/BenStandig/status/2125711409275162683",
-    "text": "Only transaction report item that matters today.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/679/336/689/171/035/original/f49de6b3b756882a.jpg"
-    ],
-    "publishedAt": "2026-11-25T22:01:08.000Z",
-    "collectedAt": "2026-11-26T00:22:23.972Z"
-  },
-  "social-865ad52757c2": {
-    "id": "social-865ad52757c2",
-    "url": "https://x.com/BenStandig/status/2125688222579605662",
-    "text": "Ja'Marr Chase on the MNF loss: \"Joey [Burrow] even said it too. We didn't really make any plays out there and didn't get any spark. Those guys came with a lot of energy, and you could obviously tell they wanted it more.\"",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-25T20:29:00.000Z",
-    "collectedAt": "2026-11-26T00:22:23.972Z"
-  },
-  "social-c4fb8fca5fb9": {
-    "id": "social-c4fb8fca5fb9",
-    "url": "https://x.com/BenStandig/status/2125675046354002329",
-    "text": "One reason why the Brandon Aiyuk agreement came together so quickly is other teams showed interest in the WR, per souces.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-25T19:36:38.000Z",
-    "collectedAt": "2026-11-26T00:22:23.972Z"
-  },
-  "social-b6d0bb530ee2": {
-    "id": "social-b6d0bb530ee2",
-    "url": "https://x.com/BenStandig/status/2125666907369959560",
-    "text": "Sources: Commanders agree to a practice squad spot with Brandon Aiyuk source-commanders-agree-to-a-practice",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/678/641/813/154/249/original/2f7a4d2fcaded408.jpg"
-    ],
-    "publishedAt": "2026-11-25T19:04:18.000Z",
-    "collectedAt": "2026-11-26T00:22:23.972Z"
-  },
-  "social-ce92cf76874c": {
-    "id": "social-ce92cf76874c",
-    "url": "https://x.com/tashanreed/status/2125739527809516000",
-    "text": "Beck didn't practice. May be Josh Johnson again for the Cardinals",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T23:52:52.000Z",
-    "collectedAt": "2026-11-26T00:22:25.373Z"
-  },
-  "social-5d43dc7a02cd": {
-    "id": "social-5d43dc7a02cd",
-    "url": "https://x.com/tashanreed/status/2125703343938892055",
-    "text": "The video of #Commanders QB Jayden Daniels elaborating on his relationship with Brandon Aiyuk:",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T21:29:05.000Z",
-    "collectedAt": "2026-11-26T00:22:25.373Z"
-  },
-  "social-86d44012f49e": {
-    "id": "social-86d44012f49e",
-    "url": "https://x.com/tashanreed/status/2125699237467820323",
-    "text": "Daniels elaborated on why he was able to get back on good terms with Aiyuk: \"I'm a grown man, he's a grown man. Things happen. You don't know what he was going through; he didn't know what I was going through at that time. That's somebody that looked out for me when I was 18 years old. He helped me out when I first got to ASU. I know the character and the person he is. He was man enough to settle our differences. We moved forward from there. That's a brother to me. ... We put the past behind us.\"",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T21:12:46.000Z",
-    "collectedAt": "2026-11-26T00:22:25.373Z"
-  },
-  "social-5e23d6cf0301": {
-    "id": "social-5e23d6cf0301",
-    "url": "https://x.com/tashanreed/status/2125696842235007120",
-    "text": "Jayden Daniels on the #Commanders signing Brandon Aiyuk: \"I'm happy for him.\" He confirmed they spoke to move past their back-and-forth this offseason.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T21:03:15.000Z",
-    "collectedAt": "2026-11-26T00:22:25.374Z"
-  },
-  "social-5ae531c3643d": {
-    "id": "social-5ae531c3643d",
-    "url": "https://x.com/tashanreed/status/2125672209796714511",
-    "text": "Quinn said #Commanders CB Amik Robertson (ankle) won't practice today.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T19:25:22.000Z",
-    "collectedAt": "2026-11-26T00:22:25.374Z"
-  },
-  "social-c97f2ef6eb27": {
-    "id": "social-c97f2ef6eb27",
-    "url": "https://x.com/tashanreed/status/2125670324356460709",
-    "text": "#Commanders HC Dan Quinn said he's excited about the team adding WR Brandon Aiyuk, who's expected to officially sign with the practice squad tomorrow. When asked when he'll be ready to play, though, he said he's unsure. Aiyuk hasn't played in over 2 years.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T19:17:53.000Z",
-    "collectedAt": "2026-11-26T00:22:25.374Z"
-  },
-  "social-b70d3deb609d": {
-    "id": "social-b70d3deb609d",
-    "url": "https://x.com/tashanreed/status/2125667567939600576",
-    "text": "'Tis the season for forgiveness. Why the #Commanders — with Jayden Daniels onboard — took a flier on Brandon Aiyuk: /11/25/brandon-aiyuk-agrees-sign-with-commanders-practice-squad/",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T19:06:55.000Z",
-    "collectedAt": "2026-11-26T00:22:25.374Z"
-  },
-  "social-7b134239fd7a": {
-    "id": "social-7b134239fd7a",
-    "url": "https://x.com/tashanreed/status/2125667052618928312",
-    "text": "'Tis the season for forgiveness. Why the #Commanders — with Jayden Daniels's onboard — took a flier on Brandon Aiyuk: /11/25/brandon-aiyuk-agrees-sign-with-commanders-practice-squad/",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-25T19:04:52.000Z",
-    "collectedAt": "2026-11-26T00:22:25.374Z"
-  },
-  "social-d7749a422318": {
-    "id": "social-d7749a422318",
-    "url": "https://mastodon.social/@top_news/117679540207162408",
-    "text": "PFT's Thanksgiving and Week 12 2026 NFL picks All games picked for one of the most compelling weeks of the season. alk/rumor-mill/news/pfts-thanksgiving-and-week-12-2026-nfl-picks #TopNews #News #Giants #Commanders #OhioState",
-    "handle": "top_news",
-    "author": "News",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [
-      "https://files.mastodon.social/media_attachments/files/117/679/540/163/058/565/original/095862f2004d7ff5.jpg"
-    ],
-    "publishedAt": "2026-11-25T22:54:40.995Z",
-    "collectedAt": "2026-11-26T00:22:37.098Z"
-  },
-  "social-9ac08c54ad4d": {
-    "id": "social-9ac08c54ad4d",
-    "url": "https://x.com/MundoNFL/status/2125672051021431094",
-    "text": "BRANDON AIYUK TIENE NUEVO EQUIPO! 🚨 Los Commanders han firmado al WR a su escuadra de prácticas. #MundoNFL #RaiseHail",
-    "handle": "MundoNFL",
-    "author": "Mundo NFL",
-    "label": "",
-    "sourceKey": "#RaiseHail",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/678/716/879/566/382/original/e84353769e0256e0.jpg"
-    ],
-    "publishedAt": "2026-11-25T19:24:44.000Z",
-    "collectedAt": "2026-11-26T00:22:37.987Z"
-  },
   "social-20e9e6c61bc7": {
     "id": "social-20e9e6c61bc7",
     "url": "https://x.com/Commanders/status/2125771527434203260",
@@ -545,18 +9,6 @@
     "sourceKey": "@Commanders",
     "images": [],
     "publishedAt": "2026-11-26T02:00:01.000Z",
-    "collectedAt": "2026-11-26T05:05:36.301Z"
-  },
-  "social-6881b41f4faa": {
-    "id": "social-6881b41f4faa",
-    "url": "https://x.com/Commanders/status/2125758686488297602",
-    "text": "telling his future kids he was ready for it ✅",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-26T01:09:00.000Z",
     "collectedAt": "2026-11-26T05:05:36.301Z"
   },
   "social-223d714a8030": {
@@ -595,20 +47,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/680/332/396/867/505/original/fb877b80c7ed908a.jpg"
     ],
     "publishedAt": "2026-11-26T02:10:23.000Z",
-    "collectedAt": "2026-11-26T05:05:40.343Z"
-  },
-  "social-9a1b65a20229": {
-    "id": "social-9a1b65a20229",
-    "url": "https://x.com/BenStandig/status/2125748229484482670",
-    "text": "Amid all the drama surrounding Brandon Aiyuk’s journey to the Commanders, his connection with Jayden Daniels, Adam Peters’ vision, and potential roster help this season and beyond offer reasons to be optimistic. In that spirit, there is one question worth asking on Thanksgiving Eve: What if it works? brandon-aiyuk-could-change-everything?r=5rru9i&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/679/909/707/336/008/original/f2c13035adb28db8.jpg"
-    ],
-    "publishedAt": "2026-11-26T00:27:27.000Z",
     "collectedAt": "2026-11-26T05:05:40.343Z"
   },
   "social-241036d35a47": {
@@ -5940,5 +5378,363 @@
     ],
     "publishedAt": "2026-12-05T14:46:57.000Z",
     "collectedAt": "2026-12-05T17:14:35.162Z"
+  },
+  "social-bc1febf2e61f": {
+    "id": "social-bc1febf2e61f",
+    "url": "https://x.com/Commanders/status/2129381558964388185",
+    "text": "A little trick-play action 👀",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-06T01:05:00.000Z",
+    "collectedAt": "2026-12-06T01:42:00.891Z"
+  },
+  "social-ce77ba819fdb": {
+    "id": "social-ce77ba819fdb",
+    "url": "https://x.com/Commanders/status/2129353670081057205",
+    "text": "feeling: 🤠 @united@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/736/257/458/546/573/original/0ed408decc7c7196.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/736/257/519/579/875/original/cc2705d93d622d77.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/736/257/566/358/690/original/50c29b126bb5a87e.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/736/257/605/143/327/original/4103613475bee244.jpg"
+    ],
+    "publishedAt": "2026-12-05T23:14:11.000Z",
+    "collectedAt": "2026-12-06T01:42:00.892Z"
+  },
+  "social-208f724f522d": {
+    "id": "social-208f724f522d",
+    "url": "https://x.com/Commanders/status/2129319911893930377",
+    "text": "We have made the following roster moves: - Activated WR Dyami Brown from the Reserve/Injured List and removed him from the injury report - Placed LB Ale Kaho on the Reserve/Injured List - Released DT Ricky Barber - Signed T Esa Pole from the practice squad - Elevated WR Nick DeGennaro and LB Austin Keys from the practice squad",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/721/309/361/163/original/b990d2a7ebb702c1.jpg"
+    ],
+    "publishedAt": "2026-12-05T21:00:02.000Z",
+    "collectedAt": "2026-12-06T01:42:00.893Z"
+  },
+  "social-826bdc9746d0": {
+    "id": "social-826bdc9746d0",
+    "url": "https://x.com/Commanders/status/2129304810642153703",
+    "text": "Every pair tells a story 👟🤍",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/490/931/379/383/original/c14df6a3bfcce294.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/490/996/113/668/original/6b0011b0936973c1.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/491/042/226/134/original/0918c975c7740e10.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/491/114/039/527/original/a713607c8f0cd5dd.jpg"
+    ],
+    "publishedAt": "2026-12-05T20:00:02.000Z",
+    "collectedAt": "2026-12-06T01:42:00.893Z"
+  },
+  "social-7d6aabf671fb": {
+    "id": "social-7d6aabf671fb",
+    "url": "https://x.com/Commanders/status/2129293226573971534",
+    "text": "Coach Gibbs is the 🐐 @MGMNatlHarbor@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-05T19:14:00.000Z",
+    "collectedAt": "2026-12-06T01:42:00.893Z"
+  },
+  "social-c6300856bf00": {
+    "id": "social-c6300856bf00",
+    "url": "https://x.com/Commanders/status/2129274610558575060",
+    "text": "and yes we’ve seen the forecast 🫪 @SeatGeek@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/012/282/760/111/original/ca506f62cb359028.jpg"
+    ],
+    "publishedAt": "2026-12-05T18:00:01.000Z",
+    "collectedAt": "2026-12-06T01:42:00.893Z"
+  },
+  "social-bf75f5ac74d7": {
+    "id": "social-bf75f5ac74d7",
+    "url": "https://x.com/JPFinlayNBCS/status/2129335837230067781",
+    "text": "Just landed in Nashville and this is the weather report for kickoff on my phone",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/968/891/239/100/original/b5781fd7133eca19.jpg"
+    ],
+    "publishedAt": "2026-12-05T22:03:19.000Z",
+    "collectedAt": "2026-12-06T01:42:02.386Z"
+  },
+  "social-b0eec22b14ca": {
+    "id": "social-b0eec22b14ca",
+    "url": "https://x.com/JPFinlayNBCS/status/2129308673474502871",
+    "text": "Wake Forest. What a story. The NIL era is wild",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-05T20:15:23.000Z",
+    "collectedAt": "2026-12-06T01:42:02.386Z"
+  },
+  "social-aa70835e4d1c": {
+    "id": "social-aa70835e4d1c",
+    "url": "https://x.com/JPFinlayNBCS/status/2129299349838635059",
+    "text": "Any Burgundy & Gold fans going to Nashville? - Saturday 8pm @stoolnashville@twitter.com for @BeltwayFootball@twitter.com hangout - Sunday 8pm @AcmeNashville@twitter.com for live All Ears episode",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-05T19:38:20.000Z",
+    "collectedAt": "2026-12-06T01:42:02.386Z"
+  },
+  "social-9ebd3fcf3e42": {
+    "id": "social-9ebd3fcf3e42",
+    "url": "https://x.com/MonSportsNet/status/2129282176042586347",
+    "text": "NFL Sunday is almost here! Don't forget, the Beltway Football Postgame Podcast is ON 🔊 for Week 13! Subscribe to our YouTube channel for the livestream after the @Commanders game, featuring @Mitch_Tischler@twitter.com & @JPFinlayNBCS ➡️",
+    "handle": "MonSportsNet",
+    "author": "Monumental Sports Network",
+    "label": "",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/129/912/440/716/original/29e1c86d5c78009b.jpg"
+    ],
+    "publishedAt": "2026-12-05T18:30:05.000Z",
+    "collectedAt": "2026-12-06T01:42:02.386Z"
+  },
+  "social-a01fbd939efd": {
+    "id": "social-a01fbd939efd",
+    "url": "https://x.com/BenStandig/status/2129273989327712477",
+    "text": "The Commanders are expected to elevate WR Nick DeGennaro from the PS, per sources. Has some return experience in college and with the Patriots this past offseason. 4.4 speed Washington is down it's top 2 punt returners and thin at WR. No Aiyuk this week.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-05T17:57:33.000Z",
+    "collectedAt": "2026-12-06T01:42:02.386Z"
+  },
+  "social-0328b35d009e": {
+    "id": "social-0328b35d009e",
+    "url": "https://x.com/john_keim/status/2129324456057155873",
+    "text": "Today’s roster moves: WR Dyami Brown activated from IR. No injury designation. LB Ale Kaho was placed on IR DT Ricky Barber was released OT Esa Pole signed off the Practice squad Two elevated from the PS: WR Nick DeGennaro and LB Austin Keys",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-05T21:18:05.000Z",
+    "collectedAt": "2026-12-06T01:42:03.980Z"
+  },
+  "social-354c28bb0f0f": {
+    "id": "social-354c28bb0f0f",
+    "url": "https://x.com/john_keim/status/2129267150535655834",
+    "text": "No official word yet on WR Dyami Brown but the expectation is that he’ll be activated off IR, giving Washington 4 WRs on the roster. Another can be elevated off PS. Also means Washington can lean into more 2- and 3-TE packages on what could be a sloppy day.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-05T17:30:23.000Z",
+    "collectedAt": "2026-12-06T01:42:03.980Z"
+  },
+  "social-6adfdaf92534": {
+    "id": "social-6adfdaf92534",
+    "url": "https://x.com/john_keim/status/2129264423642780130",
+    "text": "This was the expected timetable but there was a modicum of hope he might be ready. They didn’t want to rush him just because others were hurt.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-05T17:19:33.000Z",
+    "collectedAt": "2026-12-06T01:42:03.980Z"
+  },
+  "social-7676f59d100c": {
+    "id": "social-7676f59d100c",
+    "url": "https://x.com/BenStandig/status/2129348110006866024",
+    "text": "I am in concussion protocol just watching Arch land on his head!",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-05T22:52:05.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-3d6ebe22ea59": {
+    "id": "social-3d6ebe22ea59",
+    "url": "https://x.com/BenStandig/status/2129340212488847595",
+    "text": "Chris Fowler just referred to Georgia LB Chris Cole as \"The Tarantula.\" @RickDocWalker@twitter.com is somewhere smiling or wondering when he gets paid for the copyright infringement.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-05T22:20:42.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-e2545f7b084c": {
+    "id": "social-e2545f7b084c",
+    "url": "https://x.com/BenStandig/status/2129334491680223492",
+    "text": "Washington signed OT Esa Pole to the 53-man roster after another team tried to poach him from the practice squad. Pole, 25, joined the Commanders in September after being released by the Chiefs. The decision suggests the staff sees the 6-foot-7, 319-pounder in the 2027 roster mix. Washington has 10 OL now.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-05T21:57:58.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-2a176b5f376c": {
+    "id": "social-2a176b5f376c",
+    "url": "https://x.com/BenStandig/status/2129333208076394514",
+    "text": "Brandon Aiyuk's debut will wait at least another week, but the Commanders made a bunch of transactions ahead of Sunday's game at Tennessee. More⤵️",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/926/047/494/746/original/156aaa1be4a49ec8.jpg"
+    ],
+    "publishedAt": "2026-12-05T21:52:52.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-8468ee480034": {
+    "id": "social-8468ee480034",
+    "url": "https://x.com/BenStandig/status/2129331673590378824",
+    "text": "Brandon Aiyuk's debut will wait at least another week, but the Commanders made a bunch of transactions ahead of Sunday's game at Tennessee, including: 🏈WRs Dyami Brown and Nick DeGenarro are now active 🏈OT Esa Pole signed to the 53 after another team tried poaching him off Washington's PS More⤵️",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/735/911/094/248/488/original/61e637adfe8a9182.jpg"
+    ],
+    "publishedAt": "2026-12-05T21:46:46.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-9ef2a427f96e": {
+    "id": "social-9ef2a427f96e",
+    "url": "https://x.com/BenStandig/status/2129320418993725596",
+    "text": "The Commanders announced the following moves: Activated WR Dyami Brown off IR Elevated WR Nick DeGennaro from the PS, as I reported earlier, and LB Austin Keys Placed LB Ale Kaho on IR Released DT Ricky Barber Signed T Esa Pole from the practice squad",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-05T21:02:03.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-60690fd57e29": {
+    "id": "social-60690fd57e29",
+    "url": "https://x.com/BenStandig/status/2129264535601127507",
+    "text": "The Commanders will NOT elevate WR Brandon Aiyuk from the practice squad for Sunday’s game, per source. Another week to prep.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-05T17:19:59.000Z",
+    "collectedAt": "2026-12-06T01:42:05.747Z"
+  },
+  "social-4c359984efb0": {
+    "id": "social-4c359984efb0",
+    "url": "https://x.com/tashanreed/status/2129320707746107617",
+    "text": "Brown is good to play Sunday, while Kaho is out for at least the next 4 games.",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "The Washington Post",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-05T21:03:12.000Z",
+    "collectedAt": "2026-12-06T01:42:06.996Z"
+  },
+  "social-f244008c70b4": {
+    "id": "social-f244008c70b4",
+    "url": "https://x.com/tashanreed/status/2129269963118780481",
+    "text": "Pole hasn't played this season but he started 4 games for the Chiefs last year. Gives Washington some additional depth moving forward.",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "The Washington Post",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-05T17:41:33.000Z",
+    "collectedAt": "2026-12-06T01:42:06.996Z"
+  },
+  "social-be0a01572aa0": {
+    "id": "social-be0a01572aa0",
+    "url": "https://x.com/tashanreed/status/2129267196358791402",
+    "text": "The #Commanders are signing OT Esa Pole to the active roster, per source. He's been on the practice squad since September.",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-05T17:30:34.000Z",
+    "collectedAt": "2026-12-06T01:42:06.996Z"
+  },
+  "social-da34dae28615": {
+    "id": "social-da34dae28615",
+    "url": "https://x.com/RapSheet/status/2129320259320692950",
+    "text": "The #Commanders activated WR Dyami Brown off IR and he’ll play.",
+    "handle": "RapSheet",
+    "author": "Ian Rapoport",
+    "label": "",
+    "sourceKey": "@RapSheet",
+    "images": [],
+    "publishedAt": "2026-12-05T21:01:25.000Z",
+    "collectedAt": "2026-12-06T01:42:11.084Z"
+  },
+  "social-287f2c15655a": {
+    "id": "social-287f2c15655a",
+    "url": "https://x.com/MikeGarafolo/status/2129320106232840348",
+    "text": "The #Commanders activated WR Dyami Brown off IR and removed him from the injury report.",
+    "handle": "MikeGarafolo",
+    "author": "Mike Garafolo",
+    "label": "",
+    "sourceKey": "@MikeGarafolo",
+    "images": [],
+    "publishedAt": "2026-12-05T21:00:48.000Z",
+    "collectedAt": "2026-12-06T01:42:12.468Z"
+  },
+  "social-9a55f80bd087": {
+    "id": "social-9a55f80bd087",
+    "url": "https://mysportgallery.com/@slessans2/117734953076512803",
+    "text": "Aiyuk? More like Nayuk. He won’t be playing on Sunday. #NFL | #HTTC | #Commanders | #RaiseHail | #FireDQ",
+    "handle": "slessans2",
+    "author": "Seth \"Football Collector\"",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-05T17:46:54.000Z",
+    "collectedAt": "2026-12-06T01:42:17.799Z"
+  },
+  "social-561db54b33f2": {
+    "id": "social-561db54b33f2",
+    "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:gs6u2pkupaaj56bvpcyo4rg2/post/3n3wue4f4jv2i",
+    "text": "Aiyuk? More like Nayuk. He won’t be playing on Sunday. #NFL | #HTTC | #Commanders | #RaiseHail | #FireDQ",
+    "handle": "slessans.bsky.social",
+    "author": "Seth “Football Collector”",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-05T17:46:56.066Z",
+    "collectedAt": "2026-12-06T01:42:17.799Z"
   }
 }

@@ -2,7 +2,7 @@
   {
     "name": "Ale Kaho",
     "position": "LB",
-    "status": "Out",
+    "status": "IR",
     "bodyPart": "Hamstring",
     "notes": null
   },
@@ -26,13 +26,6 @@
     "status": "IR",
     "bodyPart": "Foot",
     "notes": "Surgery"
-  },
-  {
-    "name": "Dyami Brown",
-    "position": "WR",
-    "status": "IR",
-    "bodyPart": "Calf",
-    "notes": null
   },
   {
     "name": "Javon Kinlaw",
