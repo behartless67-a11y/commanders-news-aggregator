@@ -1,48 +1,48 @@
 {
   "season": "2026",
   "seasonType": 2,
-  "fetchedAt": "2026-12-06T22:48:49.209Z",
+  "fetchedAt": "2026-12-07T08:16:49.383Z",
   "offense": {
     "yardsPerGame": {
-      "value": "327.7",
+      "value": "328.2",
       "rank": 16,
       "rankLabel": "16th"
     },
     "pointsPerGame": {
-      "value": "22.3",
-      "rank": 15,
-      "rankLabel": "15th"
+      "value": "22.1",
+      "rank": 17,
+      "rankLabel": "Tied-17th"
     },
     "passYardsPerGame": {
-      "value": "211.3",
-      "rank": 20,
-      "rankLabel": "20th"
+      "value": "212.0",
+      "rank": 17,
+      "rankLabel": "17th"
     },
     "rushYardsPerGame": {
-      "value": "116.5",
+      "value": "116.2",
       "rank": 13,
       "rankLabel": "13th"
     }
   },
   "defense": {
-    "games": 11,
+    "games": 12,
     "yardsPerGame": {
-      "value": "342.2",
-      "rank": 21,
-      "rankLabel": "21st"
+      "value": "346.3",
+      "rank": 23,
+      "rankLabel": "23rd"
     },
     "pointsPerGame": {
-      "value": "23.6",
+      "value": "23.9",
       "rank": 19,
       "rankLabel": "19th"
     },
     "passYardsPerGame": {
-      "value": "240.7",
-      "rank": 30,
-      "rankLabel": "30th"
+      "value": "243.6",
+      "rank": 31,
+      "rankLabel": "31st"
     },
     "rushYardsPerGame": {
-      "value": "101.5",
+      "value": "102.7",
       "rank": 10,
       "rankLabel": "10th"
     }
@@ -57,19 +57,19 @@
       {
         "key": "Rush",
         "name": "Jayden Daniels",
-        "value": "362"
+        "value": "366"
       },
       {
         "key": "Recv",
         "name": "Stefon Diggs",
-        "value": "497"
+        "value": "527"
       }
     ],
     "defense": [
       {
         "key": "Tckl",
         "name": "Sonny Styles",
-        "value": "89"
+        "value": "102"
       },
       {
         "key": "Sack",

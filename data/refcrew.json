@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T22:49:14.076Z",
+  "fetchedAt": "2026-12-07T08:17:10.284Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8269,6 +8269,96 @@
         "flags": 4,
         "yards": 34,
         "points": 2.19
+      }
+    },
+    "401873103": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T21:05Z",
+      "referee": "Shawn Smith",
+      "home": {
+        "abbr": "DEN",
+        "flags": 6,
+        "yards": 41,
+        "points": 2.68
+      },
+      "away": {
+        "abbr": "MIA",
+        "flags": 7,
+        "yards": 85,
+        "points": 6.45
+      }
+    },
+    "401873104": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T21:05Z",
+      "referee": "John Hussey",
+      "home": {
+        "abbr": "ARI",
+        "flags": 4,
+        "yards": 29,
+        "points": 2.63
+      },
+      "away": {
+        "abbr": "PHI",
+        "flags": 3,
+        "yards": 20,
+        "points": 1.98
+      }
+    },
+    "401873105": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T21:25Z",
+      "referee": "Alan Eck",
+      "home": {
+        "abbr": "NE",
+        "flags": 8,
+        "yards": 65,
+        "points": 5.1
+      },
+      "away": {
+        "abbr": "BUF",
+        "flags": 7,
+        "yards": 52,
+        "points": 5.81
+      }
+    },
+    "401873106": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-06T21:25Z",
+      "referee": "Ronald Torbert",
+      "home": {
+        "abbr": "MIN",
+        "flags": 2,
+        "yards": 15,
+        "points": 1.01
+      },
+      "away": {
+        "abbr": "CAR",
+        "flags": 7,
+        "yards": 50,
+        "points": 2.97
+      }
+    },
+    "401873107": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-07T01:20Z",
+      "referee": "Scott Novak",
+      "home": {
+        "abbr": "PIT",
+        "flags": 10,
+        "yards": 68,
+        "points": 7.09
+      },
+      "away": {
+        "abbr": "HOU",
+        "flags": 4,
+        "yards": 25,
+        "points": 2.29
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "fetchedAt": "2026-12-06T22:48:21.365Z",
+  "fetchedAt": "2026-12-07T08:16:21.063Z",
   "teams": [
     {
       "abbr": "NYG",
@@ -26,9 +26,9 @@
     {
       "abbr": "PHI",
       "name": "Philadelphia Eagles",
-      "overall": "4-7",
-      "streak": "W2",
-      "winPercent": 0.36363637
+      "overall": "4-8",
+      "streak": "L1",
+      "winPercent": 0.33333334
     }
   ]
 }
