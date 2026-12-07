@@ -1,16 +1,4 @@
 {
-  "social-0d40553ea091": {
-    "id": "social-0d40553ea091",
-    "url": "https://x.com/john_keim/status/2126357667467718873",
-    "text": "Brandon Aiyuk will be wearing No. 11 in practice today. Luke McCaffrey will wear No 15. They worked out a deal … League still has to approve the change in order for McCaffrey to wear 15 Sunday.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-27T16:49:08.000Z",
-    "collectedAt": "2026-11-27T19:05:41.751Z"
-  },
   "social-d93c5878ca7c": {
     "id": "social-d93c5878ca7c",
     "url": "https://x.com/BenStandig/status/2126377393804005746",
@@ -73,18 +61,6 @@
     "sourceKey": "@BenStandig",
     "images": [],
     "publishedAt": "2026-11-27T17:31:01.000Z",
-    "collectedAt": "2026-11-27T19:05:43.354Z"
-  },
-  "social-2976480be7fa": {
-    "id": "social-2976480be7fa",
-    "url": "https://x.com/BenStandig/status/2126357609372402125",
-    "text": "Brandon Aiyuk will be on the practice field today and in his customary 11 jersey. He worked out a deal with Luke McCaffrey (pending league approval), who will now be no. 15.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-11-27T16:48:54.000Z",
     "collectedAt": "2026-11-27T19:05:43.354Z"
   },
   "social-98f92ee57d4b": {
@@ -397,34 +373,6 @@
     "images": [],
     "publishedAt": "2026-11-28T15:10:02.000Z",
     "collectedAt": "2026-11-28T16:54:52.226Z"
-  },
-  "social-69e64526d0b1": {
-    "id": "social-69e64526d0b1",
-    "url": "https://x.com/BenStandig/status/2126343072313176365",
-    "text": "🚨 Black Friday. Burgundy & Gold weekend. From Brandon Aiyuk to the NFC East race and the offseason ahead, there’s no shortage of Commanders storylines. 🏈 Get 20% off a new annual subscription to Last Man Standig through Cyber Monday. 🏈 Join us! 3e9c9c",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/689/209/931/982/309/original/bbb7bb3f29977055.jpg"
-    ],
-    "publishedAt": "2026-11-27T15:51:08.000Z",
-    "collectedAt": "2026-11-28T16:54:53.563Z"
-  },
-  "social-b7f6bbb89276": {
-    "id": "social-b7f6bbb89276",
-    "url": "https://x.com/BenStandig/status/2126353165893144629",
-    "text": "Marcus Mariota’s fourth-grade career ambition: NFL quarterback. His Hogwarts house: Gryffindor. His retirement plans: Not anytime soon. The Commanders veteran joins OFF SCRIPT for a conversation about football, Jayden, QB stats and a little magic. off-script-marcus-mariota-never-had",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/689/364/636/568/134/original/f361c980c6aab534.jpg"
-    ],
-    "publishedAt": "2026-11-27T16:31:15.000Z",
-    "collectedAt": "2026-11-28T16:54:53.563Z"
   },
   "social-7850fa902b63": {
     "id": "social-7850fa902b63",
