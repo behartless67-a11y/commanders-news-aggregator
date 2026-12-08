@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T03:06:35.465Z",
+  "fetchedAt": "2026-12-08T09:06:36.728Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8359,6 +8359,24 @@
         "flags": 4,
         "yards": 25,
         "points": 2.29
+      }
+    },
+    "401873108": {
+      "season": 2026,
+      "week": 13,
+      "date": "2026-12-08T01:15Z",
+      "referee": "Brad Rogers",
+      "home": {
+        "abbr": "SEA",
+        "flags": 3,
+        "yards": 14,
+        "points": 2.1
+      },
+      "away": {
+        "abbr": "DAL",
+        "flags": 8,
+        "yards": 30,
+        "points": 4.37
       }
     }
   }

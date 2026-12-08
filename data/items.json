@@ -11,18 +11,6 @@
     "publishedAt": "2026-10-24T10:00:03.000Z",
     "collectedAt": "2026-10-24T10:05:38.509Z"
   },
-  "commanders-youtube-7b3ff3c2a429": {
-    "id": "commanders-youtube-7b3ff3c2a429",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=GlMnJybTQM0",
-    "title": "Super Bowl Champ Brian Mitchell + 2026 Season Review I The Player's Club I Washington Commanders",
-    "excerpt": "",
-    "publishedAt": "2026-10-24T04:05:23.000Z",
-    "collectedAt": "2026-10-24T10:05:42.453Z"
-  },
   "hogs-haven-1b97560055cf": {
     "id": "hogs-haven-1b97560055cf",
     "sourceId": "hogs-haven",
@@ -16738,5 +16726,29 @@
     "excerpt": "There’s no doubt that the Washington Commanders are thinking about their future without Dan Quinn. Everybody seems to see that there is a disconnect on the field . The Commanders probably blew their playoff chance with the loss to the Titans. Therefore, it’s time to fire Quinn, promote Anthony Lynn, and create their best path to catching the Giants in the NFC East.\n\n It can be hard to fire a head coach when the team still has a shot at reaching the playoffs. However, the Commanders can simply…",
     "publishedAt": "2026-12-08T00:04:29.000Z",
     "collectedAt": "2026-12-08T03:05:28.047Z"
+  },
+  "hogs-haven-d5be8916f122": {
+    "id": "hogs-haven-d5be8916f122",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/460389/fans-direct-ire-at-david-blough-and-dan-quinn-all-atwitter",
+    "title": "Fans direct ire at David Blough and Dan Quinn – All aTwitter",
+    "excerpt": "Nov 29, 2026; Glendale, Arizona, USA; Washington Commanders head coach Dan Quinn (left) with offensive coordinator David Blough against the Arizona Cardinals at State Farm Stadium. Mandatory Credit: Mark J. Rebilas | IMAGN IMAGES via Reuters Connect | Mandatory Credit: Mark J. Rebilas | IMAGN IMAGES via Reuters Connect All aTwitter – 8 December 2026\n We follow Twitter so you don’t have to\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter,…",
+    "publishedAt": "2026-12-08T05:00:00.000Z",
+    "collectedAt": "2026-12-08T09:05:27.036Z"
+  },
+  "hogs-haven-997bedee1eea": {
+    "id": "hogs-haven-997bedee1eea",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/nfl-playoff-picture/460589/nfc-east-playoff-picture-commanders-cowboys-giants-nfl-week-13",
+    "title": "NFC East playoff picture: Commanders stay in second after Cowboys loss",
+    "excerpt": "The Commanders had a great chance to make up ground in the NFC East, but failed to do so. They lost to the Tennessee Titans on Sunday afternoon, a shocking development that few expected even after Jayden Daniels left the game with an ankle injury. \n\n Washington fell 27-20 just the same. To make matters worse, a win could’ve pushed the Commanders within a game of the division lead, after the New York Giants lost to the 49ers. \n\n Washington remained two games back and in second place, which…",
+    "publishedAt": "2026-12-08T04:12:31.000Z",
+    "collectedAt": "2026-12-08T09:05:27.036Z"
   }
 }
