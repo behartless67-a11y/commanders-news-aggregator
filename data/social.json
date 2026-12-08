@@ -6264,5 +6264,43 @@
     "images": [],
     "publishedAt": "2026-12-07T21:35:24.000Z",
     "collectedAt": "2026-12-07T21:57:56.853Z"
+  },
+  "social-8e0a793f1b20": {
+    "id": "social-8e0a793f1b20",
+    "url": "https://x.com/JPFinlayNBCS/status/2130066576137449627",
+    "text": "Dan Quinn said he understands Stefon Diggs “frustration of not having the explosive plays and sustaining drives like we're capable of.”",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/747/392/932/817/838/original/6dc8d4aa513e5318.jpg"
+    ],
+    "publishedAt": "2026-12-07T22:27:01.000Z",
+    "collectedAt": "2026-12-08T03:05:36.466Z"
+  },
+  "social-c1d8590d2f15": {
+    "id": "social-c1d8590d2f15",
+    "url": "https://x.com/john_keim/status/2130124345934745768",
+    "text": "A few second thoughts on the Commanders. A disappointing run game — can they find an identity this season? Jayden Daniels: this latest injury is not proof he’s “made of glass”; Trey Burks is a big help; @ESPNRichmond@twitter.com john-keim-report/id1455645619?i=1000806284705",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-08T02:16:34.000Z",
+    "collectedAt": "2026-12-08T03:05:37.871Z"
+  },
+  "social-2faaa47fecf5": {
+    "id": "social-2faaa47fecf5",
+    "url": "https://x.com/tashanreed/status/2130061923702186420",
+    "text": "Jayden Daniels isn't expected to miss any time... but the #Commanders ' circumstances remain dire: /12/07/commanders-expect-jayden-daniels-face-texans-after-ankle-injury/",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-07T22:08:31.000Z",
+    "collectedAt": "2026-12-08T03:05:41.165Z"
   }
 }
