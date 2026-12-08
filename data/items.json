@@ -1,28 +1,4 @@
 {
-  "yahoo-nfl-fbeabf351b9d": {
-    "id": "yahoo-nfl-fbeabf351b9d",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/article/49ers-linebacker-fred-warner-fined-twice-for-hits-in-week-6-win-over-commanders-totaling-65673-222853051.html",
-    "title": "49ers linebacker Fred Warner fined twice for hits in Week 6 win over Commanders, totaling $65,673",
-    "excerpt": "San Francisco 49ers linebacker Fred Warner was fined twice for a total of $65,673 for two hits on Washington Commanders tight end Chig Okonkwo during their Week 6 Monday night matchup. The 49ers won the game, 23-17 .\n The first fine issued to Warner was $17,911 for a hit on a defenseless player. During the game, officials initially called that penalty on the field but later withdrew the flag. After reviewing the video, the NFL obviously felt otherwise and levied the fine. \n Warner was also…",
-    "publishedAt": "2026-10-24T22:28:53.000Z",
-    "collectedAt": "2026-10-24T22:29:39.159Z"
-  },
-  "cbs-nfl-de62d38c67c3": {
-    "id": "cbs-nfl-de62d38c67c3",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/nfl/news/nfl-levies-two-fines-to-49ers-lb-fred-warner",
-    "title": "NFL levies two fines to 49ers LB Fred Warner for hit on Commanders TE Chig Okonkwo",
-    "excerpt": "Warner was initially flagged for the violation, but the officials picked it up",
-    "publishedAt": "2026-10-24T22:12:23.000Z",
-    "collectedAt": "2026-10-25T04:05:42.402Z"
-  },
   "commanders-youtube-f4599dec3327": {
     "id": "commanders-youtube-f4599dec3327",
     "sourceId": "commanders-youtube",
@@ -16858,5 +16834,101 @@
     "excerpt": "I want to start off with an apology to the readers and contributors to this site for lack of follow-through with the Boss Hog of the week. I’ve been dealing with a lot of personal matters on top of planning a wedding. I will do my best to be more consistent with my content on here. \n Speaking of weddings, some of the best advice I ever received in life is to truly understand your partner and build a solid foundation so the relationship can blossom. That principle applies to almost everything,…",
     "publishedAt": "2026-12-08T15:00:00.000Z",
     "collectedAt": "2026-12-08T17:05:40.124Z"
+  },
+  "hogs-haven-afe932c144d6": {
+    "id": "hogs-haven-afe932c144d6",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/460570/commanders-fan-survey-2026-season-win-total-dan-quinn",
+    "title": "How many wins for Commanders to finish out the season? – survey",
+    "excerpt": "Welcome to SB Nation Reacts, a survey of fans across the NFL. Throughout the year we ask questions of the most plugged-in Commanders fans and fans across the country. \n\n Sign up here to participate in the weekly emailed surveys: \n\n With the season winding down to its final five weeks, we’re continuing to ask the standard weekly confidence question; that is, “Are you confident the Commanders are headed in the right direction?”\n\n We’ve been asking that question weekly from September to December…",
+    "publishedAt": "2026-12-08T23:34:16.000Z",
+    "collectedAt": "2026-12-08T23:34:46.005Z"
+  },
+  "hogs-haven-52effe5534b7": {
+    "id": "hogs-haven-52effe5534b7",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-power-rankings/459125/nfl-power-rankings-week-14-inexcusable-loss-tanks-commanders",
+    "title": "NFL Power Rankings Week 14: Inexcusable loss tanks the Commanders",
+    "excerpt": "NASHVILLE, TENNESSEE - DECEMBER 06: Head coach Dan Quinn of the Washington Commanders looks on after the game against the Tennessee Titans at Nissan Stadium on December 06, 2026 in Nashville, Tennessee. (Photo by Justin Ford/Getty Images) | Getty Images The Washington Commanders are 5-6-1 and coming off their worst game of the season, losing to the 1-10 Tennessee Titans 27-20 . Jayden Daniels left the game early with an ankle injury, and the offense was painful to watch for the second week in a…",
+    "publishedAt": "2026-12-08T20:30:00.000Z",
+    "collectedAt": "2026-12-08T23:34:46.005Z"
+  },
+  "hogs-haven-5519dac75173": {
+    "id": "hogs-haven-5519dac75173",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-news/460796/sonny-styles-sam-cosmi-tress-way-commanders-pro-bowl-vote",
+    "title": "Sonny Styles, Sam Cosmi among Commanders worthy of Pro Bowl vote",
+    "excerpt": "The Commanders had but one Pro Bowler after a messy 2025 campaign. Punter Tress Way’s a pillar of consistency even in dire straits, and was honored for his steady, yet exemplary performance. \n\n It was hard to imagine many other deserving candidates last season. While 2026 hasn’t gone according to plan, more than a few Commanders are worthy of your vote this time around. \n\n Let’s start with rookie linebacker Sonny Styles, who has a team-high 102 tackles , including 54 run stops, a sack and an…",
+    "publishedAt": "2026-12-08T18:30:00.000Z",
+    "collectedAt": "2026-12-08T23:34:46.005Z"
+  },
+  "hogs-haven-7429c641ce3d": {
+    "id": "hogs-haven-7429c641ce3d",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/460444/hogs-haven-community-year-in-review-the-top-commenters-of-2026",
+    "title": "Hogs Haven community year in review: The top commenters of 2026",
+    "excerpt": "The Hogs Haven community has always had lively debates, and that leads to a lot of comments. There have been a lot of years during the Dan Snyder era that would have broken fanbases, but we carried on, hoping for change to a functional, professional organization.\n\n We’re now in the third full season of the Josh Harris era, which gave us an adrenaline rush in year 1 with an NFC Championship appearance, and the NFL Offensive Rookie of the Year in Jayden Daniels. The last two seasons have not been…",
+    "publishedAt": "2026-12-08T17:30:00.000Z",
+    "collectedAt": "2026-12-08T23:34:46.005Z"
+  },
+  "riggos-rag-a5478a33a9ce": {
+    "id": "riggos-rag-a5478a33a9ce",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/mike-mcdaniel-firing-shows-washington-commanders-offense-worse",
+    "title": "Mike McDaniel’s firing shows why he could make the Commanders’ offense worse",
+    "excerpt": "Mike McDaniel’s firing shows why he could make the Washington Commanders’ offense worse, and head coach Dan Quinn should stay clear.",
+    "publishedAt": "2026-12-08T20:00:00.000Z",
+    "collectedAt": "2026-12-08T23:34:46.193Z"
+  },
+  "riggos-rag-16b9febf4833": {
+    "id": "riggos-rag-16b9febf4833",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/dan-quinn-looks-in-house-fix-washington-commanders-offense-still-sliding",
+    "title": "Dan Quinn looks in-house for a fix with Commanders' offense still sliding",
+    "excerpt": "The Washington Commanders are struggling offensively, but head coach Dan Quinn isn't looking for outside help.",
+    "publishedAt": "2026-12-08T18:30:00.000Z",
+    "collectedAt": "2026-12-08T23:34:46.193Z"
+  },
+  "bullock-film-room-0d61110e354b": {
+    "id": "bullock-film-room-0d61110e354b",
+    "sourceId": "bullock-film-room",
+    "sourceName": "Bullock's Film Room",
+    "sourceHomepage": "https://markbullock.substack.com/",
+    "category": "team",
+    "url": "https://markbullock.substack.com/p/commanders-offense-frustrates-vs",
+    "title": "Commanders offense frustrates vs Titans",
+    "excerpt": "The Commanders loss to the Titans very much summed up their season on offense. For the first half of the game, the offense limped through the game and barely put anything together. Four of their opening five drives were three-and-outs and they punted on all of their first six possessions, with their longest drive on those opening six possessions being five plays. It was only a two-minute drill before the half that saw them put anything together and get a field goal.\n However, in the second…",
+    "publishedAt": "2026-12-08T18:25:50.000Z",
+    "collectedAt": "2026-12-08T23:34:48.433Z"
+  },
+  "wjla-commanders-5d02a57172ec": {
+    "id": "wjla-commanders-5d02a57172ec",
+    "sourceId": "wjla-commanders",
+    "sourceName": "WJLA (ABC7)",
+    "sourceHomepage": "https://wjla.com/sports/washington-commanders",
+    "category": "team",
+    "url": "https://wjla.com/sports/washington-commanders/commanders-quinn-says-daniels-mri-came-back-clean-and-the-qb-will-practice-this-week",
+    "title": "Commanders' Quinn says Daniels' MRI 'came back clean' and the QB will practice this week",
+    "excerpt": "Commanders' Quinn says Daniels' MRI 'came back clean' and the QB will practice this week",
+    "publishedAt": "2026-12-08T17:19:20.000Z",
+    "collectedAt": "2026-12-08T23:34:53.044Z"
   }
 }
