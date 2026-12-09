@@ -9,7 +9,7 @@
   {
     "name": "Amik Robertson",
     "position": "CB",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Ankle",
     "notes": null
   },
@@ -21,25 +21,11 @@
     "notes": "Surgery"
   },
   {
-    "name": "Athan Kaliakmanis",
-    "position": "QB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
-  },
-  {
     "name": "Daron Payne",
     "position": "DT",
     "status": "IR",
     "bodyPart": "Foot",
     "notes": "Surgery"
-  },
-  {
-    "name": "Esa Pole",
-    "position": "OT",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
   },
   {
     "name": "Javon Kinlaw",
@@ -58,9 +44,9 @@
   {
     "name": "Jayden Daniels",
     "position": "QB",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Ankle",
-    "notes": null
+    "notes": "Sprain"
   },
   {
     "name": "Jaylin Lane",
@@ -93,16 +79,9 @@
   {
     "name": "Luke McCaffrey",
     "position": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Neck",
     "notes": "Stinger"
-  },
-  {
-    "name": "Robert Henry Jr.",
-    "position": "RB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
   },
   {
     "name": "Terry McLaurin",
