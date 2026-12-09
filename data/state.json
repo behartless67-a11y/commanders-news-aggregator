@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "at": "2026-12-09T23:06:01.875Z",
+      "stage": "social",
+      "added": 34,
+      "pruned": 0
+    },
+    {
+      "at": "2026-12-09T23:05:41.701Z",
+      "stage": "collect",
+      "sources": 15,
+      "added": 13,
+      "pruned": 3,
+      "dropped": 0
+    },
+    {
       "at": "2026-12-09T23:05:08.124Z",
       "stage": "social-browser",
       "added": 0,
@@ -427,20 +441,6 @@
       "pruned": 1,
       "sessionExpired": false,
       "emptyPage": true
-    },
-    {
-      "at": "2026-12-04T07:05:55.188Z",
-      "stage": "social",
-      "added": 5,
-      "pruned": 0
-    },
-    {
-      "at": "2026-12-04T07:05:36.047Z",
-      "stage": "collect",
-      "sources": 15,
-      "added": 2,
-      "pruned": 42,
-      "dropped": 0
     }
   ]
 }
