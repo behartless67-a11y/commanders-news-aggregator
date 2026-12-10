@@ -1,33 +1,4 @@
 {
-  "social-c5a94aa2af17": {
-    "id": "social-c5a94aa2af17",
-    "url": "https://x.com/Commanders/status/2127248755309359531",
-    "text": "Dubs in the desert @SeatGeek@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-11-30T03:50:00.000Z",
-    "collectedAt": "2026-11-30T08:25:57.040Z"
-  },
-  "social-ce8f7510c227": {
-    "id": "social-ce8f7510c227",
-    "url": "https://x.com/Commanders/status/2127239192287576207",
-    "text": "Two plays. 11 seconds. Two touchdowns 🙂‍↕️",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/703/203/724/056/144/original/58ec50ba56c0171c.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/703/203/770/780/751/original/cbe1e10d093c7c8d.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/703/203/797/848/757/original/a48716a7622824d4.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/703/203/822/944/783/original/2cb8af2354fc2bb4.jpg"
-    ],
-    "publishedAt": "2026-11-30T03:12:00.000Z",
-    "collectedAt": "2026-11-30T08:25:57.041Z"
-  },
   "social-c0792ad63715": {
     "id": "social-c0792ad63715",
     "url": "https://x.com/JPFinlayNBCS/status/2127275958701113633",
@@ -41,56 +12,6 @@
     ],
     "publishedAt": "2026-11-30T05:38:06.000Z",
     "collectedAt": "2026-11-30T08:25:58.426Z"
-  },
-  "social-ea72c55818eb": {
-    "id": "social-ea72c55818eb",
-    "url": "https://x.com/JPFinlayNBCS/status/2127252931322016199",
-    "text": "It wasn’t pretty but it was enough. 3 game win streak doesn’t happen on accident. My latest for @TheStandardDC@twitter.com e/jp-finlay-commanders-not-up-to-standard-but-do-enough-for-third-straight-win/",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-11-30T04:06:35.000Z",
-    "collectedAt": "2026-11-30T08:25:58.426Z"
-  },
-  "social-b312f3c2bd0b": {
-    "id": "social-b312f3c2bd0b",
-    "url": "https://x.com/JPFinlayNBCS/status/2127245346325889480",
-    "text": "6 games left and Washington definitely has the easier path. Wont matter if the offense doesnt play better",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/703/306/446/981/207/original/513d024e5771a9a3.jpg"
-    ],
-    "publishedAt": "2026-11-30T03:36:27.000Z",
-    "collectedAt": "2026-11-30T08:25:58.426Z"
-  },
-  "social-3a754ea891ff": {
-    "id": "social-3a754ea891ff",
-    "url": "https://x.com/john_keim/status/2127254622331121868",
-    "text": "Commanders Got a win. Never turn your nose up at one. But… Work to do. @ESPNRichmond@twitter.com john-keim-report/id1455645619?i=1000804769939",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-11-30T04:13:19.000Z",
-    "collectedAt": "2026-11-30T08:25:59.814Z"
-  },
-  "social-2ccdd5dd13c8": {
-    "id": "social-2ccdd5dd13c8",
-    "url": "https://x.com/tashanreed/status/2127243853904392559",
-    "text": "Here's your weekly reminder to not go down the Twitter doctor rabbit hole",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-11-30T03:30:31.000Z",
-    "collectedAt": "2026-11-30T08:26:02.646Z"
   },
   "social-af4c3850ef48": {
     "id": "social-af4c3850ef48",
