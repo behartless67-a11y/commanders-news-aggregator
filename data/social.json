@@ -5624,5 +5624,55 @@
     "images": [],
     "publishedAt": "2026-12-09T18:12:22.000Z",
     "collectedAt": "2026-12-09T23:06:01.131Z"
+  },
+  "social-1357c0f0d991": {
+    "id": "social-1357c0f0d991",
+    "url": "https://x.com/Commanders/status/2130842937869439212",
+    "text": "☀️☀️☀️ @bigbearai@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/759/511/111/864/911/original/df7a9d12ed1b6fcd.jpg"
+    ],
+    "publishedAt": "2026-12-10T01:52:00.000Z",
+    "collectedAt": "2026-12-10T03:04:14.601Z"
+  },
+  "social-7a95589a1c21": {
+    "id": "social-7a95589a1c21",
+    "url": "https://x.com/JPFinlayNBCS/status/2130852748514230552",
+    "text": "Brandon Coleman opened up about his emotions after watching Jayden Daniels go down with an ankle injury",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-10T02:30:59.000Z",
+    "collectedAt": "2026-12-10T03:04:16.061Z"
+  },
+  "social-b791f9a29305": {
+    "id": "social-b791f9a29305",
+    "url": "https://x.com/john_keim/status/2130827900526137734",
+    "text": "With @Coach_JayGruden@twitter.com ; always good insight and thoughts. On Jayden Daniels, the Commanders’ O, play-calling and offensive weapons. More. @ESPNRichmond@twitter.com john-keim-report/id1455645619?i=1000806653749",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-10T00:52:15.000Z",
+    "collectedAt": "2026-12-10T03:04:17.506Z"
+  },
+  "social-6583aee443cd": {
+    "id": "social-6583aee443cd",
+    "url": "https://x.com/john_keim/status/2130823459965927778",
+    "text": "Quick SC4U video on the possibility of Daniels and Aiyuk together Sunday. 631/could-daniels-aiyuk-field-together-week?type=forYou&subType=verts&entity=Commanders&entityIcon=/i/teamlogos/nfl/500-dark/wsh.png",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-10T00:34:36.000Z",
+    "collectedAt": "2026-12-10T03:04:17.506Z"
   }
 }

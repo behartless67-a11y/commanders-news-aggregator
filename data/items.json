@@ -1,16 +1,4 @@
 {
-  "hogs-haven-4bf3a86c6a56": {
-    "id": "hogs-haven-4bf3a86c6a56",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-odds/450956/commanders-vs-eagles-odds-week-8-opening-lines-point-spread-total",
-    "title": "Commanders vs. Eagles odds: Opening lines for Week 8 matchup",
-    "excerpt": "PHILADELPHIA, PENNSYLVANIA - SEPTEMBER 13: Jayden Daniels #5 of the Washington Commanders looks to pass against the Philadelphia Eagles in the first quarter of a game at Lincoln Financial Field on September 13, 2026 in Philadelphia, Pennsylvania. (Photo by Emilee Chinn/Getty Images) | Getty Images The Washington Commanders are 1-4-1 after a Week 6 loss to the 49ers that saw the team come back from a 20-point deficit, but still fall short of the win. The team has been on their bye week, licking…",
-    "publishedAt": "2026-10-26T01:00:00.000Z",
-    "collectedAt": "2026-10-26T04:06:01.063Z"
-  },
   "hogs-haven-f2d420e7262c": {
     "id": "hogs-haven-f2d420e7262c",
     "sourceId": "hogs-haven",
@@ -17050,5 +17038,41 @@
     "excerpt": "Commanders quarterback Jayden Daniels was formally limited in Wednesday’s practice, which may seem like trouble on the surface. It’s actually a real plus, considering he left a Week 13 loss to Tennessee and did not return\n The MRI on his injured ankle came back clean , great news for Washington that created a real probability he’ll be able to play the Houston Texans on Sunday. Head coach Dan Quinn told reporters in his Wednesday press conference that the plan is for him to be a full participant…",
     "publishedAt": "2026-12-09T22:28:20.000Z",
     "collectedAt": "2026-12-09T23:05:41.682Z"
+  },
+  "clutchpoints-37528e588aa2": {
+    "id": "clutchpoints-37528e588aa2",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-laremy-tunsil-injury-timeline-clarity-dan-quinn",
+    "title": "Commanders’ Laremy Tunsil injury timeline gets more clarity from Dan Quinn",
+    "excerpt": "Washington Commanders head coach Dan Quinn addressed left tackle Laremy Tunsil’s recovery Wednesday, four months after he tore his left triceps in training camp. The five-time Pro Bowler underwent surgery in August and has yet to play this season.\n\n In his previous update on Tunsil’s recovery in November , Quinn said the veteran was ready to begin strength work after a checkup. At the time, Quinn said it was too early to know whether Tunsil would play this season. Washington has had to protect…",
+    "publishedAt": "2026-12-10T01:02:36.000Z",
+    "collectedAt": "2026-12-10T03:04:04.939Z"
+  },
+  "clutchpoints-e41bba2a3229": {
+    "id": "clutchpoints-e41bba2a3229",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-jayden-daniels-practice-status-good-step-toward-playing-injury-week-14",
+    "title": "Commanders’ Jayden Daniels practice status is good step toward playing through ankle injury in Week 14",
+    "excerpt": "With the Washington Commanders still looking to be in contention for the NFC East , the situation on everybody’s mind in relation to the team is the health of quarterback Jayden Daniels. As Daniels left the Commanders’ 27-20 loss to the Tennessee Titans last Sunday with an ankle injury, the latest practice update for the star is one that will have fans hopeful about his availability.\n\n As relayed to X, formerly Twitter, by Nicki Jhabvala of The Athletic, Washington’s latest injury report…",
+    "publishedAt": "2026-12-09T22:35:01.000Z",
+    "collectedAt": "2026-12-10T03:04:04.939Z"
+  },
+  "commanders-youtube-3667832f6dad": {
+    "id": "commanders-youtube-3667832f6dad",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=Yx2zGwsc4Ec",
+    "title": "How Can Commanders Prepare For QB C.J. Stroud & WR Nico Collins? | Film Breakdown Show | Commanders",
+    "excerpt": "",
+    "publishedAt": "2026-12-10T02:00:33.000Z",
+    "collectedAt": "2026-12-10T03:04:08.584Z"
   }
 }
