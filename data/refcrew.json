@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T19:44:31.828Z",
+  "fetchedAt": "2026-12-11T10:17:39.642Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8377,6 +8377,24 @@
         "flags": 8,
         "yards": 30,
         "points": 4.37
+      }
+    },
+    "401873109": {
+      "season": 2026,
+      "week": 14,
+      "date": "2026-12-11T01:15Z",
+      "referee": "Bill Vinovich",
+      "home": {
+        "abbr": "NE",
+        "flags": 3,
+        "yards": 34,
+        "points": 2.16
+      },
+      "away": {
+        "abbr": "MIN",
+        "flags": 8,
+        "yards": 60,
+        "points": 4.05
       }
     }
   }

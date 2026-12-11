@@ -21,6 +21,13 @@
     "notes": "Surgery"
   },
   {
+    "name": "Charles Omenihu",
+    "position": "DE",
+    "status": "Questionable",
+    "bodyPart": "Calf",
+    "notes": null
+  },
+  {
     "name": "Daron Payne",
     "position": "DT",
     "status": "IR",
@@ -47,13 +54,6 @@
     "status": "IR",
     "bodyPart": "Pectoral",
     "notes": null
-  },
-  {
-    "name": "Jayden Daniels",
-    "position": "QB",
-    "status": "Questionable",
-    "bodyPart": "Ankle",
-    "notes": "Sprain"
   },
   {
     "name": "Jaylin Lane",
@@ -91,25 +91,11 @@
     "notes": "Surgery"
   },
   {
-    "name": "Lucas Patrick",
-    "position": "G",
-    "status": "Questionable",
-    "bodyPart": "Back",
-    "notes": null
-  },
-  {
     "name": "Luke McCaffrey",
     "position": "WR",
     "status": "Questionable",
     "bodyPart": "Neck",
     "notes": "Stinger"
-  },
-  {
-    "name": "Sam Cosmi",
-    "position": "OL",
-    "status": "Questionable",
-    "bodyPart": "Knee",
-    "notes": null
   },
   {
     "name": "Terry McLaurin",
