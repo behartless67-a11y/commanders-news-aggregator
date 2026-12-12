@@ -26,6 +26,8 @@ export const BEN_PICKS = {
   '2026-11-29-AZ': { commanders: 30, opponent: 17 },
   // "30-17 Us. Again. It's Time." (data/originals/its-time.json), Dec 5: "its TIME, were FINALLY freaking due."
   '2026-12-06-TEN': { commanders: 30, opponent: 17 },
+  // "17-14 Us, Stupid Close" (data/originals/stupid-close.json), Dec 12: "i think we win a stupid close one because i cant pick us to lose ever."
+  '2026-12-13-HOU': { commanders: 17, opponent: 14 },
 };
 
 /**

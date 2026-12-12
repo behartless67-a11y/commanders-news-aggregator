@@ -13,4 +13,5 @@ export const REF_NOTES = {
   '2026-11': "Bill, we know. It's us, not you.",
   '2026-12': "Land, keep doing what you're doing. Which is not much.",
   '2026-13': "Shawn, your crews go easier on the road team. We're the road team. Just saying.",
+  '2026-14': "Alex, last time it was 11 to 10 in Dallas. Fair is plenty.",
 };

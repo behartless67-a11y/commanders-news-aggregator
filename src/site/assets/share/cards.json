@@ -188,6 +188,13 @@
     "alt": "The headline \"Pickle Backs at Högwaller\" over a photo, with The Burgundy Wire logo.",
     "clean": "share/clean-original-pickle-backs-at-hogwaller.jpg"
   },
+  "original-stupid-close": {
+    "file": "share/original-stupid-close.jpg",
+    "w": 1200,
+    "h": 630,
+    "alt": "The headline \"17-14 Us, Stupid Close, and a Full Keg I Did Not Mean to Buy\" over a photo, with The Burgundy Wire logo.",
+    "clean": "share/clean-original-stupid-close.jpg"
+  },
   "original-the-commanders-made-me-a-florida-state-fan-my-wife-made-me-a-uva-one": {
     "file": "share/original-the-commanders-made-me-a-florida-state-fan-my-wife-made-me-a-uva-one.jpg",
     "w": 1200,
