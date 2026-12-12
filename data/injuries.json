@@ -7,13 +7,6 @@
     "notes": null
   },
   {
-    "name": "Amik Robertson",
-    "position": "CB",
-    "status": "Questionable",
-    "bodyPart": "Ankle",
-    "notes": null
-  },
-  {
     "name": "Antonio Williams",
     "position": "WR",
     "status": "Out",
@@ -23,7 +16,7 @@
   {
     "name": "Charles Omenihu",
     "position": "DE",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Calf",
     "notes": null
   },
@@ -33,13 +26,6 @@
     "status": "IR",
     "bodyPart": "Foot",
     "notes": "Surgery"
-  },
-  {
-    "name": "Frankie Luvu",
-    "position": "LB",
-    "status": "Questionable",
-    "bodyPart": "Illness",
-    "notes": null
   },
   {
     "name": "Javon Kinlaw",
@@ -93,7 +79,7 @@
   {
     "name": "Luke McCaffrey",
     "position": "WR",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Neck",
     "notes": "Stinger"
   },
