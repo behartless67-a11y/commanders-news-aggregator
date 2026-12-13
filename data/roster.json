@@ -416,31 +416,6 @@
     }
   },
   {
-    "slug": "luke-mccaffrey",
-    "name": "Luke McCaffrey",
-    "jersey": "15",
-    "position": "WR",
-    "espnId": "4426948",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426948.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "1"
-        },
-        {
-          "label": "YDS",
-          "value": "6"
-        },
-        {
-          "label": "TD",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "chig-okonkwo",
     "name": "Chig Okonkwo",
     "jersey": "85",
@@ -702,6 +677,31 @@
         {
           "label": "SACK",
           "value": "4"
+        },
+        {
+          "label": "INT",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "byron-cowart",
+    "name": "Byron Cowart",
+    "jersey": "55",
+    "position": "DT",
+    "espnId": "3916922",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916922.png",
+    "stats": {
+      "season": 2024,
+      "fields": [
+        {
+          "label": "TCKL",
+          "value": "26"
+        },
+        {
+          "label": "SACK",
+          "value": "2.5"
         },
         {
           "label": "INT",
@@ -1366,6 +1366,31 @@
     }
   },
   {
+    "slug": "luke-mccaffrey",
+    "name": "Luke McCaffrey",
+    "jersey": "15",
+    "position": "WR",
+    "espnId": "4426948",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426948.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "1"
+        },
+        {
+          "label": "YDS",
+          "value": "6"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
     "slug": "terry-mclaurin",
     "name": "Terry McLaurin",
     "jersey": "17",
@@ -1482,31 +1507,6 @@
     "espnId": "4428343",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
     "stats": null
-  },
-  {
-    "slug": "byron-cowart",
-    "name": "Byron Cowart",
-    "jersey": "55",
-    "position": "DT",
-    "espnId": "3916922",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916922.png",
-    "stats": {
-      "season": 2024,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "26"
-        },
-        {
-          "label": "SACK",
-          "value": "2.5"
-        },
-        {
-          "label": "INT",
-          "value": "0"
-        }
-      ]
-    }
   },
   {
     "slug": "fred-davis-ii",
