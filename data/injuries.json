@@ -14,6 +14,13 @@
     "notes": "Surgery"
   },
   {
+    "name": "Athan Kaliakmanis",
+    "position": "QB",
+    "status": "Out",
+    "bodyPart": "Coach's Decision",
+    "notes": null
+  },
+  {
     "name": "Charles Omenihu",
     "position": "DE",
     "status": "Out",
@@ -26,6 +33,27 @@
     "status": "IR",
     "bodyPart": "Foot",
     "notes": "Surgery"
+  },
+  {
+    "name": "Dyami Brown",
+    "position": "WR",
+    "status": "Out",
+    "bodyPart": "Knee",
+    "notes": null
+  },
+  {
+    "name": "Esa Pole",
+    "position": "OT",
+    "status": "Out",
+    "bodyPart": "Coach's Decision",
+    "notes": null
+  },
+  {
+    "name": "Fabian Moreau",
+    "position": "CB",
+    "status": "Out",
+    "bodyPart": "Coach's Decision",
+    "notes": null
   },
   {
     "name": "Javon Kinlaw",
@@ -56,13 +84,6 @@
     "notes": null
   },
   {
-    "name": "Jordan Magee",
-    "position": "LB",
-    "status": "Questionable",
-    "bodyPart": "Ankle",
-    "notes": null
-  },
-  {
     "name": "Laremy Tunsil",
     "position": "OL",
     "status": "IR",
@@ -82,6 +103,20 @@
     "status": "IR",
     "bodyPart": "Neck",
     "notes": "Stinger"
+  },
+  {
+    "name": "Robert Henry Jr.",
+    "position": "RB",
+    "status": "Out",
+    "bodyPart": "Coach's Decision",
+    "notes": null
+  },
+  {
+    "name": "Sam Cosmi",
+    "position": "OL",
+    "status": "Questionable",
+    "bodyPart": "Ankle",
+    "notes": null
   },
   {
     "name": "Terry McLaurin",

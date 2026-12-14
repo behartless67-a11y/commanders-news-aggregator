@@ -223,9 +223,9 @@
     "opponent": "Houston Texans",
     "opponentShort": "Texans",
     "venue": "Northwest Stadium",
-    "result": null,
-    "points": null,
-    "broadcast": "CBS",
+    "result": "W",
+    "points": "22 - 19",
+    "broadcast": null,
     "isBye": false
   },
   {

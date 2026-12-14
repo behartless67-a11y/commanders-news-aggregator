@@ -1,20 +1,20 @@
 {
   "season": "2026",
-  "fetchedAt": "2026-12-13T13:30:37.618Z",
+  "fetchedAt": "2026-12-14T06:27:55.620Z",
   "teams": [
     {
       "abbr": "NYG",
       "name": "New York Giants",
-      "overall": "7-4-1",
-      "streak": "L1",
-      "winPercent": 0.625
+      "overall": "7-5-1",
+      "streak": "L2",
+      "winPercent": 0.5769231
     },
     {
       "abbr": "WAS",
       "name": "Washington Commanders",
-      "overall": "5-6-1",
-      "streak": "L1",
-      "winPercent": 0.45833334
+      "overall": "6-6-1",
+      "streak": "W1",
+      "winPercent": 0.5
     },
     {
       "abbr": "DAL",
@@ -26,9 +26,9 @@
     {
       "abbr": "PHI",
       "name": "Philadelphia Eagles",
-      "overall": "4-8",
-      "streak": "L1",
-      "winPercent": 0.33333334
+      "overall": "4-9",
+      "streak": "L2",
+      "winPercent": 0.30769232
     }
   ]
 }

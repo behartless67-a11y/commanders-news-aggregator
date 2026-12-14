@@ -1,48 +1,48 @@
 {
   "season": "2026",
   "seasonType": 2,
-  "fetchedAt": "2026-12-13T13:31:05.975Z",
+  "fetchedAt": "2026-12-14T06:28:24.783Z",
   "offense": {
     "yardsPerGame": {
-      "value": "328.2",
+      "value": "327.3",
       "rank": 16,
       "rankLabel": "16th"
     },
     "pointsPerGame": {
       "value": "22.1",
-      "rank": 18,
-      "rankLabel": "Tied-18th"
+      "rank": 20,
+      "rankLabel": "20th"
     },
     "passYardsPerGame": {
-      "value": "212.0",
-      "rank": 17,
-      "rankLabel": "17th"
+      "value": "200.7",
+      "rank": 21,
+      "rankLabel": "21st"
     },
     "rushYardsPerGame": {
-      "value": "116.2",
-      "rank": 13,
-      "rankLabel": "13th"
+      "value": "126.6",
+      "rank": 8,
+      "rankLabel": "8th"
     }
   },
   "defense": {
-    "games": 12,
+    "games": 13,
     "yardsPerGame": {
-      "value": "346.3",
+      "value": "345.2",
       "rank": 23,
       "rankLabel": "23rd"
     },
     "pointsPerGame": {
-      "value": "23.9",
+      "value": "23.5",
       "rank": 19,
       "rankLabel": "19th"
     },
     "passYardsPerGame": {
-      "value": "243.6",
+      "value": "244.3",
       "rank": 31,
       "rankLabel": "31st"
     },
     "rushYardsPerGame": {
-      "value": "102.7",
+      "value": "100.9",
       "rank": 10,
       "rankLabel": "10th"
     }
@@ -52,24 +52,24 @@
       {
         "key": "Pass",
         "name": "Jayden Daniels",
-        "value": "1,948"
+        "value": "2,027"
       },
       {
         "key": "Rush",
-        "name": "Jayden Daniels",
-        "value": "366"
+        "name": "Jacory Croskey-Merritt",
+        "value": "482"
       },
       {
         "key": "Recv",
         "name": "Stefon Diggs",
-        "value": "527"
+        "value": "575"
       }
     ],
     "defense": [
       {
         "key": "Tckl",
         "name": "Sonny Styles",
-        "value": "102"
+        "value": "110"
       },
       {
         "key": "Sack",
