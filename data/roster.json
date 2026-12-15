@@ -34,31 +34,6 @@
     }
   },
   {
-    "slug": "jaden-bradley",
-    "name": "Jaden Bradley",
-    "jersey": "86",
-    "position": "WR",
-    "espnId": "4683111",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4683111.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "1"
-        },
-        {
-          "label": "YDS",
-          "value": "12"
-        },
-        {
-          "label": "TD",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "dyami-brown",
     "name": "Dyami Brown",
     "jersey": "6",
@@ -668,31 +643,6 @@
         {
           "label": "SACK",
           "value": "4"
-        },
-        {
-          "label": "INT",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "byron-cowart",
-    "name": "Byron Cowart",
-    "jersey": "55",
-    "position": "DT",
-    "espnId": "3916922",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916922.png",
-    "stats": {
-      "season": 2024,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "26"
-        },
-        {
-          "label": "SACK",
-          "value": "2.5"
         },
         {
           "label": "INT",
@@ -1498,6 +1448,56 @@
     "espnId": "4428343",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
     "stats": null
+  },
+  {
+    "slug": "jaden-bradley",
+    "name": "Jaden Bradley",
+    "jersey": "86",
+    "position": "WR",
+    "espnId": "4683111",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4683111.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "1"
+        },
+        {
+          "label": "YDS",
+          "value": "12"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "byron-cowart",
+    "name": "Byron Cowart",
+    "jersey": "55",
+    "position": "DT",
+    "espnId": "3916922",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916922.png",
+    "stats": {
+      "season": 2024,
+      "fields": [
+        {
+          "label": "TCKL",
+          "value": "26"
+        },
+        {
+          "label": "SACK",
+          "value": "2.5"
+        },
+        {
+          "label": "INT",
+          "value": "0"
+        }
+      ]
+    }
   },
   {
     "slug": "fred-davis-ii",

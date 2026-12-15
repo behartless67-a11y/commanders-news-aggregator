@@ -1,7 +1,7 @@
 {
   "season": "2026",
   "seasonType": 2,
-  "fetchedAt": "2026-12-14T06:28:24.783Z",
+  "fetchedAt": "2026-12-15T05:11:53.695Z",
   "offense": {
     "yardsPerGame": {
       "value": "327.3",
@@ -15,8 +15,8 @@
     },
     "passYardsPerGame": {
       "value": "200.7",
-      "rank": 21,
-      "rankLabel": "21st"
+      "rank": 22,
+      "rankLabel": "22nd"
     },
     "rushYardsPerGame": {
       "value": "126.6",
@@ -28,13 +28,13 @@
     "games": 13,
     "yardsPerGame": {
       "value": "345.2",
-      "rank": 23,
-      "rankLabel": "23rd"
+      "rank": 24,
+      "rankLabel": "24th"
     },
     "pointsPerGame": {
       "value": "23.5",
-      "rank": 19,
-      "rankLabel": "19th"
+      "rank": 17,
+      "rankLabel": "17th"
     },
     "passYardsPerGame": {
       "value": "244.3",
@@ -43,8 +43,8 @@
     },
     "rushYardsPerGame": {
       "value": "100.9",
-      "rank": 10,
-      "rankLabel": "10th"
+      "rank": 9,
+      "rankLabel": "9th"
     }
   },
   "leaders": {
