@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T05:12:07.169Z",
+  "fetchedAt": "2026-12-15T15:06:41.381Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8639,12 +8639,14 @@
       "home": {
         "abbr": "JAX",
         "flags": 4,
-        "yards": 20
+        "yards": 20,
+        "points": 2.2
       },
       "away": {
         "abbr": "PIT",
         "flags": 7,
-        "yards": 62
+        "yards": 62,
+        "points": 2.56
       }
     }
   }
