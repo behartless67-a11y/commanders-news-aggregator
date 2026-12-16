@@ -119,18 +119,6 @@
     "publishedAt": "2026-11-01T23:45:49.000Z",
     "collectedAt": "2026-11-02T01:05:32.260Z"
   },
-  "cbs-nfl-a7f19fe523e8": {
-    "id": "cbs-nfl-a7f19fe523e8",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-nba-league-pass-eagles-commanders-sunday-night-football",
-    "title": "Use DraftKings promo code to get $200 bonus + NBA League Pass for Eagles-Commanders, Sunday Night Football",
-    "excerpt": "DraftKings offers $200 in bonus bets and three free months of NBA League Pass after your first $5 wager for NFL Week 8 betting",
-    "publishedAt": "2026-11-01T22:23:11.000Z",
-    "collectedAt": "2026-11-02T01:05:32.260Z"
-  },
   "yahoo-nfl-7f95f740652f": {
     "id": "yahoo-nfl-7f95f740652f",
     "sourceId": "yahoo-nfl",
@@ -17182,5 +17170,101 @@
     "excerpt": "Attention on the Commanders' wide receivers has focused on when Brandon Aiyuk will make his debut for the team recently, but a member of the group who is coming off of injury could also factor into this week's decisions. \n Head coach Dan Quinn told reporters on Wednesday that Antonio Williams will take part in practice later in the day. Williams had meniscus surgery a couple of weeks ago and has missed the last two games. \n Quinn said the team would evaluate Williams over the next few days…",
     "publishedAt": "2026-12-16T17:50:57.000Z",
     "collectedAt": "2026-12-16T21:05:34.874Z"
+  },
+  "hogs-haven-7c58f9052b1e": {
+    "id": "hogs-haven-7c58f9052b1e",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/pressers/460978/dan-quinn-jayden-daniels-commanders-press-conferences-sonny-styles-antonio-williams-brandon-aiyuk",
+    "title": "Commanders’ Dan Quinn, Jayden Daniels on Brandon Aiyuk, Sonny Styles",
+    "excerpt": "The Commanders are riding a wave of good press and better vibes after pulling within a game of the NFC-East-leading New York Giants. \n\n They beat a talented Houston Texans team 22-19 in overtime during Week 14. The Giants lost at Seattle. \n\n Washington’s previously inefficient running game went off, to the tune of 252 yards on 36 carries. Rookie linebacker Sonny Styles was named NFC defensive player of the week . And Antonio Williams is back at practice after meniscus surgery. \n\n The Commanders…",
+    "publishedAt": "2026-12-16T21:40:02.000Z",
+    "collectedAt": "2026-12-16T23:04:12.156Z"
+  },
+  "hogs-haven-360754f7de51": {
+    "id": "hogs-haven-360754f7de51",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-injuries/462532/commanders-falcons-wednesday-injury-report-antonio-williams-sam-cosmi-charles-omenihu",
+    "title": "Commanders vs. Falcons Wednesday injury report: Antonio Williams returns",
+    "excerpt": "Commanders receiver Antonio Williams returned to practice on Wednesday, roughly two-and-a-half weeks after suffering a torn meniscus in a Week 12 victory over the Arizona Cardinals. \n\n He underwent s urgery to trim the torn/damaged section , which generally has a quick recovery period. That was a huge boon for Washington, which is precariously thin at the receiver spot. Stefon Diggs, Van Jefferson and Treylon Burks are the only healthy members of that position group currently on the 53-man…",
+    "publishedAt": "2026-12-16T21:09:35.000Z",
+    "collectedAt": "2026-12-16T23:04:12.156Z"
+  },
+  "bullock-film-room-33c97d4abaf4": {
+    "id": "bullock-film-room-33c97d4abaf4",
+    "sourceId": "bullock-film-room",
+    "sourceName": "Bullock's Film Room",
+    "sourceHomepage": "https://markbullock.substack.com/",
+    "category": "team",
+    "url": "https://markbullock.substack.com/p/texans-find-answers-to-commanders",
+    "title": "Texans find answers to Commanders core pressures",
+    "excerpt": "Commanders defensive coordinator Daronte Jones has done a good job trying to replicate the key traits of the Minnesota Vikings aggressive, blitz-heavy defensive scheme that he brought to Washington this season. We’ve seen a number of different blitz schemes that have been successful at generating pressure and causing issues for opposing offenses this year. However, on Sunday, the Texans showed they had some solid answers in place for the Commanders most common blitzes, which means it may be…",
+    "publishedAt": "2026-12-16T17:32:47.000Z",
+    "collectedAt": "2026-12-16T23:04:14.803Z"
+  },
+  "bullock-film-room-a4c2f8684b3a": {
+    "id": "bullock-film-room-a4c2f8684b3a",
+    "sourceId": "bullock-film-room",
+    "sourceName": "Bullock's Film Room",
+    "sourceHomepage": "https://markbullock.substack.com/",
+    "category": "team",
+    "url": "https://markbullock.substack.com/p/commanders-film-review-sonny-styles-cf8",
+    "title": "Commanders Film Review: Sonny Styles vs Texans",
+    "excerpt": "Commanders rookie linebacker Sonny Styles continued his impressive rookie year with another strong outing against the Houston Texans on Sunday. Styles was credited with eight total tackles, 1.5 run stuffs, two pass break ups and the key game-changing interception. He’s going from strength to strength this season as he gets more comfortable in the defense. He’s improving as a run defender and he’s starting to run the show, making all the calls and signals at the line of scrimmage.\n We’ll get…",
+    "publishedAt": "2026-12-15T21:36:40.000Z",
+    "collectedAt": "2026-12-16T23:04:14.803Z"
+  },
+  "wjla-commanders-f92715302ecb": {
+    "id": "wjla-commanders-f92715302ecb",
+    "sourceId": "wjla-commanders",
+    "sourceName": "WJLA (ABC7)",
+    "sourceHomepage": "https://wjla.com/sports/washington-commanders",
+    "category": "team",
+    "url": "https://wjla.com/sports/washington-commanders/commanders-nfc-east-hope-push-win-falcons-houston-success-division-chase-lead-playoffs-washington-ashburn-football-sports-dc",
+    "title": "Commanders look to keep NFC East hopes alive, build on ground game against Falcons",
+    "excerpt": "Commanders look to keep NFC East hopes alive, build on ground game against Falcons",
+    "publishedAt": "2026-12-16T21:13:24.000Z",
+    "collectedAt": "2026-12-16T23:04:16.979Z"
+  },
+  "pft-f07f8679aacd": {
+    "id": "pft-f07f8679aacd",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amik-robertson-klavon-chaisson-out-of-practice-for-commanders",
+    "title": "Amik Robertson, K'Lavon Chaisson out of practice for Commanders",
+    "excerpt": "The Commanders got wide receiver Antonio Williams back at practice on Wednesday, but they were without a number of other players on the 53-man roster. \n Cornerback Amik Robertson was part of that group. Robertson missed three games with an ankle injury before returning to action last Sunday and the next two days will provide more of an idea if he'll be back on the field against the Falcons this weekend. \n Linebacker K'Lavon Chaisson (knee) was also out of practice. He has started all 13 games…",
+    "publishedAt": "2026-12-16T21:14:36.000Z",
+    "collectedAt": "2026-12-16T23:04:17.152Z"
+  },
+  "yahoo-nfl-d2f7ee218432": {
+    "id": "yahoo-nfl-d2f7ee218432",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/commanders-dan-quinn-jayden-daniels-214002443.html",
+    "title": "Commanders’ Dan Quinn and Jayden Daniels talk Brandon Aiyuk, Sonny Styles and more",
+    "excerpt": "The Commanders are riding a wave of good press and better vibes after pulling within a game of the NFC-East-leading New York Giants. \n They beat a talented Houston Texans team 22-19 in overtime during Week 14. The Giants lost at Seattle. \n Washington’s previously inefficient running game went off, to the tune of 252 yards on 36 carries. Rookie linebacker Sonny Styles was named NFC defensive player of the week . And Antonio Williams is back at practice after meniscus surgery. \n The Commanders…",
+    "publishedAt": "2026-12-16T21:40:02.000Z",
+    "collectedAt": "2026-12-16T23:04:17.452Z"
+  },
+  "yahoo-nfl-a9b86fb8ba9e": {
+    "id": "yahoo-nfl-a9b86fb8ba9e",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/antonio-williams-still-limited-mend-193426809.html",
+    "title": "Antonio Williams still limited but on the mend, back practicing with Commanders",
+    "excerpt": "Commanders receiver Antonio Williams returned to practice on Wednesday, roughly two-and-a-half weeks after suffering a torn meniscus in a Week 12 victory over the Arizona Cardinals. \n He underwent s urgery to trim the torn/damaged section , which generally has a quick recovery period. That was a huge boon for Washington, which is precariously thin at the receiver spot. Stefon Diggs, Van Jefferson and Treylon Burks are the only healthy members of that position group currently on the 53-man…",
+    "publishedAt": "2026-12-16T21:09:35.000Z",
+    "collectedAt": "2026-12-16T23:04:17.452Z"
   }
 }
