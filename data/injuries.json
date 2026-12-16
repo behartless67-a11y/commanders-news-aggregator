@@ -9,21 +9,14 @@
   {
     "name": "Antonio Williams",
     "position": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Knee - Meniscus",
     "notes": "Surgery"
   },
   {
-    "name": "Athan Kaliakmanis",
-    "position": "QB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
-  },
-  {
     "name": "Charles Omenihu",
     "position": "DE",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Calf",
     "notes": null
   },
@@ -39,20 +32,6 @@
     "position": "WR",
     "status": "Out",
     "bodyPart": "Knee",
-    "notes": null
-  },
-  {
-    "name": "Esa Pole",
-    "position": "OT",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
-  },
-  {
-    "name": "Fabian Moreau",
-    "position": "CB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
     "notes": null
   },
   {
@@ -103,13 +82,6 @@
     "status": "IR",
     "bodyPart": "Neck",
     "notes": "Stinger"
-  },
-  {
-    "name": "Robert Henry Jr.",
-    "position": "RB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
   },
   {
     "name": "Sam Cosmi",
