@@ -1,28 +1,4 @@
 {
-  "hogs-haven-5a6590cd40f6": {
-    "id": "hogs-haven-5a6590cd40f6",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-analysis/452172/washington-commanders-eagles-antonio-williams-charles-omenihu-sonny-styles-rachaad-white",
-    "title": "Five Washington Commanders players key to beating Eagles",
-    "excerpt": "The Commanders have had another brutal, draining week in a season full of them. The news that defensive tackle Daron Payne suffered a season-ending foot injury on Friday was a hard to take, especially after so many injuries to big-time players. \n\n Washington’s dealing with that, formally putting Terry McLaurin on injured reserve, a little dustup with Odafe Oweh talking about coaching and a season essentially on the line heading into Sunday night’s clash with the Philadelphia Eagles. \n\n I mean,…",
-    "publishedAt": "2026-10-31T22:01:00.000Z",
-    "collectedAt": "2026-10-31T23:25:05.571Z"
-  },
-  "cbs-nfl-74753d4361d0": {
-    "id": "cbs-nfl-74753d4361d0",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/nfl/news/commanders-vs-eagles-where-to-watch-prediction",
-    "title": "Commanders vs. Eagles: Struggling NFC East squads face off on 'Sunday Night Football'",
-    "excerpt": "Here's what you need to know to catch the game",
-    "publishedAt": "2026-10-31T23:00:58.000Z",
-    "collectedAt": "2026-11-01T04:05:33.064Z"
-  },
   "hogs-haven-7726b0b0b661": {
     "id": "hogs-haven-7726b0b0b661",
     "sourceId": "hogs-haven",
@@ -17098,5 +17074,77 @@
     "excerpt": "",
     "publishedAt": "2026-12-15T15:00:24.000Z",
     "collectedAt": "2026-12-15T21:05:39.280Z"
+  },
+  "hogs-haven-93abc6bed804": {
+    "id": "hogs-haven-93abc6bed804",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-power-rankings/460857/nfl-power-rankings-week-15-washington-commanders-run-game-keeps-playoffs-race",
+    "title": "NFL Power Rankings Week 15: Washington Commanders run game keeps them in playoffs race",
+    "excerpt": "LANDOVER, MARYLAND - DECEMBER 13: Jayden Daniels #5 of the Washington Commanders runs with the ball in the first quarter against the Houston Texans at Northwest Stadium on December 13, 2026 in Landover, Maryland. (Photo by Greg Fiume/Getty Images) | Getty Images \n \n The Washington Commanders are 6-6-1 and went to overtime for the third time this season, securing the 22-19 win over the Houston Texans. The run game has been missing from Washington’s offense, but they found it at Northwest Stadium…",
+    "publishedAt": "2026-12-15T22:00:00.000Z",
+    "collectedAt": "2026-12-16T03:05:26.444Z"
+  },
+  "atoz-sports-e4a142e628fd": {
+    "id": "atoz-sports-e4a142e628fd",
+    "sourceId": "atoz-sports",
+    "sourceName": "A to Z Sports",
+    "sourceHomepage": "https://atozsports.com/nfl/washington-commanders-news/",
+    "category": "team",
+    "url": "https://atozsports.com/nfl/washington-commanders-news/washington-commanders-2027-7-round-mock-draft-jayden-daniels",
+    "title": "Commanders 7-round mock draft passes on flashy first-round prospects to address a problem that’s holding Jayden Daniels back",
+    "excerpt": "Dec 26, 2025; Phoenix, AZ, USA; Minnesota Golden Gophers offensive lineman Greg Johnson (65) against the New Mexico Lobos during the Rate Bowl at Chase Field. Mandatory Credit: Mark J. Rebilas-Imagn Images \n \n\n Washington prioritizes stability over star power in a seven-round 2027 NFL mock draft that gives Jayden Daniels offensive reinforcements and earns an A-minus grade.\n\n The Washington Commanders are still playing meaningful football in December, but that doesn’t mean we can’t start looking…",
+    "publishedAt": "2026-12-16T00:02:57.000Z",
+    "collectedAt": "2026-12-16T03:05:26.610Z"
+  },
+  "clutchpoints-ba3f3a9a5a66": {
+    "id": "clutchpoints-ba3f3a9a5a66",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-sonny-styles-breaks-down-evolution-linebacker-position",
+    "title": "Commanders’ Sonny Styles breaks down the evolution of the linebacker position",
+    "excerpt": "While the 2026 NFL season hasn’t gone exactly how Washington Commanders fans may have hoped , one enormously bright spot in an otherwise drab 6-6-1 season has been the play of Sonny Styles, the seventh overall pick in the 2026 NFL Draft .\n\n Talking to Pat McAfee on his eponymous ESPN show about his rookie season and the linebacker evolution that’s taking the league by storm, Styles noted just how much is expected from the position in 2026 versus even a decade ago.\n\n “Yeah, I mean, when you look…",
+    "publishedAt": "2026-12-15T21:37:22.000Z",
+    "collectedAt": "2026-12-16T03:05:27.138Z"
+  },
+  "commanders-youtube-abd37c680641": {
+    "id": "commanders-youtube-abd37c680641",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/shorts/fbwh4yJneOs",
+    "title": "runnin', runnin' and runnin', runnin' #NFL #football",
+    "excerpt": "",
+    "publishedAt": "2026-12-15T23:30:12.000Z",
+    "collectedAt": "2026-12-16T03:05:30.240Z"
+  },
+  "dc-sports-king-32966ea9a564": {
+    "id": "dc-sports-king-32966ea9a564",
+    "sourceId": "dc-sports-king",
+    "sourceName": "DC Sports King",
+    "sourceHomepage": "https://dcsportsking.com/",
+    "category": "team",
+    "url": "https://dcsportsking.com/jayden-daniels-winning-cures-everything-quote-cannot-hide-the-flaws-of-david-blough-and-commanders-offense",
+    "title": "Jayden Daniels ‘Winning Cures Everything’ Quote Cannot Hide The Flaws of David Blough and Commanders Offense",
+    "excerpt": "After escaping Northwest Stadium with a 22-19 overtime win over the Houston Texans in Week 14, Washington Commanders quarterback Jayden Daniels offered a familiar locker-room cliché: “Winning cures everything.”\n\n On the surface, it is easy to see why Daniels feels that way. The win pushed Washington back to .500 at 6-6-1, keeping their postseason pulse beating. With the New York Giants’ loss to Seattle, the Commanders are within a single game of the NFC East lead with four weeks left. Yet…",
+    "publishedAt": "2026-12-15T22:25:28.000Z",
+    "collectedAt": "2026-12-16T03:05:31.269Z"
+  },
+  "wjla-commanders-b7d3f3cf5978": {
+    "id": "wjla-commanders-b7d3f3cf5978",
+    "sourceId": "wjla-commanders",
+    "sourceName": "WJLA (ABC7)",
+    "sourceHomepage": "https://wjla.com/sports/washington-commanders",
+    "category": "team",
+    "url": "https://wjla.com/sports/washington-commanders/commanders-bike-giveaway-jayden-daniels-children-football-washington-dmv-bicyclehelmets-tradition-holiday-impact-boys-and-girls-club",
+    "title": "Commanders' QB Jayden Daniels' bike giveaway to DMV children another big success",
+    "excerpt": "Commanders' QB Jayden Daniels' bike giveaway to DMV children another big success",
+    "publishedAt": "2026-12-16T02:35:12.000Z",
+    "collectedAt": "2026-12-16T03:05:32.408Z"
   }
 }
