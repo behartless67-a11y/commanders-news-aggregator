@@ -10,8 +10,8 @@
             "name": "Treylon Burks"
           },
           {
-            "slug": "van-jefferson",
-            "name": "Van Jefferson"
+            "slug": "dyami-brown",
+            "name": "Dyami Brown"
           }
         ]
       },
@@ -23,8 +23,8 @@
             "name": "Brandon Coleman"
           },
           {
-            "slug": "andrew-wylie",
-            "name": "Andrew Wylie"
+            "slug": "esa-pole",
+            "name": "Esa Pole"
           }
         ]
       },
@@ -112,10 +112,6 @@
           {
             "slug": "stefon-diggs",
             "name": "Stefon Diggs"
-          },
-          {
-            "slug": "luke-mccaffrey",
-            "name": "Luke McCaffrey"
           }
         ]
       },
@@ -125,6 +121,10 @@
           {
             "slug": "antonio-williams",
             "name": "Antonio Williams"
+          },
+          {
+            "slug": "van-jefferson",
+            "name": "Van Jefferson"
           }
         ]
       },
@@ -148,6 +148,10 @@
       {
         "position": "RB",
         "tiers": [
+          {
+            "slug": "jacory-croskey-merritt",
+            "name": "Jacory Croskey-Merritt"
+          },
           {
             "slug": "rachaad-white",
             "name": "Rachaad White"
@@ -199,10 +203,6 @@
           {
             "slug": "deatrich-wise",
             "name": "Deatrich Wise Jr."
-          },
-          {
-            "slug": "ricky-barber",
-            "name": "Ricky Barber"
           }
         ]
       },
@@ -229,6 +229,10 @@
           {
             "slug": "kain-medrano",
             "name": "Kain Medrano"
+          },
+          {
+            "slug": "austin-keys",
+            "name": "Austin Keys"
           }
         ]
       },
@@ -268,6 +272,10 @@
           {
             "slug": "rasul-douglas",
             "name": "Rasul Douglas"
+          },
+          {
+            "slug": "fabian-moreau",
+            "name": "Fabian Moreau"
           }
         ]
       },
@@ -281,10 +289,6 @@
           {
             "slug": "mike-sainristil",
             "name": "Mike Sainristil"
-          },
-          {
-            "slug": "fabian-moreau",
-            "name": "Fabian Moreau"
           }
         ]
       },
@@ -363,12 +367,12 @@
         "position": "KR",
         "tiers": [
           {
-            "slug": "luke-mccaffrey",
-            "name": "Luke McCaffrey"
-          },
-          {
             "slug": "austin-ekeler",
             "name": "Austin Ekeler"
+          },
+          {
+            "slug": "rachaad-white",
+            "name": "Rachaad White"
           }
         ]
       },
@@ -378,10 +382,6 @@
           {
             "slug": "antonio-williams",
             "name": "Antonio Williams"
-          },
-          {
-            "slug": "luke-mccaffrey",
-            "name": "Luke McCaffrey"
           },
           {
             "slug": "treylon-burks",
