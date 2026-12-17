@@ -11,21 +11,6 @@
     "publishedAt": "2026-12-07T20:03:58.000Z",
     "collectedAt": "2026-12-07T21:05:47.320Z"
   },
-  "social-49c487e47cea": {
-    "id": "social-49c487e47cea",
-    "url": "https://x.com/Commanders/status/2130014488917319744",
-    "text": "a moment for the fans who showed out in Nashville 🫶",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/746/636/872/633/332/original/e0dbacee5431c6ec.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/746/636/969/665/819/original/e6fb365154f39df5.jpg"
-    ],
-    "publishedAt": "2026-12-07T19:00:02.000Z",
-    "collectedAt": "2026-12-07T21:05:47.320Z"
-  },
   "social-392aa923c516": {
     "id": "social-392aa923c516",
     "url": "https://x.com/JPFinlayNBCS/status/2130034618292383751",
@@ -86,18 +71,6 @@
     "publishedAt": "2026-12-07T20:05:00.000Z",
     "collectedAt": "2026-12-07T21:05:49.251Z"
   },
-  "social-072b1e0c936e": {
-    "id": "social-072b1e0c936e",
-    "url": "https://x.com/JPFinlayNBCS/status/2130002774146584985",
-    "text": "Mike McDaniel and Dan Quinn are long-time close friends. Mike McDaniel is now available. Dan Quinn's offense is best described as inconsistent. 05/mike-mcdaniel-forever-indebted-dan-quinn-sobriety-fight",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-07T18:13:29.000Z",
-    "collectedAt": "2026-12-07T21:05:49.251Z"
-  },
   "social-1e779b5e0dfd": {
     "id": "social-1e779b5e0dfd",
     "url": "https://x.com/john_keim/status/2130031523709468800",
@@ -108,30 +81,6 @@
     "sourceKey": "@john_keim",
     "images": [],
     "publishedAt": "2026-12-07T20:07:43.000Z",
-    "collectedAt": "2026-12-07T21:05:51.320Z"
-  },
-  "social-8e44bf9b0ad3": {
-    "id": "social-8e44bf9b0ad3",
-    "url": "https://x.com/john_keim/status/2130003619214774684",
-    "text": "@NickiJhabvala@twitter.com It has not been a fun decade on O here. The last two weeks have been brutal in particular.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-07T18:16:51.000Z",
-    "collectedAt": "2026-12-07T21:05:51.320Z"
-  },
-  "social-7fd95120d060": {
-    "id": "social-7fd95120d060",
-    "url": "https://x.com/john_keim/status/2129997271823782037",
-    "text": "In the first half of games, Washington's offense ranks 25th in scoring and 27th in yards. In the second half, Washington's offense ranks eighth in scoring and seventh in yards.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-07T17:51:37.000Z",
     "collectedAt": "2026-12-07T21:05:51.320Z"
   },
   "social-6ce65bebd00d": {
@@ -170,18 +119,6 @@
     "publishedAt": "2026-12-07T20:05:31.000Z",
     "collectedAt": "2026-12-07T21:05:52.420Z"
   },
-  "social-3b47cb28cbd6": {
-    "id": "social-3b47cb28cbd6",
-    "url": "https://x.com/BenStandig/status/2129993138588794899",
-    "text": "Andy Dalton is the likely QB replacement in Atlanta. The Falcons visit Washington in Week 15. I understand that nothing matters anymore after yesterday's loss. Just sharing.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-07T17:35:12.000Z",
-    "collectedAt": "2026-12-07T21:05:52.420Z"
-  },
   "social-14cce6f0aa19": {
     "id": "social-14cce6f0aa19",
     "url": "https://x.com/tashanreed/status/2130033763489063338",
@@ -204,18 +141,6 @@
     "sourceKey": "@tashanreed",
     "images": [],
     "publishedAt": "2026-12-07T20:05:04.000Z",
-    "collectedAt": "2026-12-07T21:05:54.393Z"
-  },
-  "social-0eb4f898b88f": {
-    "id": "social-0eb4f898b88f",
-    "url": "https://x.com/tashanreed/status/2129988288630907369",
-    "text": "The #Commanders went with soft coverage on a decisive third down, and it came back to bite them late in their loss to the Titans.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-07T17:15:55.000Z",
     "collectedAt": "2026-12-07T21:05:54.393Z"
   },
   "social-4a1883a09d30": {
