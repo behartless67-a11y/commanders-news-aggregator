@@ -1,88 +1,4 @@
 {
-  "social-06e29fc71534": {
-    "id": "social-06e29fc71534",
-    "url": "https://x.com/Commanders/status/2130030576480522652",
-    "text": "LIVE: HC Dan Quinn speaks to the media zzR",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-12-07T20:03:58.000Z",
-    "collectedAt": "2026-12-07T21:05:47.320Z"
-  },
-  "social-392aa923c516": {
-    "id": "social-392aa923c516",
-    "url": "https://x.com/JPFinlayNBCS/status/2130034618292383751",
-    "text": "Dan Quinn said the run game design is collaborative across the offense with OL and RB coaches",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-07T20:20:01.000Z",
-    "collectedAt": "2026-12-07T21:05:49.250Z"
-  },
-  "social-a3877290ba99": {
-    "id": "social-a3877290ba99",
-    "url": "https://x.com/JPFinlayNBCS/status/2130034115357389156",
-    "text": "This was interesting bc Lynn no longer has the title on the team website",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-07T20:18:01.000Z",
-    "collectedAt": "2026-12-07T21:05:49.251Z"
-  },
-  "social-0150f78e5eb8": {
-    "id": "social-0150f78e5eb8",
-    "url": "https://x.com/JPFinlayNBCS/status/2130032196043866513",
-    "text": "Dan Quinn says he saw blocking problems going through the film from the Titans game - \"this time of the season you expect the execution to be better\"",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-07T20:10:24.000Z",
-    "collectedAt": "2026-12-07T21:05:49.251Z"
-  },
-  "social-98bd2cdb9c15": {
-    "id": "social-98bd2cdb9c15",
-    "url": "https://x.com/JPFinlayNBCS/status/2130031390175432972",
-    "text": "Dan Quinn said it might be too late to bring in an offensive consultant and adds: We're 10 months into this system, I expect us to execute.",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-07T20:07:12.000Z",
-    "collectedAt": "2026-12-07T21:05:49.251Z"
-  },
-  "social-fa950d9da7fd": {
-    "id": "social-fa950d9da7fd",
-    "url": "https://x.com/JPFinlayNBCS/status/2130030838767116643",
-    "text": "\"Good news\" on Jayden Daniels' MRI and he should practice this week to get ready for Houston, per Dan Quinn",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-07T20:05:00.000Z",
-    "collectedAt": "2026-12-07T21:05:49.251Z"
-  },
-  "social-1e779b5e0dfd": {
-    "id": "social-1e779b5e0dfd",
-    "url": "https://x.com/john_keim/status/2130031523709468800",
-    "text": "Dan Quinn said good news on Jayden Daniels: MRI came back clean. Plan right now is to practice and prep for Houston.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-07T20:07:43.000Z",
-    "collectedAt": "2026-12-07T21:05:51.320Z"
-  },
   "social-6ce65bebd00d": {
     "id": "social-6ce65bebd00d",
     "url": "https://x.com/BenStandig/status/2130043328641347772",
@@ -106,80 +22,6 @@
     "images": [],
     "publishedAt": "2026-12-07T20:40:32.000Z",
     "collectedAt": "2026-12-07T21:05:52.420Z"
-  },
-  "social-70830a70eb8c": {
-    "id": "social-70830a70eb8c",
-    "url": "https://x.com/BenStandig/status/2130030968081678795",
-    "text": "Jayden Daniels will prepare this week for Washington’s game Sunday, per Dan Quinn. MRI clean on injured ankle",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-07T20:05:31.000Z",
-    "collectedAt": "2026-12-07T21:05:52.420Z"
-  },
-  "social-14cce6f0aa19": {
-    "id": "social-14cce6f0aa19",
-    "url": "https://x.com/tashanreed/status/2130033763489063338",
-    "text": "When asked whether Daniels will play against the Texans, Quinn said the #Commanders are planning for him to be good to go. He acknowledged there could be some limitations, but he should play barring a setback.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-07T20:16:37.000Z",
-    "collectedAt": "2026-12-07T21:05:54.393Z"
-  },
-  "social-cc01e602cc50": {
-    "id": "social-cc01e602cc50",
-    "url": "https://x.com/tashanreed/status/2130030855506600022",
-    "text": "#Commanders HC Dan Quinn said the MRI on QB Jayden Daniels' ankle came back clean. He'll practice this week.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-07T20:05:04.000Z",
-    "collectedAt": "2026-12-07T21:05:54.393Z"
-  },
-  "social-4a1883a09d30": {
-    "id": "social-4a1883a09d30",
-    "url": "https://x.com/AdamSchefter/status/2130031349947887764",
-    "text": "Commanders HC Dan Quinn said the MRI on Jayden Daniels’ ankle was clean. The plan is for him to practice this week in preparation for Houston.",
-    "handle": "AdamSchefter",
-    "author": "Adam Schefter",
-    "label": "ESPN",
-    "sourceKey": "@AdamSchefter",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/746/844/741/696/591/original/b4e936a4679ddb41.jpg"
-    ],
-    "publishedAt": "2026-12-07T20:07:02.000Z",
-    "collectedAt": "2026-12-07T21:05:56.882Z"
-  },
-  "social-feffe014f0c6": {
-    "id": "social-feffe014f0c6",
-    "url": "https://x.com/RapSheet/status/2130031195698168262",
-    "text": "The #Commanders got good news on Jayden Daniels' MRI and he'll prepare this week to play on Sunday in a big one for Washington.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "",
-    "sourceKey": "@RapSheet",
-    "images": [],
-    "publishedAt": "2026-12-07T20:06:25.000Z",
-    "collectedAt": "2026-12-07T21:05:58.523Z"
-  },
-  "social-e51808240499": {
-    "id": "social-e51808240499",
-    "url": "https://x.com/RapSheet/status/2130030349413703709",
-    "text": "From The Aftermath: The #Chargers fire OC Mike McDaniel, plus info on injuries to Jayden Daniels and Michael Penix Jr.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "NFL Network",
-    "sourceKey": "@RapSheet",
-    "images": [],
-    "publishedAt": "2026-12-07T20:03:04.000Z",
-    "collectedAt": "2026-12-07T21:05:58.523Z"
   },
   "social-e325d9060f5c": {
     "id": "social-e325d9060f5c",
@@ -5241,5 +5083,229 @@
     "images": [],
     "publishedAt": "2026-12-17T12:01:00.000Z",
     "collectedAt": "2026-12-17T15:06:36.370Z"
+  },
+  "social-6f8e4c424f14": {
+    "id": "social-6f8e4c424f14",
+    "url": "https://x.com/Commanders/status/2133622695665250773",
+    "text": "John Bates is CLUTCH 💪 @jjohnbates@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-17T17:57:46.000Z",
+    "collectedAt": "2026-12-17T20:34:39.664Z"
+  },
+  "social-9ac13c92b1f9": {
+    "id": "social-9ac13c92b1f9",
+    "url": "https://x.com/Commanders/status/2133609417598017780",
+    "text": "and that's for Terry 🫣🥹 #ProBowlVote + @frankluvu7@twitter.com @NWFCU@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-17T17:05:00.000Z",
+    "collectedAt": "2026-12-17T20:34:39.664Z"
+  },
+  "social-e64dfa700382": {
+    "id": "social-e64dfa700382",
+    "url": "https://x.com/Commanders/status/2133594508587860046",
+    "text": "duh #ProBowlVote + @sonnystyles_@twitter.com",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/802/509/537/021/591/original/ec1a0b1c02186c2b.jpg"
+    ],
+    "publishedAt": "2026-12-17T16:05:45.000Z",
+    "collectedAt": "2026-12-17T20:34:39.664Z"
+  },
+  "social-643e46d09a41": {
+    "id": "social-643e46d09a41",
+    "url": "https://x.com/Commanders/status/2133593903538278738",
+    "text": "LIVE: OC David Blough speaks to the media before practice Wpy",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-17T16:03:21.000Z",
+    "collectedAt": "2026-12-17T20:34:39.664Z"
+  },
+  "social-6b65fe455dbd": {
+    "id": "social-6b65fe455dbd",
+    "url": "https://x.com/Commanders/status/2133588439052222474",
+    "text": "LIVE: DC Daronte Jones speaks to the media before practice NJA",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-17T15:41:38.000Z",
+    "collectedAt": "2026-12-17T20:34:39.664Z"
+  },
+  "social-972f27f675b9": {
+    "id": "social-972f27f675b9",
+    "url": "https://x.com/JPFinlayNBCS/status/2133642674792218952",
+    "text": "Amik Robertson says he tries to bring energy and aggression every week. I’d say he does.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-17T19:17:09.000Z",
+    "collectedAt": "2026-12-17T20:34:40.640Z"
+  },
+  "social-6903316c8183": {
+    "id": "social-6903316c8183",
+    "url": "https://x.com/JPFinlayNBCS/status/2133630699252932959",
+    "text": "The reality of the Commanders WR situation is they will call at least 1 practice squad WR up this week vs Atlanta. Dyami will not play which at best means 4 healthy WRs on the active, and that includes Antonio Williams if he can go. If he cant go, that's 3 active WRs. Could need 2 practice squad WRs.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/803/083/193/683/377/original/56cf27d18726ddd9.jpg"
+    ],
+    "publishedAt": "2026-12-17T18:29:34.000Z",
+    "collectedAt": "2026-12-17T20:34:40.640Z"
+  },
+  "social-a304d25ac9ab": {
+    "id": "social-a304d25ac9ab",
+    "url": "https://x.com/JPFinlayNBCS/status/2133611085651410997",
+    "text": "Commanders OC David Blough on Washington's red zone struggles vs Houston: \"When we're standing on that goal line we've got to 7...It starts with me.\"",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-17T17:11:38.000Z",
+    "collectedAt": "2026-12-17T20:34:40.640Z"
+  },
+  "social-97ba2172a300": {
+    "id": "social-97ba2172a300",
+    "url": "https://x.com/JPFinlayNBCS/status/2133586656720486698",
+    "text": "It's wild to look at the offense/defense splits for the Cowboys.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/802/387/644/326/510/original/e51fb26ea801c353.png"
+    ],
+    "publishedAt": "2026-12-17T15:34:33.000Z",
+    "collectedAt": "2026-12-17T20:34:40.640Z"
+  },
+  "social-937a67137263": {
+    "id": "social-937a67137263",
+    "url": "https://x.com/john_keim/status/2133614246214995985",
+    "text": "WR Brandon Aiyuk is not practicing during the portion open to the media. On Wednesday when we left practice he was being stretched by an athletic trainer as others ran routes.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-17T17:24:11.000Z",
+    "collectedAt": "2026-12-17T20:34:41.979Z"
+  },
+  "social-e1a142bbcabf": {
+    "id": "social-e1a142bbcabf",
+    "url": "https://x.com/john_keim/status/2133611235275047338",
+    "text": "WR Antonio Williams is not practicing today. Was a pre-planned day of recovery. Expected back on the field Friday.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-17T17:12:13.000Z",
+    "collectedAt": "2026-12-17T20:34:41.979Z"
+  },
+  "social-6257a18452a6": {
+    "id": "social-6257a18452a6",
+    "url": "https://x.com/BenStandig/status/2133654359439212799",
+    "text": "Sources say this feed is live on Spotify. Like the Wizards, learning how to win over here.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-17T20:03:35.000Z",
+    "collectedAt": "2026-12-17T20:34:43.458Z"
+  },
+  "social-3932c526542e": {
+    "id": "social-3932c526542e",
+    "url": "https://x.com/BenStandig/status/2133629176091693133",
+    "text": "Giants lose their starting center for the season.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-17T18:23:31.000Z",
+    "collectedAt": "2026-12-17T20:34:43.458Z"
+  },
+  "social-ea2004a3a503": {
+    "id": "social-ea2004a3a503",
+    "url": "https://x.com/BenStandig/status/2133617110299377690",
+    "text": "Update: Brandon Aiyuk wasn't spotted by reporters at the top of Thursday's practice.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-17T17:35:34.000Z",
+    "collectedAt": "2026-12-17T20:34:43.459Z"
+  },
+  "social-1147af780db3": {
+    "id": "social-1147af780db3",
+    "url": "https://x.com/BenStandig/status/2133611183177605173",
+    "text": "WR Antonio Williams (meniscus surgery) is not practicing today. This is a pre-planned decision, not in relation to participating yesterday, per the team. He is expected back out there tomorrow.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-17T17:12:01.000Z",
+    "collectedAt": "2026-12-17T20:34:43.459Z"
+  },
+  "social-777e0933d67e": {
+    "id": "social-777e0933d67e",
+    "url": "https://x.com/tashanreed/status/2133658133964771686",
+    "text": "Will the #Commanders make the playoffs? @10zJohnson@twitter.com and I had went back and forth on the latest episode of The Tashan Reed Show: p-229310522?r=1gwknd&utm_medium=ios&utm_source=notes-share-action",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-17T20:18:35.000Z",
+    "collectedAt": "2026-12-17T20:34:44.874Z"
+  },
+  "social-aee93c27bf0c": {
+    "id": "social-aee93c27bf0c",
+    "url": "https://x.com/BowTieSportsGuy/status/2133643129068625958",
+    "text": "PODCAST: A look at Dan Quinn, Jayden Daniels and the Washington #Commanders , who will host the #Falcons at 1 p.m. Sunday at Northwest Stadium in Landover, Md. ast-a-look-at-dan-quinn-jayden-daniels-and-the-washington-commanders-mxrxrlem",
+    "handle": "BowTieSportsGuy",
+    "author": "D. Orlando Ledbetter",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-17T19:18:57.000Z",
+    "collectedAt": "2026-12-17T20:34:57.200Z"
+  },
+  "social-80b0cf3f8a77": {
+    "id": "social-80b0cf3f8a77",
+    "url": "https://x.com/BowTieSportsGuy/status/2133582142924001580",
+    "text": "Listen to the latest podcast on Apple Podcast -- A look at Dan Quinn, Jayden Daniels and the #Commanders , who play the #Falcons on Sunday. w/bowtiesportsguy/episodes/Bow-Tie-Sports-Podcast----A-look-at-Dan-Quinn--Jayden-Daniels-and-the-Washington-Commanders-e3ubag9",
+    "handle": "BowTieSportsGuy",
+    "author": "D. Orlando Ledbetter",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/802/317/434/518/376/original/1e37ea756324df0b.jpg"
+    ],
+    "publishedAt": "2026-12-17T15:16:37.000Z",
+    "collectedAt": "2026-12-17T20:34:57.200Z"
   }
 }
