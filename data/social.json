@@ -5324,5 +5324,69 @@
     "images": [],
     "publishedAt": "2026-12-17T10:41:59.000Z",
     "collectedAt": "2026-12-17T11:05:45.024Z"
+  },
+  "social-ea3e8c8e9fa3": {
+    "id": "social-ea3e8c8e9fa3",
+    "url": "https://x.com/Commanders/status/2133570414345642288",
+    "text": "One week at a time @NWFCU@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/802/138/349/717/010/original/f0adb50d8abf5f5f.jpg"
+    ],
+    "publishedAt": "2026-12-17T14:30:01.000Z",
+    "collectedAt": "2026-12-17T15:06:30.585Z"
+  },
+  "social-bff50adfc98f": {
+    "id": "social-bff50adfc98f",
+    "url": "https://x.com/Commanders/status/2133555316423848061",
+    "text": "UCEEEEE 🗣️ #ProBowlVote @frankluvu7@twitter.com @NWFCU@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-17T13:30:01.000Z",
+    "collectedAt": "2026-12-17T15:06:30.585Z"
+  },
+  "social-9e4878e8797c": {
+    "id": "social-9e4878e8797c",
+    "url": "https://x.com/john_keim/status/2133545908273098825",
+    "text": "On video with a midweek report. Sonny Styles, Antonio Williams, Brandon Aiyuk and his status and more. @ESPNRichmond@twitter.com",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-17T12:52:38.000Z",
+    "collectedAt": "2026-12-17T15:06:33.105Z"
+  },
+  "social-eb56238e23f0": {
+    "id": "social-eb56238e23f0",
+    "url": "https://x.com/BenStandig/status/2133538906414972944",
+    "text": "🏀 Really enjoyed talking Wizards big picture with @eric_shap@twitter.com : - Uncertain present v. bright future - Alex Sarr, enigma or asset? - What talkers gets wrong (and right) about Trae Young - Anthony Davis angles - The Deni Avdjia trade-AJ Dybantsa tie - More separating-wizards-fact-from-fiction?r=5rru9i",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/801/651/919/522/285/original/81dc2c1ee4cc7160.jpg"
+    ],
+    "publishedAt": "2026-12-17T12:24:49.000Z",
+    "collectedAt": "2026-12-17T15:06:34.957Z"
+  },
+  "social-ee0966f1638e": {
+    "id": "social-ee0966f1638e",
+    "url": "https://x.com/tashanreed/status/2133532913555870163",
+    "text": "The #Commanders have played up and down to their opponents in 2026. Against losing teams, they're 26th in the NFL in win %. Facing opponents with a winning record, Washington is 7th in win %. Can they break that trend against the Falcons? /12/16/commanders-play-up-down-their-opponents-can-they-break-trend/",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-17T12:01:00.000Z",
+    "collectedAt": "2026-12-17T15:06:36.370Z"
   }
 }
