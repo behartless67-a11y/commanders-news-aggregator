@@ -1,16 +1,4 @@
 {
-  "hogs-haven-a6981313b7f9": {
-    "id": "hogs-haven-a6981313b7f9",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-analysis/452802/stefon-diggs-jayden-daniels-eagles-commanders-best-performers-week-8",
-    "title": "Stefon Diggs, Jayden Daniels among best Commanders from Week 8 win",
-    "excerpt": "Another victory means it is time to crown the Boss Hog of the week. Marcus Mariota took home the crown following a Week 3 win over Seattle , so let us see where the votes swing today. \n\n As a quick reminder of the rules: each week represents a standalone vote. At the end of the year, I will tally up all the weekly winners to crown the official, definitive Boss Hog of the Season. \n\n Without further ado, let us look at the standout performers. Here is your first nominee for this week’s award…",
-    "publishedAt": "2026-11-03T11:00:00.000Z",
-    "collectedAt": "2026-11-03T11:56:46.283Z"
-  },
   "riggos-rag-cc27b648074c": {
     "id": "riggos-rag-cc27b648074c",
     "sourceId": "riggos-rag",
@@ -16954,5 +16942,29 @@
     "excerpt": "Washington Commanders wide receivers Antonio Williams and Brandon Aiyuk missed Thursday’s practice, as Aiyuk’s Commanders debut looms .\n\n Williams, who suffered a meniscus injury in Week 12 against the Arizona Cardinals, was a planned DNP on Thursday , the Athletic’s Nicki Jhabvala reported. The 22-year-old returned to practice Wednesday as a limited participant. Williams has not been placed on Injured Reserve after the Commanders learned his recovery would take weeks rather than months.…",
     "publishedAt": "2026-12-18T03:09:30.000Z",
     "collectedAt": "2026-12-18T05:25:45.766Z"
+  },
+  "riggos-rag-54ffd94b3361": {
+    "id": "riggos-rag-54ffd94b3361",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-news-roundup-brandon-aiyuk-absence-amik-robertson-fight",
+    "title": "Commanders news roundup: Brandon Aiyuk absence, Amik Robertson's fight, and more",
+    "excerpt": "Catch up on all the latest Washington Commanders news as we get closer to their crucial Week 15 game against the Atlanta Falcons.",
+    "publishedAt": "2026-12-18T11:00:01.000Z",
+    "collectedAt": "2026-12-18T11:05:36.008Z"
+  },
+  "athletic-commanders-e0ddbcce6dfa": {
+    "id": "athletic-commanders-e0ddbcce6dfa",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7871110/2026/12/18/lucas-patrick-commanders-snaps-center-nfl",
+    "title": "He's struggling with simple snaps. He still thinks center is 'the best position in football'",
+    "excerpt": "Lucas Patrick's responsibilities aren't only to deliver the ball to the quarterback. But that's what fans see first.",
+    "publishedAt": "2026-12-18T11:00:34.000Z",
+    "collectedAt": "2026-12-18T11:05:38.499Z"
   }
 }

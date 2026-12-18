@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T05:26:57.643Z",
+  "fetchedAt": "2026-12-18T11:06:52.023Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8657,12 +8657,14 @@
       "home": {
         "abbr": "LAC",
         "flags": 9,
-        "yards": 47
+        "yards": 47,
+        "points": 4.98
       },
       "away": {
         "abbr": "SF",
         "flags": 5,
-        "yards": 41
+        "yards": 41,
+        "points": 3.46
       }
     }
   }
