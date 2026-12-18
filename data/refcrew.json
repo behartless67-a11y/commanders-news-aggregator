@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T01:07:20.997Z",
+  "fetchedAt": "2026-12-18T05:26:57.643Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8647,6 +8647,22 @@
         "flags": 7,
         "yards": 62,
         "points": 2.56
+      }
+    },
+    "401873124": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-18T01:15Z",
+      "referee": "Adrian Hill",
+      "home": {
+        "abbr": "LAC",
+        "flags": 9,
+        "yards": 47
+      },
+      "away": {
+        "abbr": "SF",
+        "flags": 5,
+        "yards": 41
       }
     }
   }
