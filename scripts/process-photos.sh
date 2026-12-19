@@ -109,6 +109,11 @@ PHOTOS=(
   # from the group chat with his OK. Cropped off the cluttered vanity on the
   # left; the TV, the mirror and the toilet are the joke, so they stay.
   "chris-bathroom|$DESKTOP/chris-bathroom.jpg|3854:5712:430:0|contrast=1.04:saturation=1.04|-"
+  # Jesse in Minnesota, 2019 (the fan profile, "Jesse, Amsterdam, and the 2 A.M.
+  # Kickoff"). He emailed it for the profile on Dec 18, 2026. The output was
+  # added by hand and the original stays in the email, so this row only keeps
+  # the dimensions.json entry (see the skip branch below).
+  "jesse-minnesota|$DESKTOP/jesse-minnesota.jpg|-|-|-"
   # Header backdrops (config/hero-images.js). The header is a very wide,
   # short band, about 5:1 on a desktop, so each is cut to a 3:1 strip: wide
   # enough to fill it, with vertical room left over for the slow drift in

@@ -385,6 +385,8 @@ Updates once daily at 1am Eastern. No AI blog, no newsletter, no live blog — j
 
 **Added October 2026, from what r/Commanders reads:** The Athletic's whole Commanders section (filtered, since it carries league-wide power rankings too; Nicki's own pieces keep her byline because her feed is listed first), Bullock's Film Room (Mark Bullock's Substack film reviews), and Beltway Football (JP Finlay and Mitch Tischler's Monumental Sports Network show, each new episode).
 
+**Added December 2026:** NBC4 Washington (the station's Commanders tag feed, mostly straight local news), the John Keim Report (his own podcast, each episode a card, since ESPN's feed is closed to scripts) and The Hog Sty (a small fan blog and podcast; everything but their college-sports business show). Four shows went on the Podcasts page the same day, as Spotify players: Take Command, John Keim Report, Trap or Dive and The Al Galdi Podcast. Three of those can't be river sources because their feeds have no page per episode to link to.
+
 **National sources** (filtered to Commanders-relevant only): Pro Football Talk, ESPN, Yahoo Sports, CBS Sports
 
 **Social/ticker** (beat reporters via a Mastodon bridge, because X has no usable free read API): JP Finlay, Ben Standig, John Keim, Tashan Reed, Scott Abraham, Nicki Jhabvala, and the team account

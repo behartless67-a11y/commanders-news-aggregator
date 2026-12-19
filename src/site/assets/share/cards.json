@@ -97,6 +97,13 @@
     "alt": "The headline \"28-20 Us, Because I'm a Full-Fledged Masochist\" over a photo, with The Burgundy Wire logo.",
     "clean": "share/clean-original-a-full-fledged-masochist.jpg"
   },
+  "original-a-holiday-tradition": {
+    "file": "share/original-a-holiday-tradition.jpg",
+    "w": 1200,
+    "h": 630,
+    "alt": "The headline \"30-17 Us. Again. It's a Holiday Tradition Now.\" over a photo, with The Burgundy Wire logo.",
+    "clean": "share/clean-original-a-holiday-tradition.jpg"
+  },
   "original-because-i-said-so": {
     "file": "share/original-because-i-said-so.jpg",
     "w": 1200,

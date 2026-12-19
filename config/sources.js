@@ -37,6 +37,9 @@
  *                  episode is the breakdown and the rest are news)
  *   filmRoomLabel  optional; the line the Film Room shows under each item
  *                  (defaults to the source name)
+ *   skip           optional; a RegExp, and any item whose title matches is
+ *                  dropped even from an alwaysRelevant source (one off-topic
+ *                  series on a site that is otherwise all Commanders)
  *   enabled        set false to park a source without deleting its config
  */
 
@@ -181,9 +184,9 @@ export const SOURCES = [
     url: 'https://rss.art19.com/beltway-football',
   },
   {
-    // The team's own YouTube uploads — press conferences, camp clips. Worth
-    // having because commanders.com's text feed has gone stale upstream, so
-    // this is currently the only first-party source still publishing.
+    // The team's own YouTube uploads: press conferences, camp clips. Added
+    // while commanders.com's text feed was stale; that feed is publishing
+    // again as of 2026-12-17, so the team now has two first-party sources.
     id: 'commanders-youtube',
     name: 'Commanders (YouTube)',
     homepage: 'https://www.youtube.com/@Commanders',
@@ -218,6 +221,60 @@ export const SOURCES = [
     alwaysRelevant: true,
     enabled: true,
     url: 'https://wjla.com/sports/washington-commanders.rss',
+  },
+  {
+    // NBC's DC station. The tag feed is its Commanders coverage only (46 of
+    // 50 titles named the team on 2026-12-18, the rest were stadium and
+    // ownership stories). Slower than the blogs, a couple of items a week, a
+    // lot of it AP game stories, which is the point: straight local news.
+    // Standard WordPress feed, robots.txt allows it.
+    id: 'nbc4-washington',
+    name: 'NBC4 Washington',
+    homepage: 'https://www.nbcwashington.com/washington-commanders/',
+    category: 'team',
+    collector: 'rss',
+    alwaysRelevant: true,
+    enabled: true,
+    url: 'https://www.nbcwashington.com/tag/washington-commanders/feed/',
+  },
+  {
+    // John Keim's own podcast. He is ESPN's Commanders reporter and ESPN's
+    // feed is closed to scripts (see espn-nfl below), so this is how his
+    // reporting reaches the river. About five episodes a week, each with its
+    // own page on bleav.com, every one about the team. Feed found through
+    // Apple's podcast directory, confirmed 2026-12-18.
+    //
+    // Looked at the same day and left out of the river: Take Command, Trap or
+    // Dive and The Al Galdi Podcast. Their feeds are fine for a podcast app
+    // but carry no page per episode (no link at all, the show's YouTube
+    // channel, and a publisher admin URL), so a card would have nowhere to
+    // go. They are embedded on the Podcasts page instead.
+    id: 'keim-report',
+    name: 'John Keim Report',
+    homepage: 'https://bleav.com/shows/john-keim-report/',
+    category: 'team',
+    collector: 'rss',
+    alwaysRelevant: true,
+    enabled: true,
+    url: 'https://feeds.simplecast.com/kSOAGvW5',
+  },
+  {
+    // A small fan-run Commanders blog and podcast: game previews, drive-by-
+    // drive recaps, reaction posts, about five a week. Trusted whole, not
+    // filtered: they write "Washington" where the keyword filter wants
+    // "Commanders", so filtering dropped the game previews and kept only two
+    // posts in ten. The one series left out is "It's Just Business", their
+    // show on the business of college sports. WordPress feed, robots.txt
+    // allows it.
+    id: 'hog-sty',
+    name: 'The Hog Sty',
+    homepage: 'https://www.thehogsty.com/',
+    category: 'team',
+    collector: 'rss',
+    alwaysRelevant: true,
+    skip: /^it.s just business/i,
+    enabled: true,
+    url: 'https://www.thehogsty.com/feed/',
   },
 
   // ------------------------------------------------------------- league

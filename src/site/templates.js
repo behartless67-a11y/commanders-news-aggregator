@@ -781,6 +781,26 @@ const PODCASTS = [
     slug: 'all-ears-nbcs-washington-commanders-podcast-with-jp-finlay',
     description: "NBC Sports Washington's JP Finlay covering the Commanders, from a beat reporter who's in the building every day rather than a national or ex-player angle.",
   },
+  {
+    name: 'Take Command',
+    id: '4UWnlDoiK5HIlWnvQq0Fam',
+    description: "106.7 The Fan's Grant Paulsen and former Washington tight end Logan Paulsen. The film review after every game is the one to start with: eight NFL seasons of knowing what the tight end was supposed to do on that play.",
+  },
+  {
+    name: 'John Keim Report',
+    id: '0h5ONyL5lvKZ4nz9kZvWmd',
+    description: "ESPN's John Keim has covered this team since the 1990s. Midweek reports, player interviews and his notes after every game, straight from the reporter most of the other shows end up quoting.",
+  },
+  {
+    name: 'Trap or Dive',
+    id: '503RLnnXDKyvaM2XSQE7GI',
+    description: 'Jamual Forrest and his co-host with a preview before every game and a recap after it. A fan of the home team who still tells you what he really thinks.',
+  },
+  {
+    name: 'The Al Galdi Podcast',
+    id: '1MSZZQzR08bvfR2gkRdGzF',
+    description: 'A weekday DC sports show that spends most of football season on the Commanders, with the Nationals, Capitals and Wizards in the mix. Regular guests include film analyst Mark Bullock.',
+  },
 ];
 
 /** Both Spotify and Apple ship a public, key-free embed iframe — no scraping, same reasoning as the schedule/betting widgets pulling from public endpoints. */
@@ -791,7 +811,10 @@ function podcastEmbed(p) {
     // it. 450 is the one height confirmed (by eye, in a real browser) to
     // flip this embed into a wide two-panel episode-list layout; 352 is
     // Spotify's own number and stays well clear of that.
-    return `<iframe src="https://embed.podcasts.apple.com/us/podcast/${p.slug}/id${p.id}?theme=dark" title="${escapeHtml(p.name)}" width="100%" height="352" style="width:100%;overflow:hidden;background:transparent;" frameborder="0" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" allow="autoplay *; encrypted-media *; clipboard-write" loading="lazy"></iframe>`;
+    // color-scheme:light is what keeps the space under Apple's player from
+    // painting white: the page is color-scheme dark, Apple's document is
+    // light, and a browser gives a mismatched iframe an opaque white canvas.
+    return `<iframe src="https://embed.podcasts.apple.com/us/podcast/${p.slug}/id${p.id}?theme=dark" title="${escapeHtml(p.name)}" width="100%" height="352" style="width:100%;overflow:hidden;background:transparent;color-scheme:light;" frameborder="0" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" allow="autoplay *; encrypted-media *; clipboard-write" loading="lazy"></iframe>`;
   }
   return `<iframe src="https://open.spotify.com/embed/show/${p.id}?utm_source=generator" title="${escapeHtml(p.name)}" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
 }

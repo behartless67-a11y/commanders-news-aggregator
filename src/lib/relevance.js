@@ -92,6 +92,8 @@ export function relevanceSignal(text) {
  * regex per source.
  */
 export function isRelevant(source, item, rosterIndex = null) {
+  // A source's own opt-out: titles it publishes that aren't about the team.
+  if (source.skip && source.skip.test(item.title || '')) return false;
   if (source.alwaysRelevant) return true;
   const haystack = [item.title, item.url].filter(Boolean).join(' \n ');
   if (relevanceSignal(haystack) !== null) return true;

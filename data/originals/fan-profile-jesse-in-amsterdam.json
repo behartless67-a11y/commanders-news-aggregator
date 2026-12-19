@@ -18,6 +18,7 @@
     "Do the math with me. An 8:15 kickoff here is 2:15 in the morning in Amsterdam. We had three of those in November alone: the Eagles on Sunday night, the Giants on Thursday, the Bengals on Monday. He watches on NFL Game Pass through DAZN. I would like everyone who has ever complained about a 4:25 start to sit with that for a second. Me included.",
     "## He Travels Better Than I Do",
     "Jesse has crossed an ocean for this team more than once. He went to Tampa for a game in 2018 and to Minnesota in 2019. This October he went to London for the Colts game.",
+    "!photo jesse-minnesota",
     "I watched that one from a couch in Charlottesville at 9:30 in the morning and still needed a nap. Jesse was in the building for a 30-13 loss, and two months later he signed his note to me with #HTTC. That's a lifer.",
     "What he wants next is a true home game. He says that as soon as the new stadium is built, he'll travel across the world to see one. Jesse, when that day comes, the first round is on me.",
     "## The Sticker Is Going to Amsterdam",
@@ -25,6 +26,15 @@
     "He's also already on the [Call Your Shot](leaderboard.html) board for Sunday. He has us 31-17 over the Titans. I like him more every paragraph.",
     "If you're reading this from somewhere that isn't here, I want to hear from you too. One sentence is plenty. Dank je wel, Jesse. Hail."
   ],
+  "photos": {
+    "jesse-minnesota": {
+      "file": "jesse-minnesota.jpg",
+      "w": 676,
+      "h": 1200,
+      "alt": "A man stands outside a restaurant looking down at his phone, dressed in Washington gear from head to toe: a burgundy knit team hat, a gold team hoodie, burgundy Washington shorts and striped team socks. A chalkboard sign for weekend drink specials leans against the wall beside him.",
+      "caption": "Jesse in Minnesota for the 2019 game. Hat, hoodie, shorts, socks. He crossed an ocean and dressed like he meant it."
+    }
+  },
   "plug": "Reading from outside the US? <a href=\"abroad.html\">Say hello here</a>. It comes in your language, and every question is optional. <span id=\"abroad-wave-slot\"></span>",
   "status": "published",
   "publishedAt": "2026-12-02T19:50:00.000Z"
