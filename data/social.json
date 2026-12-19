@@ -47,20 +47,6 @@
     "publishedAt": "2026-12-09T16:37:15.000Z",
     "collectedAt": "2026-12-09T17:05:45.420Z"
   },
-  "social-ab0bee5edf14": {
-    "id": "social-ab0bee5edf14",
-    "url": "https://x.com/BenStandig/status/2130653197647622207",
-    "text": "The Commanders’ season isn’t kaput, even after THAT loss, nor is the future bleak. But there’s no need to wait until season’s end to address obvious concerns and assess how Washington reached this crossroads despite having a franchise QB. Nine angles: how-the-commanders-got-here-the-decisions",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/756/553/408/329/868/original/83cc3e74ea2755aa.jpg"
-    ],
-    "publishedAt": "2026-12-09T13:18:02.000Z",
-    "collectedAt": "2026-12-09T17:05:45.420Z"
-  },
   "social-620fff977397": {
     "id": "social-620fff977397",
     "url": "https://x.com/BenStandig/status/2130673229089898801",
@@ -5843,5 +5829,17 @@
     "images": [],
     "publishedAt": "2026-12-19T01:11:56.000Z",
     "collectedAt": "2026-12-19T05:15:17.403Z"
+  },
+  "social-11695f3229a5": {
+    "id": "social-11695f3229a5",
+    "url": "https://x.com/john_keim/status/2134266163844485562",
+    "text": "A really strong conversation, just analysis based on knowledge and not emotion or narratives. Also interesting: Marvin Lewis calling Jones after the Baltimore preseason game: worst football he’s ever seen. Told him his coaches were letting him down Now, no starters were playing of course but that night highlighted to him coaching issues that led to bigger problems. He was right.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-19T12:34:40.000Z",
+    "collectedAt": "2026-12-19T14:12:51.042Z"
   }
 }
