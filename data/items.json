@@ -1,52 +1,4 @@
 {
-  "hogs-haven-60228856af8e": {
-    "id": "hogs-haven-60228856af8e",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-analysis/453040/nfl-trade-deadline-commanders-targets-dorance-armstrong-jonathan-taylor-tony-pollard",
-    "title": "NFL trade deadline: A deep dive into potential Commanders targets",
-    "excerpt": "Once again, Washington finds itself at a familiar crossroads as the NFL trade deadline approaches, trapped in the classic dilemma of whether to buy or sell. However, the internal and external landscape has shifted dramatically. The team’s presumed primary trade target, left guard Quenton Nelson was shipped off to Seattle , while their most valuable trade asset , Daron Payne, was lost for the season after suffering a Jones fracture in his foot. \n\n While most front offices in this precarious…",
-    "publishedAt": "2026-11-04T11:00:00.000Z",
-    "collectedAt": "2026-11-04T11:06:29.520Z"
-  },
-  "athletic-jhabvala-8d818e81d51d": {
-    "id": "athletic-jhabvala-8d818e81d51d",
-    "sourceId": "athletic-jhabvala",
-    "sourceName": "Nicki Jhabvala (The Athletic)",
-    "sourceHomepage": "https://www.nytimes.com/athletic/author/nicki-jhabvala/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7751373/2026/11/04/commanders-trade-deadline-buyers-sellers",
-    "title": "How should the Commanders approach the trade deadline? Here are some options",
-    "excerpt": "The Commanders have disappointed so far, but a weak division has kept their hopes afloat. So how should they approach the trade deadline?",
-    "publishedAt": "2026-11-04T11:00:15.000Z",
-    "collectedAt": "2026-11-04T11:06:32.181Z"
-  },
-  "riggos-rag-c962190d144c": {
-    "id": "riggos-rag-c962190d144c",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/6-overlooked-washington-commanders-growing-harder-replace-injuries-mount",
-    "title": "6 overlooked Commanders players growing harder to replace as injuries mount",
-    "excerpt": "Which overlooked Washington Commanders players are becoming more important as the team continues to navigate troubling injuries?",
-    "publishedAt": "2026-11-04T11:00:04.000Z",
-    "collectedAt": "2026-11-04T12:09:57.649Z"
-  },
-  "yahoo-nfl-5ca5187bc1ab": {
-    "id": "yahoo-nfl-5ca5187bc1ab",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/buyers-sellers-deep-dive-potential-110000302.html",
-    "title": "Buyers or Sellers?: A deep dive into potential Commanders trade deadline targets",
-    "excerpt": "Once again, Washington finds itself at a familiar crossroads as the NFL trade deadline approaches, trapped in the classic dilemma of whether to buy or sell. However, the internal and external landscape has shifted dramatically. The team’s presumed primary trade target, left guard Quenton Nelson was shipped off to Seattle , while their most valuable trade asset , Daron Payne, was lost for the season after suffering a Jones fracture in his foot. \n While most front offices in this precarious…",
-    "publishedAt": "2026-11-04T11:00:00.000Z",
-    "collectedAt": "2026-11-04T12:10:04.564Z"
-  },
   "hogs-haven-bfebb153870c": {
     "id": "hogs-haven-bfebb153870c",
     "sourceId": "hogs-haven",
@@ -16942,5 +16894,17 @@
     "excerpt": "",
     "publishedAt": "2026-12-19T05:05:09.000Z",
     "collectedAt": "2026-12-19T05:15:06.241Z"
+  },
+  "athletic-jhabvala-4205e4bf8a57": {
+    "id": "athletic-jhabvala-4205e4bf8a57",
+    "sourceId": "athletic-jhabvala",
+    "sourceName": "Nicki Jhabvala (The Athletic)",
+    "sourceHomepage": "https://www.nytimes.com/athletic/author/nicki-jhabvala/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7873769/2026/12/19/brandon-aiyuk-commanders-receiver-depth",
+    "title": "Awaiting Brandon Aiyuk, Commanders have quietly found a deep receiving corps",
+    "excerpt": "It’s a far cry from last year, when the Commanders opened with only five receivers on their active roster and lost their top two.",
+    "publishedAt": "2026-12-19T11:01:14.000Z",
+    "collectedAt": "2026-12-19T11:05:45.714Z"
   }
 }
