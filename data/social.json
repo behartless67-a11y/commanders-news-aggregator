@@ -63,18 +63,6 @@
     "publishedAt": "2026-12-09T20:09:52.000Z",
     "collectedAt": "2026-12-09T23:05:44.465Z"
   },
-  "social-74f5650d7d83": {
-    "id": "social-74f5650d7d83",
-    "url": "https://x.com/JPFinlayNBCS/status/2130742184483647730",
-    "text": "New All Ears tonight hit me with mailbag questions s=K_sgapQaQteYwrGd",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-09T19:11:38.000Z",
-    "collectedAt": "2026-12-09T23:05:44.465Z"
-  },
   "social-ced5ab77f821": {
     "id": "social-ced5ab77f821",
     "url": "https://x.com/BenStandig/status/2130790141258076452",
@@ -136,18 +124,6 @@
     "images": [],
     "publishedAt": "2026-12-09T20:12:14.000Z",
     "collectedAt": "2026-12-09T23:05:50.183Z"
-  },
-  "social-5a5677036303": {
-    "id": "social-5a5677036303",
-    "url": "https://x.com/tashanreed/status/2130746693742166048",
-    "text": "We're two weeks from Christmas and we still don't know when the Commanders are playing the Vikings 😂",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-09T19:29:33.000Z",
-    "collectedAt": "2026-12-09T23:05:50.184Z"
   },
   "social-1357c0f0d991": {
     "id": "social-1357c0f0d991",
@@ -5616,5 +5592,34 @@
     "images": [],
     "publishedAt": "2026-12-19T15:06:35.000Z",
     "collectedAt": "2026-12-19T19:05:50.462Z"
+  },
+  "social-d9d12104654b": {
+    "id": "social-d9d12104654b",
+    "url": "https://x.com/Commanders/status/2134367914862219654",
+    "text": "DAY 19! 🦵 #ProBowlVote + @DrewTS7@twitter.com",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/814/668/998/271/140/original/7ae3b263435183ed.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/814/669/067/057/570/original/41b04e8228a6c4b5.jpg"
+    ],
+    "publishedAt": "2026-12-19T19:19:00.000Z",
+    "collectedAt": "2026-12-19T19:50:42.487Z"
+  },
+  "social-a7ccb88adf7f": {
+    "id": "social-a7ccb88adf7f",
+    "url": "https://x.com/RapSheet/status/2134369487801688112",
+    "text": "The #Falcons are activating RB Brian Robinson Jr from Injured Reserve and he’ll play on Sunday against his old team, the #Commanders , sources say.",
+    "handle": "RapSheet",
+    "author": "Ian Rapoport",
+    "label": "",
+    "sourceKey": "@RapSheet",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/814/709/433/311/087/original/1807671be39a7701.jpg"
+    ],
+    "publishedAt": "2026-12-19T19:25:15.000Z",
+    "collectedAt": "2026-12-19T19:50:52.222Z"
   }
 }

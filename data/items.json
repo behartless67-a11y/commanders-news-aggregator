@@ -1,28 +1,4 @@
 {
-  "riggos-rag-5e84e6a4bf3f": {
-    "id": "riggos-rag-5e84e6a4bf3f",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/javon-kinlaw-surgery-leaves-washington-commanders-weighing-expensive-goodbye",
-    "title": "Javon Kinlaw's surgery leaves Commanders weighing an expensive goodbye",
-    "excerpt": "Washington Commanders defensive lineman Javon Kinlaw's season--ending knee surgery leaves general manager Adam Peters weighing the possibility of an expensive goodbye.",
-    "publishedAt": "2026-11-04T19:42:17.000Z",
-    "collectedAt": "2026-11-04T19:46:38.311Z"
-  },
-  "pft-2cf0640c3830": {
-    "id": "pft-2cf0640c3830",
-    "sourceId": "pft",
-    "sourceName": "Pro Football Talk",
-    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
-    "category": "league",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-sign-dt-ricky-barber-to-their-active-roster",
-    "title": "Commanders sign DT Ricky Barber to their active roster",
-    "excerpt": "The Commanders have lost a pair of defensive tackles to season-ending injuries and they added one to help fill out the ranks on Wednesday. \n They announced that they have signed defensive tackle Ricky Barber off of the practice squad. Javon Kinlaw and Daron Payne both landed on injured reserve due to season-ending injuries this week. \n Barber signed with the Commanders as an undrafted free agent in 2025 and appeared in two games. He had five tackles and a sack in that action, but has not been…",
-    "publishedAt": "2026-11-04T19:25:10.000Z",
-    "collectedAt": "2026-11-04T19:46:44.710Z"
-  },
   "hogs-haven-efd3ff049b15": {
     "id": "hogs-haven-efd3ff049b15",
     "sourceId": "hogs-haven",
@@ -17338,5 +17314,29 @@
     "excerpt": "",
     "publishedAt": "2026-12-19T18:30:01.000Z",
     "collectedAt": "2026-12-19T19:05:37.815Z"
+  },
+  "yahoo-nfl-066146aee237": {
+    "id": "yahoo-nfl-066146aee237",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-injury-report-190334705.html",
+    "title": "Falcons vs. Commanders injury report: DeMarcco Hellams questionable to play on Sunday",
+    "excerpt": "ATLANTA, GEORGIA - NOVEMBER 26: Chris Olave #12 of the New Orleans Saints looks to avoid DeMarcco Hellams #37 of the Atlanta Falcons during the first quarter at Mercedes-Benz Stadium on November 26, 2023 in Atlanta, Georgia. (Photo by Todd Kirkland/Getty Images) | Getty Images Greetings, Falcoholics! Another week is in the books as the Atlanta Falcons and Washington Commanders wrapped up their practices. We have been monitoring the heath of both teams all week and now know who will be sidelined…",
+    "publishedAt": "2026-12-19T19:03:34.000Z",
+    "collectedAt": "2026-12-19T19:50:40.866Z"
+  },
+  "yahoo-nfl-068472ace377": {
+    "id": "yahoo-nfl-068472ace377",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/bill-croskey-merritt-among-five-190000369.html",
+    "title": "Bill Croskey-Merritt among five Commanders key to beating the Falcons in vital Week 15 matchup",
+    "excerpt": "The Commanders have yet to secure a decisive victory void of late-game drama, outside a Week 8 win over the Eagles . That hasn’t been their style or their level of play, with too many mistakes or execution downturns to play the elusive complete game. \n The Atlanta Falcons, however, have been getting trounced. They’ve lost by an average of 13.5 points during their six-game losing streak. \n Washington could use a stress-free cruise to victory. That said, Atlanta still employs Bijan Robinson,…",
+    "publishedAt": "2026-12-19T19:00:00.000Z",
+    "collectedAt": "2026-12-19T19:50:40.866Z"
   }
 }
