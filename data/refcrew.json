@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T20:07:16.660Z",
+  "fetchedAt": "2026-12-20T23:37:06.675Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8701,6 +8701,150 @@
         "flags": 4,
         "yards": 25,
         "points": 2.28
+      }
+    },
+    "401873127": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Craig Wrolstad",
+      "home": {
+        "abbr": "WSH",
+        "flags": 5,
+        "yards": 32,
+        "points": 2.91
+      },
+      "away": {
+        "abbr": "ATL",
+        "flags": 6,
+        "yards": 45,
+        "points": -1.31
+      }
+    },
+    "401873128": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Alex Moore",
+      "home": {
+        "abbr": "PIT",
+        "flags": 5,
+        "yards": 50,
+        "points": 0.36
+      },
+      "away": {
+        "abbr": "BAL",
+        "flags": 10,
+        "yards": 75,
+        "points": 5.46
+      }
+    },
+    "401873129": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "John Hussey",
+      "home": {
+        "abbr": "CAR",
+        "flags": 3,
+        "yards": 24,
+        "points": 2.37
+      },
+      "away": {
+        "abbr": "CIN",
+        "flags": 7,
+        "yards": 44,
+        "points": 5.85
+      }
+    },
+    "401873130": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Clete Blakeman",
+      "home": {
+        "abbr": "NYG",
+        "flags": 6,
+        "yards": 74,
+        "points": 7.77
+      },
+      "away": {
+        "abbr": "CLE",
+        "flags": 8,
+        "yards": 71,
+        "points": 5.76
+      }
+    },
+    "401873131": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Alan Eck",
+      "home": {
+        "abbr": "TEN",
+        "flags": 6,
+        "yards": 62,
+        "points": 6.78
+      },
+      "away": {
+        "abbr": "IND",
+        "flags": 5,
+        "yards": 30,
+        "points": 2.23
+      }
+    },
+    "401873132": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Clay Martin",
+      "home": {
+        "abbr": "HOU",
+        "flags": 3,
+        "yards": 35,
+        "points": 4.27
+      },
+      "away": {
+        "abbr": "JAX",
+        "flags": 4,
+        "yards": 40,
+        "points": 2.51
+      }
+    },
+    "401873133": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Ronald Torbert",
+      "home": {
+        "abbr": "GB",
+        "flags": 4,
+        "yards": 40,
+        "points": 2.05
+      },
+      "away": {
+        "abbr": "MIA",
+        "flags": 3,
+        "yards": 20,
+        "points": 1.86
+      }
+    },
+    "401873134": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T18:00Z",
+      "referee": "Shawn Hochuli",
+      "home": {
+        "abbr": "TB",
+        "flags": 4,
+        "yards": 25,
+        "points": 1.77
+      },
+      "away": {
+        "abbr": "NO",
+        "flags": 7,
+        "yards": 76,
+        "points": -0.99
       }
     }
   }
