@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T05:04:47.192Z",
+  "fetchedAt": "2026-12-20T11:06:46.886Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8675,12 +8675,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 6,
-        "yards": 30
+        "yards": 30,
+        "points": 4.4
       },
       "away": {
         "abbr": "SEA",
         "flags": 3,
-        "yards": 20
+        "yards": 20,
+        "points": 2.13
       }
     },
     "401873126": {
@@ -8691,12 +8693,14 @@
       "home": {
         "abbr": "BUF",
         "flags": 7,
-        "yards": 65
+        "yards": 65,
+        "points": 1.68
       },
       "away": {
         "abbr": "CHI",
         "flags": 4,
-        "yards": 25
+        "yards": 25,
+        "points": 2.28
       }
     }
   }
