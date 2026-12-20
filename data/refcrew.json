@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:04:02.462Z",
+  "fetchedAt": "2026-12-20T05:04:47.192Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8665,6 +8665,38 @@
         "flags": 5,
         "yards": 41,
         "points": 3.46
+      }
+    },
+    "401873125": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-19T22:00Z",
+      "referee": "Brad Allen",
+      "home": {
+        "abbr": "PHI",
+        "flags": 6,
+        "yards": 30
+      },
+      "away": {
+        "abbr": "SEA",
+        "flags": 3,
+        "yards": 20
+      }
+    },
+    "401873126": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T01:20Z",
+      "referee": "Carl Cheffers",
+      "home": {
+        "abbr": "BUF",
+        "flags": 7,
+        "yards": 65
+      },
+      "away": {
+        "abbr": "CHI",
+        "flags": 4,
+        "yards": 25
       }
     }
   }
