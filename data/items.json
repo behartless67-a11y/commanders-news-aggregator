@@ -11,18 +11,6 @@
     "publishedAt": "2026-11-05T20:28:26.000Z",
     "collectedAt": "2026-11-05T21:59:50.716Z"
   },
-  "riggos-rag-1885ddb095d6": {
-    "id": "riggos-rag-1885ddb095d6",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/sonny-styles-making-washington-commanders-cornerstone-case-ahead-schedule",
-    "title": "Sonny Styles is making his Commanders cornerstone case way ahead of schedule",
-    "excerpt": "Washington Commanders rookie linebacker Sonny Styles is already cementing his credentials as a franchise cornerstone to build around.",
-    "publishedAt": "2026-11-05T20:00:00.000Z",
-    "collectedAt": "2026-11-05T21:59:52.119Z"
-  },
   "commanders-youtube-7bf651b5e1fe": {
     "id": "commanders-youtube-7bf651b5e1fe",
     "sourceId": "commanders-youtube",
@@ -33,18 +21,6 @@
     "title": "Commanders Defense is CINEMA 📽️ + London Fletcher Sets the Tone for Week 9 vs. Rams | Command Center",
     "excerpt": "",
     "publishedAt": "2026-11-05T21:00:20.000Z",
-    "collectedAt": "2026-11-05T21:59:54.463Z"
-  },
-  "commanders-youtube-cad44fb7ee46": {
-    "id": "commanders-youtube-cad44fb7ee46",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=67GWAc-X-SE",
-    "title": "From Riggo Fan To Chief Of U.S. Space Force: Stories From John Riggins' Biggest Fans",
-    "excerpt": "",
-    "publishedAt": "2026-11-05T20:00:35.000Z",
     "collectedAt": "2026-11-05T21:59:54.463Z"
   },
   "hogs-haven-6b88f992e695": {
@@ -17206,5 +17182,65 @@
     "excerpt": "The Commanders have the first points of Sunday's home game against the Falcons. \n Quarterback Jayden Daniels capped a 96-yard drive with a 13-yard pass to wide receiver Treylon Burks and Washington leads 7-0 with just over five minutes to play in the first half. \n The Commanders took over deep in their own territory after defensive tackle Shy Tuttle batted down a fourth down pass by Falcons quarterback Andy Dalton. The Falcons also tried a pass on third down and that ended up with wide receiver…",
     "publishedAt": "2026-12-20T18:56:59.000Z",
     "collectedAt": "2026-12-20T19:05:42.612Z"
+  },
+  "pft-ab7189f1aa97": {
+    "id": "pft-ab7189f1aa97",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sonny-styles-puts-commanders-up-14-7-with-fumble-return-td",
+    "title": "Sonny Styles puts Commanders up 14-7 with fumble return TD",
+    "excerpt": "It looked like Sunday's game was starting to get away from the Commanders, but their defense came up with a play to swing the momentum back in their favor. \n Cornerback Amik Robertson forced Falcons running back Bijan Robinson to fumble on a third down and rookie linebacker Sonny Styles scooped the ball up while running toward the end zone. No Falcons could stop him and Styles's 57-yard touchdown put Washington up 14-7 at home. \n The play came after the Falcons had tied the game and recovered a…",
+    "publishedAt": "2026-12-20T20:01:59.000Z",
+    "collectedAt": "2026-12-20T20:06:02.655Z"
+  },
+  "pft-6d7e1d9f37f6": {
+    "id": "pft-6d7e1d9f37f6",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-tie-commanders-7-7-on-andy-dalton-td-pass",
+    "title": "Falcons tie Commanders 7-7 on Andy Dalton TD pass",
+    "excerpt": "The Falcons are finally on the board in Washington. \n After being shut out for the first 30 minutes of play, Andy Dalton led the Falcons on an 89-yard touchdown drive on the team's first possession of the second half. The score came on a seven-yard throw to tight end Kyle Pitts. \n Dalton also had Atlanta's biggest gainer of the day when he hooked up with wide receiver Jahan Dotson for a 38-yard pass on the first play of the drive. He's now 7-of-15 for 94 yards and Bijan Robinson has 18 carries…",
+    "publishedAt": "2026-12-20T19:53:55.000Z",
+    "collectedAt": "2026-12-20T20:06:02.655Z"
+  },
+  "pft-ce70f2546cfe": {
+    "id": "pft-ce70f2546cfe",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-lead-falcons-7-0-at-halftime",
+    "title": "Commanders lead Falcons 7-0 at halftime",
+    "excerpt": "The Commanders can move into first place in the NFC East with a win and a Giants loss on Sunday and they're off to a good start on their side of that equation. \n Jayden Daniels threw a touchdown pass to Treylon Burks and the Washington defense pitched a shutout over the first 30 minutes of action at Northwest Stadium. The result is a 7-0 Commanders lead over the Falcons. \n Daniels finished the half 11-of-14 for 128 yards and four of his completions went to Stefon Diggs for 51 yards. Diggs's…",
+    "publishedAt": "2026-12-20T19:17:50.000Z",
+    "collectedAt": "2026-12-20T20:06:02.655Z"
+  },
+  "cbs-nfl-eff14ddf217b": {
+    "id": "cbs-nfl-eff14ddf217b",
+    "sourceId": "cbs-nfl",
+    "sourceName": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
+    "category": "league",
+    "url": "https://www.cbssports.com/nfl/news/commanders-stefon-diggs-reaches-historic-milestone-career-receptions",
+    "title": "Stefon Diggs reaches historic milestone as Commanders aim to catch Giants in NFC East race",
+    "excerpt": "Diggs had a strong first half against the Falcons",
+    "publishedAt": "2026-12-20T19:43:15.000Z",
+    "collectedAt": "2026-12-20T20:06:02.812Z"
+  },
+  "yahoo-nfl-9ebfa3495337": {
+    "id": "yahoo-nfl-9ebfa3495337",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/commanders-jayden-daniels-briefly-exits-194243659.html",
+    "title": "Commanders' Jayden Daniels briefly exits after getting crushed vs Falcons",
+    "excerpt": "The Washington Commanders avoided another injury scare.\n Quarterback Jayden Daniels was shaken up after taking a sack at the start of the third quarter and briefly exited the Week 15 clash with the Atlanta Falcons.\n The nature of his injury was uncertain, but he never went into his team's sideline blue medical tent. He returned to the game four plays later after speaking with trainers.\n Daniels missed two games earlier this year with an elbow injury, and he missed most of the Commanders' Week…",
+    "publishedAt": "2026-12-20T19:42:43.000Z",
+    "collectedAt": "2026-12-20T20:06:03.266Z"
   }
 }
