@@ -29,34 +29,6 @@
     "publishedAt": "2026-12-10T23:20:00.000Z",
     "collectedAt": "2026-12-11T10:16:37.794Z"
   },
-  "social-ae4285deb63f": {
-    "id": "social-ae4285deb63f",
-    "url": "https://x.com/Commanders/status/2131154491810759146",
-    "text": "bringing the heat 🔥 @NextGenStats | @awscloud@twitter.com",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/764/385/091/185/582/original/376e91767f4305f8.jpg"
-    ],
-    "publishedAt": "2026-12-10T22:30:00.000Z",
-    "collectedAt": "2026-12-11T10:16:37.794Z"
-  },
-  "social-486caaf508a2": {
-    "id": "social-486caaf508a2",
-    "url": "https://x.com/Commanders/status/2131135616502911356",
-    "text": "Thursday injury report #HOUvsWAS | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/764/096/584/257/535/original/3d39eb1f2c68b92f.jpg"
-    ],
-    "publishedAt": "2026-12-10T21:15:00.000Z",
-    "collectedAt": "2026-12-11T10:16:37.794Z"
-  },
   "social-f445d0370b19": {
     "id": "social-f445d0370b19",
     "url": "https://x.com/JPFinlayNBCS/status/2131215144327778651",
@@ -79,18 +51,6 @@
     "sourceKey": "@john_keim",
     "images": [],
     "publishedAt": "2026-12-10T23:16:42.000Z",
-    "collectedAt": "2026-12-11T10:16:40.510Z"
-  },
-  "social-7f95eb0f11d9": {
-    "id": "social-7f95eb0f11d9",
-    "url": "https://x.com/john_keim/status/2131138628172603719",
-    "text": "Daniels: no limitations. 79/commanders-qb-jayden-daniels-says-ankle-feels-good",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-10T21:26:58.000Z",
     "collectedAt": "2026-12-11T10:16:40.510Z"
   },
   "social-2daccd33c444": {
@@ -152,68 +112,6 @@
     "images": [],
     "publishedAt": "2026-12-10T23:47:05.000Z",
     "collectedAt": "2026-12-11T10:16:43.350Z"
-  },
-  "social-10f5b03f7ca9": {
-    "id": "social-10f5b03f7ca9",
-    "url": "https://x.com/tashanreed/status/2131154029514211514",
-    "text": "The Tashan Reed Show #Commanders vs. Texans game preview is out now. @Djbienaime@twitter.com and I discussed: - Why the Houston defense fell off - How CJ Stroud bounced back - What to expect from Brandon Aiyuk - Whether Jayden Daniels can carry a struggling offense tashan-reed-show-previewing-commanders-b64?r=1gwknd",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/764/376/976/859/034/original/a11a6a5915a877cc.jpg"
-    ],
-    "publishedAt": "2026-12-10T22:28:10.000Z",
-    "collectedAt": "2026-12-11T10:16:43.350Z"
-  },
-  "social-b4426778b38e": {
-    "id": "social-b4426778b38e",
-    "url": "https://x.com/tashanreed/status/2131136090065207724",
-    "text": "Cosmi and Robertson returned to practice today, but Williams, McCaffrey and Magee weren't out there",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-10T21:16:53.000Z",
-    "collectedAt": "2026-12-11T10:16:43.350Z"
-  },
-  "social-34b45522221c": {
-    "id": "social-34b45522221c",
-    "url": "https://x.com/AdamSchefter/status/2131136491153985967",
-    "text": "Commanders are listing QB Jayden Daniels as a full participant in today’s practice, putting him on track to be able to play Sunday against the Texans.",
-    "handle": "AdamSchefter",
-    "author": "Adam Schefter",
-    "label": "ESPN",
-    "sourceKey": "@AdamSchefter",
-    "images": [],
-    "publishedAt": "2026-12-10T21:18:28.000Z",
-    "collectedAt": "2026-12-11T10:16:46.109Z"
-  },
-  "social-9178d6c1f6e7": {
-    "id": "social-9178d6c1f6e7",
-    "url": "https://x.com/RapSheet/status/2131136063737634916",
-    "text": "Jayden Daniels upgraded to a full participant.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "NFL Network",
-    "sourceKey": "@RapSheet",
-    "images": [],
-    "publishedAt": "2026-12-10T21:16:46.000Z",
-    "collectedAt": "2026-12-11T10:16:47.586Z"
-  },
-  "social-b53287898df8": {
-    "id": "social-b53287898df8",
-    "url": "https://x.com/MikeGarafolo/status/2131136866879516693",
-    "text": "Jayden Daniels a full go for the #Commanders .",
-    "handle": "MikeGarafolo",
-    "author": "Mike Garafolo",
-    "label": "",
-    "sourceKey": "@MikeGarafolo",
-    "images": [],
-    "publishedAt": "2026-12-10T21:19:58.000Z",
-    "collectedAt": "2026-12-11T10:16:49.022Z"
   },
   "social-5e999aa0d11a": {
     "id": "social-5e999aa0d11a",
