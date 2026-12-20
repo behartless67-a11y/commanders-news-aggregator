@@ -230,20 +230,6 @@
   },
   {
     "season": "regular",
-    "week": "WEEK 15",
-    "gametime": "12/20/2026 13:00:00 -05:00",
-    "homeAway": "VS",
-    "opponentAbbr": "ATL",
-    "opponent": "Atlanta Falcons",
-    "opponentShort": "Falcons",
-    "venue": "Northwest Stadium",
-    "result": null,
-    "points": null,
-    "broadcast": "FOX",
-    "isBye": false
-  },
-  {
-    "season": "regular",
     "week": "WEEK 16",
     "gametime": "12/26/2026 20:00:00 -05:00",
     "homeAway": "AT",
