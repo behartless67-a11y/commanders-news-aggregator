@@ -1,16 +1,4 @@
 {
-  "hogs-haven-6b88f992e695": {
-    "id": "hogs-haven-6b88f992e695",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-injuries/453536/commanders-rams-thursday-injury-report-johnny-newton-treylon-burks-dyami-brown",
-    "title": "Commanders vs. Rams Thursday injury report: Johnny Newton trending up",
-    "excerpt": "The Commanders need reinforcements along the defensive line, like, in the worst possible way. Daron Payne is done for the season. Javon Kinlaw’s also on injured reserve. \n\n That’s why the fact that Johnny Newton practiced in full for a second straight day matters so much. He’s working to come off injured reserve, with his 21-day practice window having been opened up last week. There’s no guarantee that he’ll return in time for Sunday afternoon’s game against the Los Angeles Rams, but the odds…",
-    "publishedAt": "2026-11-05T23:38:26.000Z",
-    "collectedAt": "2026-11-06T03:05:28.822Z"
-  },
   "riggos-rag-749121346efd": {
     "id": "riggos-rag-749121346efd",
     "sourceId": "riggos-rag",
@@ -22,18 +10,6 @@
     "excerpt": "Which Washington Commanders playters are under pressure to perform during their crucial Week 9 game against the Los Angeles Rams?",
     "publishedAt": "2026-11-06T11:00:02.000Z",
     "collectedAt": "2026-11-06T11:05:27.280Z"
-  },
-  "commanders-youtube-4b62fb2740bc": {
-    "id": "commanders-youtube-4b62fb2740bc",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/shorts/cEgb1vZG66s",
-    "title": "John Riggins has found another way to make an impact: supporting service members 🤍",
-    "excerpt": "",
-    "publishedAt": "2026-11-06T00:37:36.000Z",
-    "collectedAt": "2026-11-06T11:05:30.779Z"
   },
   "hogs-haven-4ff0fc799a6c": {
     "id": "hogs-haven-4ff0fc799a6c",
@@ -17374,5 +17350,53 @@
     "excerpt": "Photo by Frank Jansky/Icon Sportswire via Getty Images | Icon Sportswire via Getty Images Drake London has been ruled out of Falcons vs. Commanders after suffering a concussion in the second quarter. The Falcons’ top receiver was shaken up after leaping into the air to catch a too-high Andy Dalton touchdown pass attempt and then hitting the ground hard in the end zone. \n The Commanders scored on a Treylon Burke touchdown shortly after London left the field to head to the locker room to take a…",
     "publishedAt": "2026-12-20T22:22:06.000Z",
     "collectedAt": "2026-12-20T23:35:45.287Z"
+  },
+  "hogs-haven-4869ea99984b": {
+    "id": "hogs-haven-4869ea99984b",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-analysis/463528/washington-commanders-analysis-atlanta-falcons-jayden-daniels-giants-dan-quinn",
+    "title": "Why these Washington Commanders are no longer worthy of your trust",
+    "excerpt": "The Commanders have won four of their last six games after a rough start to their season. That’s a real glass-half-full sentiment, one that’s accurate but doesn’t truly describe Washington’s current state of affairs. \n\n Here’s another version of the truth. The Commanders have lost two of their last three games against a pair of awful teams in the Titans and Falcons with literally nothing to play for but a high draft slot. \n\n Washington was the more talented team in both instances, especially…",
+    "publishedAt": "2026-12-21T00:32:15.000Z",
+    "collectedAt": "2026-12-21T05:05:32.187Z"
+  },
+  "atoz-sports-2ead7fc97e87": {
+    "id": "atoz-sports-2ead7fc97e87",
+    "sourceId": "atoz-sports",
+    "sourceName": "A to Z Sports",
+    "sourceHomepage": "https://atozsports.com/nfl/washington-commanders-news/",
+    "category": "team",
+    "url": "https://atozsports.com/nfl/washington-commanders-news/dan-quinn-job-security-commanders-falcons-loss-postgame",
+    "title": "Dan Quinn’s bizarre response to question about his job security after Commanders’ loss to Falcons speaks volumes",
+    "excerpt": "Dec 20, 2026; Landover, Maryland, USA; Washington Commanders head coach Dan Quinn heads off the field after the loss to Atlanta Falcons at Northwest Stadium. Mandatory Credit: Amber Searls-Imagn Images \n \n\n Dan Quinn was directly asked whether he’s coaching for his job after Washington’s devastating loss to Atlanta, and his uncomfortable response raised even more questions.\n\n The Washington Commanders had an opportunity to strengthen their playoff push against a team that hadn’t won a football…",
+    "publishedAt": "2026-12-21T00:58:20.000Z",
+    "collectedAt": "2026-12-21T05:05:32.316Z"
+  },
+  "athletic-commanders-30b019083ab7": {
+    "id": "athletic-commanders-30b019083ab7",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn",
+    "title": "After the Commanders' latest implosion, the status quo can't be OK",
+    "excerpt": "Washington's collapse late against the Falcons was the latest unforgivable result for Dan Quinn's operation.",
+    "publishedAt": "2026-12-20T23:40:56.000Z",
+    "collectedAt": "2026-12-21T05:05:34.823Z"
+  },
+  "keim-report-120e58ffd291": {
+    "id": "keim-report-120e58ffd291",
+    "sourceId": "keim-report",
+    "sourceName": "John Keim Report",
+    "sourceHomepage": "https://bleav.com/shows/john-keim-report/",
+    "category": "team",
+    "url": "https://bleav.com/shows/john-keim-report/episodes/another-brutal-loss",
+    "title": "Another brutal loss",
+    "excerpt": "John recapped another tough loss on the season to the Falcons. He also discussed the rest of the season, future for the coaching staff, bad penalties, and more! Hosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com\nfor information about our collection and use of personal data for\nadvertising.",
+    "publishedAt": "2026-12-21T01:36:00.000Z",
+    "collectedAt": "2026-12-21T05:05:56.711Z"
   }
 }

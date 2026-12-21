@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T23:37:06.675Z",
+  "fetchedAt": "2026-12-21T05:07:14.838Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8845,6 +8845,76 @@
         "flags": 7,
         "yards": 76,
         "points": -0.99
+      }
+    },
+    "401873135": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T21:05Z",
+      "referee": "Scott Novak",
+      "home": {
+        "abbr": "ARI",
+        "flags": 8,
+        "yards": 80,
+        "points": 2.11
+      },
+      "away": {
+        "abbr": "NYJ",
+        "flags": 5,
+        "yards": 39,
+        "points": 3.57
+      }
+    },
+    "401873136": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T21:25Z",
+      "referee": "Land Clark",
+      "home": {
+        "abbr": "LAR",
+        "flags": 4,
+        "yards": 36,
+        "points": 3.33
+      },
+      "away": {
+        "abbr": "DAL",
+        "flags": 7,
+        "yards": 83,
+        "points": 7.27
+      }
+    },
+    "401873137": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-20T21:25Z",
+      "referee": "Bill Vinovich",
+      "home": {
+        "abbr": "LV",
+        "flags": 5,
+        "yards": 38,
+        "points": 4.56
+      },
+      "away": {
+        "abbr": "DEN",
+        "flags": 6,
+        "yards": 46,
+        "points": 6.9
+      }
+    },
+    "401873138": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-21T01:20Z",
+      "referee": "Alex Kemp",
+      "home": {
+        "abbr": "MIN",
+        "flags": 4,
+        "yards": 40
+      },
+      "away": {
+        "abbr": "DET",
+        "flags": 3,
+        "yards": 18
       }
     }
   }

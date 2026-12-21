@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "fetchedAt": "2026-12-20T23:36:09.885Z",
+  "fetchedAt": "2026-12-21T05:06:24.647Z",
   "teams": [
     {
       "abbr": "NYG",
@@ -19,9 +19,9 @@
     {
       "abbr": "DAL",
       "name": "Dallas Cowboys",
-      "overall": "5-8",
-      "streak": "L2",
-      "winPercent": 0.3846154
+      "overall": "5-9",
+      "streak": "L3",
+      "winPercent": 0.35714287
     },
     {
       "abbr": "PHI",
