@@ -1,16 +1,4 @@
 {
-  "riggos-rag-749121346efd": {
-    "id": "riggos-rag-749121346efd",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/7-washington-commanders-hot-seat-entering-crucial-game-against-rams",
-    "title": "7 Commanders on the hot seat entering crucial game against LA Rams",
-    "excerpt": "Which Washington Commanders playters are under pressure to perform during their crucial Week 9 game against the Los Angeles Rams?",
-    "publishedAt": "2026-11-06T11:00:02.000Z",
-    "collectedAt": "2026-11-06T11:05:27.280Z"
-  },
   "hogs-haven-4ff0fc799a6c": {
     "id": "hogs-haven-4ff0fc799a6c",
     "sourceId": "hogs-haven",
@@ -33,18 +21,6 @@
     "title": "Commanders GM Adam Peters discusses Jayden Daniels, NFL trade deadline",
     "excerpt": "General manager Adam Peters conducted his weekly interview with the Junkies on 106.7-FM The Fan in Washington on Friday morning, providing updates on quarterback Jayden Daniels, defensive line depth, Antonio Williams, while skating out of a discussion of a certain 49ers receiver that shall not be named. \n\n The Commanders suffered more star power injuries, with Javon Kinlaw and Daron Payne out for the season . Terry McLaurin had successful surgery to repair a torn patellar and has been around…",
     "publishedAt": "2026-11-06T14:31:45.000Z",
-    "collectedAt": "2026-11-06T15:56:10.420Z"
-  },
-  "hogs-haven-31a4907be86d": {
-    "id": "hogs-haven-31a4907be86d",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-analysis/453074/washington-commanders-vs-la-rams-week-9-five-questions-turf-show-times",
-    "title": "Washington Commanders vs LA Rams Week 9: Five Questions with Turf Show Times",
-    "excerpt": "INGLEWOOD, CA -DECEMBER 17: Los Angeles Rams quarterback Matthew Stafford (9) stands in the pocket to deliver a pass during third quarter action against the Washington Commanders at SoFi Stadium on December 17, 2023. (Photo by Jonathan Newton/The Washington Post via Getty Images) \n \n It’s week 9 of the NFL season and the 2-4-1 Washington Commanders will be facing a 4-4 Rams team at home at Northwest Stadium on Sunday at 1:00 p.m. ET. The Rams started the season hyped as the best team in the NFL…",
-    "publishedAt": "2026-11-06T11:00:00.000Z",
     "collectedAt": "2026-11-06T15:56:10.420Z"
   },
   "riggos-rag-f2f44927dc0c": {
@@ -17407,8 +17383,44 @@
     "category": "league",
     "url": "https://sports.yahoo.com/nfl/articles/commanders-playoff-hopes-crippled-3-050000672.html",
     "title": "Commanders playoff hopes crippled by 3 turnovers – All aTwitter",
-    "excerpt": "All aTwitter – 21 December 2026\n We follow Twitter so you don’t have to\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL, and sports in general, along with a smattering of other things. \n Open this post in the browser to view the embed.\n Tip: If a tweet isn’t fully visible on your screen, clicking on the date at the bottom of the tweet will open it up individually in either the X app or your browser.…",
+    "excerpt": "All aTwitter – 21 December 2026\n\n We follow Twitter so you don’t have to\n\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL, and sports in general, along with a smattering of other things. \n\n \n Open this post in the browser to view the embed.\n\n \n\n Tip: If a tweet isn’t fully visible on your screen, clicking on the date at the bottom of the tweet will open it up individually in either the X app or your browser.…",
     "publishedAt": "2026-12-21T05:00:00.000Z",
     "collectedAt": "2026-12-21T05:42:55.812Z"
+  },
+  "hogs-haven-d9d2e5084a77": {
+    "id": "hogs-haven-d9d2e5084a77",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-odds/463406/commanders-vs-vikings-odds-week-16-opening-lines-point-spread-total",
+    "title": "Commanders vs. Vikings odds: Opening lines for Week 16 matchup",
+    "excerpt": "MINNEAPOLIS, MINNESOTA - DECEMBER 07: Jayden Daniels #5 of the Washington Commanders throws a pass as Jonathan Allen #93 of the Minnesota Vikings attempts a tackle during the first quarter at U.S. Bank Stadium on December 07, 2025 in Minneapolis, Minnesota. (Photo by David Berding/Getty Images) | Getty Images \n \n The Washington Commanders are 6-7-1 after an inexcusable loss to the Atlanta Falcons where they “ got what they deserved ”. The Commanders entered Week 15 one game behind the Giants,…",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "collectedAt": "2026-12-21T11:05:32.294Z"
+  },
+  "clutchpoints-128c426e3c3f": {
+    "id": "clutchpoints-128c426e3c3f",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-sonny-styles-makes-21st-century-history-with-do-it-all-game-vs-falcons",
+    "title": "Commanders’ Sonny Styles makes 21st-century history with do-it-all game vs. Falcons",
+    "excerpt": "The Washington Commanders suffered a painful 22-21 loss to the Atlanta Falcons in Week 15. However, rookie linebacker Sonny Styles delivered a performance worth remembering.\n\n Despite his team’s defeat, Styles dominated defensively and made NFL history with an exceptional all-around display. According to ESPN Insights, Styles became the first player this century to record at least 20 tackles and recover a fumble for a touchdown in the same game.\n\n He finished with a game-high 20 tackles,…",
+    "publishedAt": "2026-12-21T08:40:26.000Z",
+    "collectedAt": "2026-12-21T11:05:32.700Z"
+  },
+  "athletic-commanders-5b34f4ef305d": {
+    "id": "athletic-commanders-5b34f4ef305d",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7877551/2026/12/21/commanders-falcons-dan-quinn-future",
+    "title": "The Commanders crash and burn again — and their season is now in the ashes",
+    "excerpt": "Washington's been bad for the better part of two full seasons now. That usually costs an NFL coach his job.",
+    "publishedAt": "2026-12-21T11:00:11.000Z",
+    "collectedAt": "2026-12-21T11:05:34.551Z"
   }
 }
