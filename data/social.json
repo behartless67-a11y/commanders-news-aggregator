@@ -69,18 +69,6 @@
     "publishedAt": "2026-12-11T19:06:21.000Z",
     "collectedAt": "2026-12-12T05:53:23.047Z"
   },
-  "social-b3f68b133069": {
-    "id": "social-b3f68b133069",
-    "url": "https://x.com/Commanders/status/2131443239240519848",
-    "text": "LIVE: HC Dan Quinn speaks to the media after practice ZJY",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-12-11T17:37:23.000Z",
-    "collectedAt": "2026-12-12T05:53:23.047Z"
-  },
   "social-5516a7fa46c3": {
     "id": "social-5516a7fa46c3",
     "url": "https://x.com/JPFinlayNBCS/status/2131526956529451104",
@@ -95,18 +83,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/770/200/272/219/397/original/6c1567a58e4b78dd.jpg"
     ],
     "publishedAt": "2026-12-11T23:10:02.000Z",
-    "collectedAt": "2026-12-12T05:53:24.486Z"
-  },
-  "social-94971196ae67": {
-    "id": "social-94971196ae67",
-    "url": "https://x.com/JPFinlayNBCS/status/2131444000871866514",
-    "text": "Bigger loss than folks will realize. Omenihu been very consistent",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-11T17:40:24.000Z",
     "collectedAt": "2026-12-12T05:53:24.486Z"
   },
   "social-703c46ef0228": {
@@ -159,42 +135,6 @@
     "publishedAt": "2026-12-11T20:19:17.000Z",
     "collectedAt": "2026-12-12T05:53:25.781Z"
   },
-  "social-44fa7cee1d1c": {
-    "id": "social-44fa7cee1d1c",
-    "url": "https://x.com/john_keim/status/2131445856884687205",
-    "text": "Quinn said he's 'excited' about CB Amik Robertson's role in the game plan this week. \"He just brings such a fight to him and we all feel that,\" Quinn said. \"I like that he challenges at the line... he has a real good eye for the ball. With him, it makes us tighter in coverage, more aggressive. He had a really good week.\"",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-11T17:47:47.000Z",
-    "collectedAt": "2026-12-12T05:53:25.781Z"
-  },
-  "social-615b07191104": {
-    "id": "social-615b07191104",
-    "url": "https://x.com/john_keim/status/2131445074152067195",
-    "text": "A reminder: no decision on WR Brandon Aiyuk until Saturday. Dan Quinn said he liked his week. Said his first week here was choppy because of Thanksgiving/traveling to Arizona. Last two have been good. Said it's hard to know what to expect when someone hasn't played in so long; said he's seen injuries happen in those spots. But if Aiyuk does play, there will be a snap count. Quinn did say he's been surprised by the Skill Aiyuk has shown.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-11T17:44:40.000Z",
-    "collectedAt": "2026-12-12T05:53:25.781Z"
-  },
-  "social-faa33dd87e57": {
-    "id": "social-faa33dd87e57",
-    "url": "https://x.com/john_keim/status/2131444418385199264",
-    "text": "Ruled out for Sunday: DE Charles Omenihu (strained calf in practice Thursday); WR Antonio Williams and WR Luke McCaffrey.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-11T17:42:04.000Z",
-    "collectedAt": "2026-12-12T05:53:25.781Z"
-  },
   "social-603dff8af01a": {
     "id": "social-603dff8af01a",
     "url": "https://x.com/BenStandig/status/2131567989526765570",
@@ -221,30 +161,6 @@
     "publishedAt": "2026-12-11T21:01:01.000Z",
     "collectedAt": "2026-12-12T05:53:27.325Z"
   },
-  "social-8d2e53006353": {
-    "id": "social-8d2e53006353",
-    "url": "https://x.com/BenStandig/status/2131445625157743031",
-    "text": "Dan Quinn ruled out three players for Sunday: DL Charles Omenihu (calf), WR Luke McCaffrey (neck), WR Antonio Williams (knee). Omenihu injured his calf in yesterday’s practice. Key loss inside for a group already down Daron Payne and Javon Kinlaw. Expect some combo of Byron Cowart, Ricky Barber and Daniell Ekuale called up from the PS.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-11T17:46:52.000Z",
-    "collectedAt": "2026-12-12T05:53:27.325Z"
-  },
-  "social-4036b25dace6": {
-    "id": "social-4036b25dace6",
-    "url": "https://x.com/BenStandig/status/2131443448381378606",
-    "text": "Dan Quinn ruled out three players for Sunday: Charles Omenihu (calf) Luke McCaffrey (neck) Antonio Williams (knee)",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-11T17:38:13.000Z",
-    "collectedAt": "2026-12-12T05:53:27.325Z"
-  },
   "social-840cbcffbca4": {
     "id": "social-840cbcffbca4",
     "url": "https://x.com/tashanreed/status/2131494743050002501",
@@ -255,18 +171,6 @@
     "sourceKey": "@tashanreed",
     "images": [],
     "publishedAt": "2026-12-11T21:02:02.000Z",
-    "collectedAt": "2026-12-12T05:53:29.204Z"
-  },
-  "social-b1fcd842d2a5": {
-    "id": "social-b1fcd842d2a5",
-    "url": "https://x.com/tashanreed/status/2131443376121913617",
-    "text": "#Commanders HC Dan Quinn ruled out WR Luke McCaffrey, WR Antonio Williams and DE Charles Omenihu for Sunday. Omenihu injured his calf yesterday.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-11T17:37:55.000Z",
     "collectedAt": "2026-12-12T05:53:29.204Z"
   },
   "social-ed541ae0394d": {
@@ -280,18 +184,6 @@
     "images": [],
     "publishedAt": "2026-12-12T00:37:00.000Z",
     "collectedAt": "2026-12-12T05:53:33.086Z"
-  },
-  "social-6e558814246e": {
-    "id": "social-6e558814246e",
-    "url": "https://x.com/RapSheet/status/2131444429147820158",
-    "text": "#Commanders DE Charles Omenihu strained his calf in practice yesterday, coach Dan Quinn told reporters. He's out for Sunday.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-11T17:42:06.000Z",
-    "collectedAt": "2026-12-12T05:53:39.531Z"
   },
   "social-41ef6f1bbbc4": {
     "id": "social-41ef6f1bbbc4",
@@ -6274,5 +6166,55 @@
     ],
     "publishedAt": "2026-12-21T13:14:18.742Z",
     "collectedAt": "2026-12-21T17:06:25.002Z"
+  },
+  "social-d88b57d4ffd4": {
+    "id": "social-d88b57d4ffd4",
+    "url": "https://x.com/JPFinlayNBCS/status/2135068144871874624",
+    "text": "After the Atlanta loss the Commanders now have a 4 percent chance of making the playoffs. @amelia_draper@twitter.com says there's a 4 percent chance of snow on Christmas. What's more likely?",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-21T17:41:28.000Z",
+    "collectedAt": "2026-12-21T17:56:01.212Z"
+  },
+  "social-4acc551227b4": {
+    "id": "social-4acc551227b4",
+    "url": "https://x.com/john_keim/status/2135059135041257485",
+    "text": "Washington's four-man rush did not produce at all. Washington used a 4-man rush on 24 pass attempts. According to TruMedia, Andy Dalton was under duress on only 2 of them. With no duress, he was 14-22 for 190 yards. They blitzed 15 times; he was considered under duress on 6 of them.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-21T17:05:39.000Z",
+    "collectedAt": "2026-12-21T17:56:02.395Z"
+  },
+  "social-744f4f5e96ea": {
+    "id": "social-744f4f5e96ea",
+    "url": "https://x.com/tashanreed/status/2135058827292848429",
+    "text": "On why the Commanders didn't stick to a gap-based blocking scheme after having so much success vs the Texans, C Lucas Patrick said they pivoted to a zone-based blocking scheme b/c of the Falcons 5-man front. They thought that'd make it harder to double team. HOU uses 4-man front.",
+    "handle": "tashanreed",
+    "author": "Tashan Reed",
+    "label": "The Washington Post",
+    "sourceKey": "@tashanreed",
+    "images": [],
+    "publishedAt": "2026-12-21T17:04:26.000Z",
+    "collectedAt": "2026-12-21T17:56:07.312Z"
+  },
+  "social-a0b4533249ca": {
+    "id": "social-a0b4533249ca",
+    "url": "https://x.com/BowTieSportsGuy/status/2135067604326707353",
+    "text": "Five things we learned from the #Falcons ’ 22-21 win over the #Commanders -- Blair, Hellams takes inside their big plays -things-we-learned-from-the-falcons-22-21-win-over-the-commanders-mxxjqjt8",
+    "handle": "BowTieSportsGuy",
+    "author": "D. Orlando Ledbetter",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/825/525/382/488/536/original/1155bb9115e84ec5.jpg"
+    ],
+    "publishedAt": "2026-12-21T17:39:19.000Z",
+    "collectedAt": "2026-12-21T17:56:18.892Z"
   }
 }

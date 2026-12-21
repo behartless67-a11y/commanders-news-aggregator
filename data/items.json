@@ -107,18 +107,6 @@
     "publishedAt": "2026-11-06T19:38:55.000Z",
     "collectedAt": "2026-11-06T21:05:38.546Z"
   },
-  "cbs-nfl-7118230523b2": {
-    "id": "cbs-nfl-7118230523b2",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-picks-game-predictions-best-bets-for-week-9-2026",
-    "title": "Week 9 NFL odds, picks, predictions: Computer model backs Chiefs and Commanders",
-    "excerpt": "SportsLine's advanced model has simulated every game in the Week 9 NFL schedule 10,000 times and locked in its NFL best bets today",
-    "publishedAt": "2026-11-06T17:08:53.000Z",
-    "collectedAt": "2026-11-06T21:05:38.546Z"
-  },
   "yahoo-nfl-c6cc5c4f372e": {
     "id": "yahoo-nfl-c6cc5c4f372e",
     "sourceId": "yahoo-nfl",
@@ -129,18 +117,6 @@
     "title": "Myles Garrett expected to make his return for Rams vs. Commanders",
     "excerpt": "Rams defensive end Myles Garrett plays catch with fans before the Rams' win over the Chargers at SoFi Stadium on Nov. 1. (Kyusung Gong / Associated Press) Barring a setback, Rams edge rusher Myles Garrett will return Sunday against the Washington Commanders, coach Sean McVay said Friday.\n Garrett, the reigning NFL defensive player of the year, has not played since the season-opening defeat by the San Francisco 49ers in Australia. Garrett had no tackles in the 27-7 defeat and said afterward that…",
     "publishedAt": "2026-11-06T19:24:13.000Z",
-    "collectedAt": "2026-11-06T21:05:38.981Z"
-  },
-  "yahoo-nfl-6edde0160410": {
-    "id": "yahoo-nfl-6edde0160410",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/nfl/breaking-news/article/rams-myles-garrett-knee-set-to-return-this-week-vs-commanders-190940222.html",
-    "title": "Rams' Myles Garrett (knee) set to return this week vs. Commanders",
-    "excerpt": "Myles Garrett will be activated off injured reserve and is expected to return this weekend for the Los Angeles Rams, head coach Sean McVay said on Friday .\n Garrett, who was acquired from the Cleveland Browns in June, played in the Rams' season opener, but has been out since after undergoing arthroscopic knee surgery in mid-September . Following the Week 1 loss to the San Francisco 49ers, the pass rusher said he wasn't 100% healthy after missing most of training camp with a knee issue.\n After…",
-    "publishedAt": "2026-11-06T17:34:12.000Z",
     "collectedAt": "2026-11-06T21:05:38.981Z"
   },
   "yahoo-nfl-ea29a41ef183": {
