@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:07:14.838Z",
+  "fetchedAt": "2026-12-21T05:44:00.479Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8909,12 +8909,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 4,
-        "yards": 40
+        "yards": 40,
+        "points": 4.16
       },
       "away": {
         "abbr": "DET",
         "flags": 3,
-        "yards": 18
+        "yards": 18,
+        "points": 2.32
       }
     }
   }
