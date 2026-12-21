@@ -28,6 +28,13 @@
     "notes": "Surgery"
   },
   {
+    "name": "Drew Stevens",
+    "position": "K",
+    "status": "IR",
+    "bodyPart": "Hamstring",
+    "notes": "Strain"
+  },
+  {
     "name": "Dyami Brown",
     "position": "WR",
     "status": "IR",
@@ -112,6 +119,13 @@
     "notes": "Stinger"
   },
   {
+    "name": "Quan Martin",
+    "position": "DB",
+    "status": "Doubtful",
+    "bodyPart": "Groin",
+    "notes": null
+  },
+  {
     "name": "Robert Henry Jr.",
     "position": "RB",
     "status": "Out",
@@ -124,5 +138,12 @@
     "status": "IR",
     "bodyPart": "Knee",
     "notes": "Surgery"
+  },
+  {
+    "name": "Treylon Burks",
+    "position": "WR",
+    "status": "Doubtful",
+    "bodyPart": "Undisclosed",
+    "notes": null
   }
 ]
