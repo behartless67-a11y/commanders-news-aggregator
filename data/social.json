@@ -11,20 +11,6 @@
     "publishedAt": "2026-12-12T23:30:01.000Z",
     "collectedAt": "2026-12-13T00:09:36.204Z"
   },
-  "social-3dc8120a0bd8": {
-    "id": "social-3dc8120a0bd8",
-    "url": "https://x.com/Commanders/status/2131856624310796384",
-    "text": "We have made the following roster moves: - Placed WR Luke McCaffrey on the Reserve/Injured List - Signed LB Austin Keys from the practice squad - Elevated WR Jaden Bradley and DT Byron Cowart from the practice squad",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/775/356/394/762/951/original/39cb290b7db10dbc.jpg"
-    ],
-    "publishedAt": "2026-12-12T21:00:01.000Z",
-    "collectedAt": "2026-12-13T00:09:36.205Z"
-  },
   "social-5d48de537c2c": {
     "id": "social-5d48de537c2c",
     "url": "https://x.com/JPFinlayNBCS/status/2131859575984758790",
@@ -50,54 +36,6 @@
     "images": [],
     "publishedAt": "2026-12-12T21:08:14.000Z",
     "collectedAt": "2026-12-13T00:09:39.343Z"
-  },
-  "social-69a7259d6836": {
-    "id": "social-69a7259d6836",
-    "url": "https://x.com/BenStandig/status/2131856942209360022",
-    "text": "The Commanders have: - Placed WR Luke McCaffrey on IR - Signed LB Austin Keys from the practice squad - Elevated DT Byron Cowart and WR Jaden Bradley from the practice squad",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-12T21:01:17.000Z",
-    "collectedAt": "2026-12-13T00:09:40.349Z"
-  },
-  "social-c87ab5b36148": {
-    "id": "social-c87ab5b36148",
-    "url": "https://x.com/BenStandig/status/2131832533859832127",
-    "text": "Big road W for GW at BC. @coach_c_caputo@twitter.com 's dudes made so many clutch plays even as the Eagles threatened to pull away before a sellout crowd. Well struck.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-12T19:24:18.000Z",
-    "collectedAt": "2026-12-13T00:09:40.349Z"
-  },
-  "social-5f614c02612f": {
-    "id": "social-5f614c02612f",
-    "url": "https://x.com/tashanreed/status/2131857613818360191",
-    "text": "McCaffrey is out for at least the next four games due to the neck injury he suffered against the Cardinals.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-12T21:03:57.000Z",
-    "collectedAt": "2026-12-13T00:09:42.465Z"
-  },
-  "social-c97ba968ec7c": {
-    "id": "social-c97ba968ec7c",
-    "url": "https://x.com/AdamSchefter/status/2131857357428621375",
-    "text": "Commanders placed WR Luke McCaffrey on injured reserve.",
-    "handle": "AdamSchefter",
-    "author": "Adam Schefter",
-    "label": "ESPN",
-    "sourceKey": "@AdamSchefter",
-    "images": [],
-    "publishedAt": "2026-12-12T21:02:56.000Z",
-    "collectedAt": "2026-12-13T00:09:44.891Z"
   },
   "social-31f2ac8e841a": {
     "id": "social-31f2ac8e841a",
