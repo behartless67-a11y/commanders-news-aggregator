@@ -25,20 +25,6 @@
     "publishedAt": "2026-12-12T21:00:01.000Z",
     "collectedAt": "2026-12-13T00:09:36.205Z"
   },
-  "social-371a5b1983c4": {
-    "id": "social-371a5b1983c4",
-    "url": "https://x.com/Commanders/status/2131811325755949163",
-    "text": "back at our place @SeatGeek@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/774/653/425/255/455/original/ba143e7ac61eff88.jpg"
-    ],
-    "publishedAt": "2026-12-12T18:00:01.000Z",
-    "collectedAt": "2026-12-13T00:09:36.205Z"
-  },
   "social-5d48de537c2c": {
     "id": "social-5d48de537c2c",
     "url": "https://x.com/JPFinlayNBCS/status/2131859575984758790",
@@ -51,20 +37,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/775/397/585/241/214/original/a55c74c7d6065b9b.jpg"
     ],
     "publishedAt": "2026-12-12T21:11:45.000Z",
-    "collectedAt": "2026-12-13T00:09:37.624Z"
-  },
-  "social-3dd1ad9913fa": {
-    "id": "social-3dd1ad9913fa",
-    "url": "https://x.com/JPFinlayNBCS/status/2131809684927492152",
-    "text": "Was hard to know in the moment but Dan Quinn sure hinted on Friday that Brandon Aiyuk might not play against Houston: “whenever somebody's had a significant time off, having the time to practice is the first priority. Making sure body's right, skills are right and that. And then after that, you work back into it.”",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/774/620/070/609/713/original/08ae7f6ba2145152.jpg"
-    ],
-    "publishedAt": "2026-12-12T17:53:30.000Z",
     "collectedAt": "2026-12-13T00:09:37.624Z"
   },
   "social-a9929a0283e1": {
@@ -115,18 +87,6 @@
     "publishedAt": "2026-12-12T21:03:57.000Z",
     "collectedAt": "2026-12-13T00:09:42.465Z"
   },
-  "social-ab8ec307e81a": {
-    "id": "social-ab8ec307e81a",
-    "url": "https://x.com/tashanreed/status/2131806382697640426",
-    "text": "This just doesn't hit when a group of college coaches are actively lobbying to limit the amount of money student athletes can make 😂",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-12T17:40:23.000Z",
-    "collectedAt": "2026-12-13T00:09:42.465Z"
-  },
   "social-c97ba968ec7c": {
     "id": "social-c97ba968ec7c",
     "url": "https://x.com/AdamSchefter/status/2131857357428621375",
@@ -137,18 +97,6 @@
     "sourceKey": "@AdamSchefter",
     "images": [],
     "publishedAt": "2026-12-12T21:02:56.000Z",
-    "collectedAt": "2026-12-13T00:09:44.891Z"
-  },
-  "social-c2c29c11ce69": {
-    "id": "social-c2c29c11ce69",
-    "url": "https://x.com/AdamSchefter/status/2131809339304218679",
-    "text": "Texans elevated RB Jawhar Jordan for Sunday’s game against the Commanders.",
-    "handle": "AdamSchefter",
-    "author": "Adam Schefter",
-    "label": "ESPN",
-    "sourceKey": "@AdamSchefter",
-    "images": [],
-    "publishedAt": "2026-12-12T17:52:08.000Z",
     "collectedAt": "2026-12-13T00:09:44.891Z"
   },
   "social-31f2ac8e841a": {
