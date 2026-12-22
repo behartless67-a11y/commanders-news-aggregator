@@ -11,18 +11,6 @@
     "publishedAt": "2026-11-07T12:00:00.000Z",
     "collectedAt": "2026-11-07T14:54:43.467Z"
   },
-  "riggos-rag-b7e58b877fdc": {
-    "id": "riggos-rag-b7e58b877fdc",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/rachaad-white-can-make-washington-commanders-trade-rumors-moot-against-rams",
-    "title": "Rachaad White can make Commanders' trade rumors moot against the Rams",
-    "excerpt": "Washington Commanders running back Rachaad White can prove he's the guy and quash the trade talk against the Los Angeles Rams.",
-    "publishedAt": "2026-11-07T11:00:01.000Z",
-    "collectedAt": "2026-11-07T14:54:43.912Z"
-  },
   "yahoo-nfl-1940573a12d2": {
     "id": "yahoo-nfl-1940573a12d2",
     "sourceId": "yahoo-nfl",
@@ -17467,7 +17455,7 @@
     "category": "league",
     "url": "https://sports.yahoo.com/nfl/articles/play-calling-questions-commanders-fall-050000624.html",
     "title": "Play calling questions as Commanders fall below .500 again – All aTwitter",
-    "excerpt": "LANDOVER, MARYLAND - DECEMBER 20: Jahan Dotson #4 of the Atlanta Falcons makes a catch and scores a touchdown against the Washington Commanders during an NFL football game at Northwest Stadium on December 20, 2026 in Landover, Maryland. (Photo by Michael Owens/Getty Images) | Getty Images All aTwitter – 22 December 2026\n We follow Twitter so you don’t have to\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL,…",
+    "excerpt": "LANDOVER, MARYLAND - DECEMBER 20: Jahan Dotson #4 of the Atlanta Falcons makes a catch and scores a touchdown against the Washington Commanders during an NFL football game at Northwest Stadium on December 20, 2026 in Landover, Maryland. (Photo by Michael Owens/Getty Images) | Getty Images \n \n All aTwitter – 22 December 2026\n\n We follow Twitter so you don’t have to\n\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the…",
     "publishedAt": "2026-12-22T05:00:00.000Z",
     "collectedAt": "2026-12-22T07:05:54.827Z"
   },
@@ -17482,5 +17470,29 @@
     "excerpt": "MINNEAPOLIS, MINNESOTA - DECEMBER 20: Kirk Cousins #8 of the Minnesota Vikings celebrates a touchdown against the Detroit Lions during the first quarter at U.S. Bank Stadium on December 20, 2026 in Minneapolis, Minnesota. (Photo by Stephen Maturen/Getty Images) | Getty Images After squandering any real chance they had to win the NFC North in Week 15, the Minnesota Vikings will have another opportunity to at least wrap up a playoff berth in prime time when they host the Washington Commanders in…",
     "publishedAt": "2026-12-22T02:49:00.000Z",
     "collectedAt": "2026-12-22T07:05:54.827Z"
+  },
+  "riggos-rag-99fb397c84b8": {
+    "id": "riggos-rag-99fb397c84b8",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-news-roundup-dan-quinn-slammed-failing-jayden-daniels",
+    "title": "Commanders news roundup: Dan Quinn slammed, failing Jayden Daniels, and more",
+    "excerpt": "Catch up on all the latest Washington Commanders as the dust settles on their devastating loss to the Atlanta Falcons.",
+    "publishedAt": "2026-12-22T11:00:04.000Z",
+    "collectedAt": "2026-12-22T11:38:44.758Z"
+  },
+  "hog-sty-d265583a4420": {
+    "id": "hog-sty-d265583a4420",
+    "sourceId": "hog-sty",
+    "sourceName": "The Hog Sty",
+    "sourceHomepage": "https://www.thehogsty.com/",
+    "category": "team",
+    "url": "https://www.thehogsty.com/2026/12/22/what-is-the-impact-of-firing-a-head-coach-in-season",
+    "title": "What is the Impact of Firing a Head Coach In-Season?",
+    "excerpt": "December 22, 2026\n\n By Noonefromtampa\n\n We’ve had a lot of discourse on the blog about the impact of firing a head coach during the season.\n\n So, let us take an objective look at the in-season coaching changes.\n\n Dataset \n\n The data is from the 2000 season to the 2025 season. It includes the Jon Gruden resignation in 2021 but excludes the Sean Peyton suspension in 2012. The results set includes 49 observational data points.\n\n \n \n \n Year \n Team \n Original Coach \n Record \n Interim Coach \n Record…",
+    "publishedAt": "2026-12-22T10:09:48.000Z",
+    "collectedAt": "2026-12-22T11:38:55.718Z"
   }
 }
