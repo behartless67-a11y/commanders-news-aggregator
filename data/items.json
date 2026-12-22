@@ -23,18 +23,6 @@
     "publishedAt": "2026-11-07T11:00:01.000Z",
     "collectedAt": "2026-11-07T14:54:43.912Z"
   },
-  "commanders-youtube-4e43df121def": {
-    "id": "commanders-youtube-4e43df121def",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=1MLTqEmKYUc",
-    "title": "WR Antonio Williams + Running It Back In Week 9 vs. Rams I The Player's Club",
-    "excerpt": "",
-    "publishedAt": "2026-11-07T05:05:37.000Z",
-    "collectedAt": "2026-11-07T14:54:47.419Z"
-  },
   "yahoo-nfl-1940573a12d2": {
     "id": "yahoo-nfl-1940573a12d2",
     "sourceId": "yahoo-nfl",
@@ -17446,5 +17434,53 @@
     "excerpt": "John gives his second thoughts following Washington's 22-21 shocking loss to the Atlanta Falcons on Sunday. He discusses what went wrong for the Commanders and what's next for them in the final three weeks of the regular season. Hosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com\nfor information about our collection and use of personal data for\nadvertising.",
     "publishedAt": "2026-12-22T01:00:00.000Z",
     "collectedAt": "2026-12-22T02:09:56.329Z"
+  },
+  "hogs-haven-e6217a64eecf": {
+    "id": "hogs-haven-e6217a64eecf",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-podcasts/463613/washingtons-reality-check-was-a-long-time-coming",
+    "title": "Washington’s reality check was a long time coming",
+    "excerpt": "Even if you didn’t believe Washington could overtake the New York Giants and win the NFC East in their four-game race to the finish line, a loss to the Atlanta Falcons probably wasn’t in the cards for most of you. Make no mistake, though: there was a legitimate chance Washington could lose to Atlanta before kickoff. And while the manner in which the Commanders lost Sunday could have been a tough pill to swallow, it might actually be one of the easiest.\n\n The loss encapsulated nearly everything…",
+    "publishedAt": "2026-12-21T13:00:00.000Z",
+    "collectedAt": "2026-12-22T07:05:30.915Z"
+  },
+  "clutchpoints-6b06bbcfc485": {
+    "id": "clutchpoints-6b06bbcfc485",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-washington-ex-ravens-kicker-waivers",
+    "title": "Commanders claim ex-Ravens kicker off waivers",
+    "excerpt": "The Washington Commanders moved quickly Monday to address a special teams vacancy ahead of their Week 16 matchup against the Minnesota Vikings. The team placed rookie kicker Drew Stevens on injured reserve after he suffered a hamstring strain.\n\n Stevens sustained the injury during Sunday’s 22-21 home loss to the Atlanta Falcons at Northwest Stadium. He missed his only field goal attempt, a 54-yarder, but converted all three of his extra-point attempts.\n\n Head coach Dan Quinn confirmed Monday…",
+    "publishedAt": "2026-12-21T23:40:34.000Z",
+    "collectedAt": "2026-12-22T07:05:31.702Z"
+  },
+  "yahoo-nfl-362c97e4fb50": {
+    "id": "yahoo-nfl-362c97e4fb50",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/play-calling-questions-commanders-fall-050000624.html",
+    "title": "Play calling questions as Commanders fall below .500 again – All aTwitter",
+    "excerpt": "LANDOVER, MARYLAND - DECEMBER 20: Jahan Dotson #4 of the Atlanta Falcons makes a catch and scores a touchdown against the Washington Commanders during an NFL football game at Northwest Stadium on December 20, 2026 in Landover, Maryland. (Photo by Michael Owens/Getty Images) | Getty Images All aTwitter – 22 December 2026\n We follow Twitter so you don’t have to\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL,…",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "collectedAt": "2026-12-22T07:05:54.827Z"
+  },
+  "yahoo-nfl-47d98cb84921": {
+    "id": "yahoo-nfl-47d98cb84921",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/betting/articles/vikings-vs-commanders-odds-vikings-024900807.html",
+    "title": "Vikings vs. Commanders odds: Vikings Favored in Saturday Night Special",
+    "excerpt": "MINNEAPOLIS, MINNESOTA - DECEMBER 20: Kirk Cousins #8 of the Minnesota Vikings celebrates a touchdown against the Detroit Lions during the first quarter at U.S. Bank Stadium on December 20, 2026 in Minneapolis, Minnesota. (Photo by Stephen Maturen/Getty Images) | Getty Images After squandering any real chance they had to win the NFC North in Week 15, the Minnesota Vikings will have another opportunity to at least wrap up a playoff berth in prime time when they host the Washington Commanders in…",
+    "publishedAt": "2026-12-22T02:49:00.000Z",
+    "collectedAt": "2026-12-22T07:05:54.827Z"
   }
 }

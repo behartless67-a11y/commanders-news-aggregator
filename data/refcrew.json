@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:11:06.096Z",
+  "fetchedAt": "2026-12-22T07:07:08.938Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8917,6 +8917,24 @@
         "flags": 3,
         "yards": 18,
         "points": 2.32
+      }
+    },
+    "401873139": {
+      "season": 2026,
+      "week": 15,
+      "date": "2026-12-22T01:15Z",
+      "referee": "Shawn Smith",
+      "home": {
+        "abbr": "KC",
+        "flags": 3,
+        "yards": 25,
+        "points": 1.71
+      },
+      "away": {
+        "abbr": "NE",
+        "flags": 7,
+        "yards": 55,
+        "points": 5.27
       }
     }
   }
