@@ -45,11 +45,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "1"
+          "value": "2"
         },
         {
           "label": "YDS",
-          "value": "12"
+          "value": "20"
         },
         {
           "label": "TD",
@@ -70,15 +70,15 @@
       "fields": [
         {
           "label": "REC",
-          "value": "19"
+          "value": "22"
         },
         {
           "label": "YDS",
-          "value": "384"
+          "value": "428"
         },
         {
           "label": "TD",
-          "value": "2"
+          "value": "3"
         }
       ]
     }
@@ -122,11 +122,11 @@
       "fields": [
         {
           "label": "CAR",
-          "value": "123"
+          "value": "135"
         },
         {
           "label": "YDS",
-          "value": "482"
+          "value": "516"
         },
         {
           "label": "TD",
@@ -147,19 +147,19 @@
       "fields": [
         {
           "label": "CMP/ATT",
-          "value": "194/299"
+          "value": "209/321"
         },
         {
           "label": "YDS",
-          "value": "2,027"
+          "value": "2,219"
         },
         {
           "label": "TD",
-          "value": "11"
+          "value": "13"
         },
         {
           "label": "INT",
-          "value": "3"
+          "value": "5"
         }
       ]
     }
@@ -201,11 +201,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "54"
+          "value": "59"
         },
         {
           "label": "YDS",
-          "value": "575"
+          "value": "649"
         },
         {
           "label": "TD",
@@ -226,11 +226,11 @@
       "fields": [
         {
           "label": "CAR",
-          "value": "53"
+          "value": "58"
         },
         {
           "label": "YDS",
-          "value": "211"
+          "value": "236"
         },
         {
           "label": "TD",
@@ -364,11 +364,11 @@
       "fields": [
         {
           "label": "CMP/ATT",
-          "value": "47/75"
+          "value": "48/77"
         },
         {
           "label": "YDS",
-          "value": "580"
+          "value": "603"
         },
         {
           "label": "TD",
@@ -393,11 +393,11 @@
       "fields": [
         {
           "label": "REC",
-          "value": "40"
+          "value": "41"
         },
         {
           "label": "YDS",
-          "value": "381"
+          "value": "390"
         },
         {
           "label": "TD",
@@ -504,15 +504,15 @@
       "fields": [
         {
           "label": "REC",
-          "value": "41"
+          "value": "45"
         },
         {
           "label": "YDS",
-          "value": "480"
+          "value": "526"
         },
         {
           "label": "TD",
-          "value": "2"
+          "value": "3"
         }
       ]
     }
@@ -563,7 +563,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "36"
+          "value": "43"
         },
         {
           "label": "SACK",
@@ -588,11 +588,11 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "24"
+          "value": "25"
         },
         {
           "label": "SACK",
-          "value": "1.5"
+          "value": "2.5"
         },
         {
           "label": "INT",
@@ -638,7 +638,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "32"
+          "value": "34"
         },
         {
           "label": "SACK",
@@ -663,7 +663,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "57"
+          "value": "63"
         },
         {
           "label": "SACK",
@@ -688,7 +688,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "43"
+          "value": "44"
         },
         {
           "label": "SACK",
@@ -738,7 +738,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "15"
+          "value": "16"
         },
         {
           "label": "SACK",
@@ -763,7 +763,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "4"
+          "value": "5"
         },
         {
           "label": "SACK",
@@ -788,7 +788,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "84"
+          "value": "96"
         },
         {
           "label": "SACK",
@@ -838,7 +838,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "58"
+          "value": "63"
         },
         {
           "label": "SACK",
@@ -863,7 +863,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "17"
+          "value": "18"
         },
         {
           "label": "SACK",
@@ -913,7 +913,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "13"
+          "value": "15"
         },
         {
           "label": "SACK",
@@ -963,7 +963,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "33"
+          "value": "34"
         },
         {
           "label": "SACK",
@@ -988,7 +988,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "12"
+          "value": "13"
         },
         {
           "label": "SACK",
@@ -1013,7 +1013,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "100"
+          "value": "108"
         },
         {
           "label": "SACK",
@@ -1038,7 +1038,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "62"
+          "value": "69"
         },
         {
           "label": "SACK",
@@ -1046,7 +1046,7 @@
         },
         {
           "label": "INT",
-          "value": "0"
+          "value": "1"
         }
       ]
     }
@@ -1088,11 +1088,11 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "25"
+          "value": "26"
         },
         {
           "label": "SACK",
-          "value": "2"
+          "value": "3"
         },
         {
           "label": "INT",
@@ -1113,7 +1113,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "110"
+          "value": "130"
         },
         {
           "label": "SACK",
@@ -1138,7 +1138,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "38"
+          "value": "39"
         },
         {
           "label": "SACK",
@@ -1163,7 +1163,7 @@
       "fields": [
         {
           "label": "TCKL",
-          "value": "17"
+          "value": "22"
         },
         {
           "label": "SACK",
@@ -1192,7 +1192,19 @@
     "position": "PK",
     "espnId": "4243371",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4243371.png",
-    "stats": null
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "FG",
+          "value": "14-17"
+        },
+        {
+          "label": "XP",
+          "value": "16/18"
+        }
+      ]
+    }
   },
   {
     "slug": "tress-way",
@@ -1206,15 +1218,15 @@
       "fields": [
         {
           "label": "PUNTS",
-          "value": "58"
+          "value": "62"
         },
         {
           "label": "AVG",
-          "value": "48.0"
+          "value": "47.9"
         },
         {
           "label": "IN20",
-          "value": "20"
+          "value": "23"
         }
       ]
     }
@@ -1431,11 +1443,11 @@
       "fields": [
         {
           "label": "FG",
-          "value": "29-33"
+          "value": "29-34"
         },
         {
           "label": "XP",
-          "value": "22/26"
+          "value": "25/29"
         }
       ]
     }
@@ -1541,11 +1553,11 @@
     "espnId": "3052059",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3052059.png",
     "stats": {
-      "season": 2025,
+      "season": 2026,
       "fields": [
         {
           "label": "TCKL",
-          "value": "6"
+          "value": "2"
         },
         {
           "label": "SACK",
@@ -1583,7 +1595,23 @@
     "position": "WR",
     "espnId": "4689334",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4689334.png",
-    "stats": null
+    "stats": {
+      "season": 2025,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "6"
+        },
+        {
+          "label": "YDS",
+          "value": "86"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
   },
   {
     "slug": "kyle-kennard",
