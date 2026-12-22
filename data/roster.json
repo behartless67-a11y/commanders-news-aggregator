@@ -702,31 +702,6 @@
     }
   },
   {
-    "slug": "daniel-ekuale",
-    "name": "Daniel Ekuale",
-    "jersey": "93",
-    "position": "DT",
-    "espnId": "3052059",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3052059.png",
-    "stats": {
-      "season": 2025,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "6"
-        },
-        {
-          "label": "SACK",
-          "value": "0"
-        },
-        {
-          "label": "INT",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "javontae-jean-baptiste",
     "name": "Javontae Jean-Baptiste",
     "jersey": "41",
@@ -1211,27 +1186,6 @@
     "stats": null
   },
   {
-    "slug": "drew-stevens",
-    "name": "Drew Stevens",
-    "jersey": "19",
-    "position": "PK",
-    "espnId": "5081335",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/5081335.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "FG",
-          "value": "29-33"
-        },
-        {
-          "label": "XP",
-          "value": "22/26"
-        }
-      ]
-    }
-  },
-  {
     "slug": "tress-way",
     "name": "Tress Way",
     "jersey": "10",
@@ -1457,6 +1411,27 @@
     }
   },
   {
+    "slug": "drew-stevens",
+    "name": "Drew Stevens",
+    "jersey": "19",
+    "position": "PK",
+    "espnId": "5081335",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/5081335.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "FG",
+          "value": "29-33"
+        },
+        {
+          "label": "XP",
+          "value": "22/26"
+        }
+      ]
+    }
+  },
+  {
     "slug": "laremy-tunsil",
     "name": "Laremy Tunsil",
     "jersey": "78",
@@ -1548,6 +1523,31 @@
     "espnId": "4686092",
     "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4686092.png",
     "stats": null
+  },
+  {
+    "slug": "daniel-ekuale",
+    "name": "Daniel Ekuale",
+    "jersey": "93",
+    "position": "DT",
+    "espnId": "3052059",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3052059.png",
+    "stats": {
+      "season": 2025,
+      "fields": [
+        {
+          "label": "TCKL",
+          "value": "6"
+        },
+        {
+          "label": "SACK",
+          "value": "0"
+        },
+        {
+          "label": "INT",
+          "value": "0"
+        }
+      ]
+    }
   },
   {
     "slug": "julian-good-jones",

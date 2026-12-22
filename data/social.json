@@ -1,16 +1,4 @@
 {
-  "social-603dff8af01a": {
-    "id": "social-603dff8af01a",
-    "url": "https://x.com/BenStandig/status/2131567989526765570",
-    "text": "Payton Pritchard making shots at Hinkle is the definition of on-the-nose.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-12T01:53:05.000Z",
-    "collectedAt": "2026-12-12T05:53:27.325Z"
-  },
   "social-41ef6f1bbbc4": {
     "id": "social-41ef6f1bbbc4",
     "url": "https://x.com/Commanders/status/2131894369544437769",
@@ -6277,5 +6265,67 @@
     "images": [],
     "publishedAt": "2026-12-21T18:35:53.000Z",
     "collectedAt": "2026-12-21T23:06:25.445Z"
+  },
+  "social-21cd1b0fc8b3": {
+    "id": "social-21cd1b0fc8b3",
+    "url": "https://x.com/JPFinlayNBCS/status/2135161876074189234",
+    "text": "One funny thing from my college text thread: My Giants fan friends are convinced the NFC East is far from over.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-21T23:53:55.000Z",
+    "collectedAt": "2026-12-22T02:10:05.607Z"
+  },
+  "social-1a9d892f617d": {
+    "id": "social-1a9d892f617d",
+    "url": "https://x.com/JPFinlayNBCS/status/2135160929641693568",
+    "text": "Data supports what we all see: Washington plays up - or down - to the level of its competition.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-21T23:50:09.000Z",
+    "collectedAt": "2026-12-22T02:10:05.607Z"
+  },
+  "social-47c6037c5174": {
+    "id": "social-47c6037c5174",
+    "url": "https://x.com/BenStandig/status/2135193284586746000",
+    "text": "The fighting @coach_c_caputo@twitter.com 's are rolling.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2026-12-22T01:58:43.000Z",
+    "collectedAt": "2026-12-22T02:10:08.569Z"
+  },
+  "social-1ec9746badd9": {
+    "id": "social-1ec9746badd9",
+    "url": "https://x.com/BenStandig/status/2135189153255981349",
+    "text": "Perhaps it's time to retire the notion that the Commanders play down to the level of their competition. Perhaps that's their level. On Washington's inability to sustain success, losing Drew Stevens, Sonny Styles' offense and a closer look at who was — and wasn't — on the field for Atlanta's late TD. the-commanders-blew-it-again",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/827/424/250/833/477/original/04363b587fe5f269.jpg"
+    ],
+    "publishedAt": "2026-12-22T01:42:18.000Z",
+    "collectedAt": "2026-12-22T02:10:08.569Z"
+  },
+  "social-f9a2f572d9a1": {
+    "id": "social-f9a2f572d9a1",
+    "url": "https://x.com/pfrumors/status/2135193360151539975",
+    "text": "The Commanders will have to navigate the rest of the regular season without Drew Stevens commanders-place-k-drew-stevens-on-ir-claim-k-riley-patterson",
+    "handle": "pfrumors",
+    "author": "Pro Football Rumors",
+    "label": "PFR",
+    "sourceKey": "@pfrumors",
+    "images": [],
+    "publishedAt": "2026-12-22T01:59:01.000Z",
+    "collectedAt": "2026-12-22T02:10:19.979Z"
   }
 }
