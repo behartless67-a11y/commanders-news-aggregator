@@ -1,16 +1,4 @@
 {
-  "commanders-youtube-433e97e6b35c": {
-    "id": "commanders-youtube-433e97e6b35c",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=Hg1808CLGlY",
-    "title": "Gameday LIVE: Commanders Look For Two In A Row Today vs. The Rams | NFL Week 9",
-    "excerpt": "",
-    "publishedAt": "2026-11-08T17:48:21.000Z",
-    "collectedAt": "2026-11-08T20:30:17.318Z"
-  },
   "pft-74ceae3ed263": {
     "id": "pft-74ceae3ed263",
     "sourceId": "pft",
@@ -21,18 +9,6 @@
     "title": "Commanders have 10-6 lead over Rams at halftime",
     "excerpt": "The Commanders have a 10-6 lead over the Rams at halftime. \n Washington has attacked the Rams defense well, with Rachaad White rushing for 26 yards on six carries. He also took a key screen pass 45 yards to set up a score.\n Jayden Daniels is 8-of-11 for 115 yards with a touchdown, connecting with Van Jefferson for a 7-yard score early in the second quarter.\n But Myles Garrett, playing for the first time since Week 1, picked up a strip-sack in the second quarter to help limit Washington’s…",
     "publishedAt": "2026-11-08T19:32:13.000Z",
-    "collectedAt": "2026-11-08T20:30:19.535Z"
-  },
-  "pft-9d23d5a372ed": {
-    "id": "pft-9d23d5a372ed",
-    "sourceId": "pft",
-    "sourceName": "Pro Football Talk",
-    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
-    "category": "league",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-tosses-7-yard-td-commanders-lead-rams-10-3",
-    "title": "Jayden Daniels tosses 7-yard TD, Commanders lead Rams 10-3",
-    "excerpt": "The Commanders have gotten the first touchdown in Sunday's matchup with the Rams. \n Jayden Daniels connected with former Ram Van Jefferson for a 7-yard touchdown, putting Washington up 10-3 with 14:00 left in the second quarter. \n Rachaad White had the big play to put the Commanders in scoring position, taking a screen pass 45 yards down to the Los Angeles 7-yard line.\n On the next play, Daniels hit Jefferson over the middle for his seventh passing touchdown of the season.\n Washington had…",
-    "publishedAt": "2026-11-08T18:43:04.000Z",
     "collectedAt": "2026-11-08T20:30:19.535Z"
   },
   "hogs-haven-e10375695882": {
@@ -17491,7 +17467,7 @@
     "category": "team",
     "url": "https://www.hogshaven.com/washington-commanders-game-information/464139/commanders-vs-vikings-week-16-why-the-recent-numbers-point-to-a-close-game",
     "title": "Commanders vs. Vikings Week 16: Stats, analytics point to close game",
-    "excerpt": "On the face of it, a trip to Minneapolis to play the 10-4 Minnesota Vikings looks like a daunting Week 16 assignment for the Washington Commanders. The Vikings boast the league’s top-ranked scoring defense for the full 2026 season (16.3 points allowed per game), and U.S. Bank Stadium is rarely an easy environment for visiting offenses.\n\n But if you look strictly at how these two teams have played since Washington’s bye week—from Week 8 through Week 15—the gap between them disappears. In fact,…",
+    "excerpt": "On the face of it, a trip to Minneapolis to play the 10-4 Minnesota Vikings looks like a daunting Week 16 assignment for the Washington Commanders. The Vikings boast the league’s top-ranked scoring defense for the full 2026 season (16.3 points allowed per game), and U.S. Bank Stadium is rarely an easy environment for visiting offenses. \n\n But if you look strictly at how these two teams have played since Washington’s bye week—from Week 8 through Week 15—the gap between them disappears. In fact,…",
     "publishedAt": "2026-12-23T13:09:16.000Z",
     "collectedAt": "2026-12-23T17:05:32.673Z"
   },
@@ -17590,5 +17566,77 @@
     "excerpt": "MINNEAPOLIS, MINNESOTA - DECEMBER 20: Levi Drake Rodriguez #50 of the Minnesota Vikings celebrates with Eric Wilson #55 of the Minnesota Vikings against the Detroit Lions dduring the third quarter at U.S. Bank Stadium on December 20, 2026 in Minneapolis, Minnesota. (Photo by Stephen Maturen/Getty Images) | Getty Images Usually, Wednesday is the day were we bring you the map from the folks at 506 Sports showing you where the Minnesota Vikings game for the week is going to be aired around the…",
     "publishedAt": "2026-12-23T16:06:26.000Z",
     "collectedAt": "2026-12-23T17:07:20.622Z"
+  },
+  "commanders-official-f2898ebce013": {
+    "id": "commanders-official-f2898ebce013",
+    "sourceId": "commanders-official",
+    "sourceName": "Commanders.com",
+    "sourceHomepage": "https://www.commanders.com/news/",
+    "category": "team",
+    "url": "https://www.commanders.com/news/extra-points-what-s-your-favorite-holiday-season-tradition",
+    "title": "Extra Points: What's Your Favorite Holiday Season Tradition?",
+    "excerpt": "Lights have been strung and wreaths have been stationed around the BigBear.ai Performance Center, which means it felt right to jingle down to the locker room to hear from the guys about some of their favorite holiday season traditions -- new and old.",
+    "publishedAt": "2026-12-23T17:12:54.000Z",
+    "collectedAt": "2026-12-23T19:00:02.137Z"
+  },
+  "hogs-haven-8c1797379aa4": {
+    "id": "hogs-haven-8c1797379aa4",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/pressers/464119/david-blough-three-opportunities-left-get-it-to-click-a-little-quicker",
+    "title": "David Blough: “We’ve got three opportunities left, and we’ve got to get it to click a little quicker”",
+    "excerpt": "The Washington Commanders season has been a roller coaster so far with a more lows than highs. The team was on track for a battle to the end of the year for the division title with the New York Giants. They were a game behind a week ago, and held the head-to-head tiebreaker. Another big low came as the Commanders let Andy Dalton score on an 80-yard drive and capped off the win with a 2-point conversion. That loss changed everything for Washington’s season, and all the questions and concerns…",
+    "publishedAt": "2026-12-23T17:00:00.000Z",
+    "collectedAt": "2026-12-23T19:00:02.294Z"
+  },
+  "hogs-haven-718a5851c2b3": {
+    "id": "hogs-haven-718a5851c2b3",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-news/464009/washington-pro-football-encyclopedia-book-review-commanders-redskins-franchise-history",
+    "title": "Washington Pro Football Encyclopedia – A must-have for the diehard Washington fan",
+    "excerpt": "Redskins and Commanders team historian Mike Richman recently released his nearly 600-page updated edition of the “Washington Pro Football Encyclopedia: Redskins and Commanders.”\n\n \n FRESH OFF THE PRESS 🚨📖✍️\n\nUpdated edition of the Washington Pro Football Encyclopedia is set to be released in October! \n\nIt’s the latest book by Redskins & Commanders team historian Mike Richman. \n\nMore info here: https://t.co/dWIGmGern6 @msr_journalist @DCNewsNow pic.twitter.com/F12YggpyPv \n&mdash; Alex Flum…",
+    "publishedAt": "2026-12-23T16:14:33.000Z",
+    "collectedAt": "2026-12-23T19:00:02.294Z"
+  },
+  "riggos-rag-4c7b875b3ffe": {
+    "id": "riggos-rag-4c7b875b3ffe",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-latest-coaching-calamity-cuts-core-dan-quinn-failures",
+    "title": "Commanders' latest coaching calamity cuts to the core of Dan Quinn's failures",
+    "excerpt": "The Washington Commanders' latest coaching calamity cuts to the core of head coach Dan Quinn's failures this season.",
+    "publishedAt": "2026-12-23T17:00:02.000Z",
+    "collectedAt": "2026-12-23T19:00:03.862Z"
+  },
+  "clutchpoints-7ae3754fd19b": {
+    "id": "clutchpoints-7ae3754fd19b",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-rumors-is-dan-quinn-definitely-toast-after-falcons-debacle-heres-what-nfl-insiders-are-saying",
+    "title": "Commanders rumors: Is Dan Quinn definitely toast after Falcons debacle? Here’s what NFL insiders are saying",
+    "excerpt": "With the Washington Commanders’ 2026 season in life support after the 22-21 collapse against the Atlanta Falcons on Sunday, head coach Dan Quinn’s job security has been questioned. As the Commanders’ loss to the Falcons is one that’s going to sting, these NFL insiders offer insight into Quinn’s chances of being fired or returning.\n\n Starting with NFL insider Tom Pelissero, a reader might ask whether Washington will still employ Quinn, and the writer cites how much of a “roller-coaster season”…",
+    "publishedAt": "2026-12-23T17:50:50.000Z",
+    "collectedAt": "2026-12-23T19:00:04.047Z"
+  },
+  "clutchpoints-49a801c4ba8e": {
+    "id": "clutchpoints-49a801c4ba8e",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-washington-terry-mclaurin-replacement-jayden-daniels-clutchpoints-latest-mock-draft",
+    "title": "Commanders land Terry McLaurin replacement Jayden Daniels will love in ClutchPoints’ latest mock draft",
+    "excerpt": "The Washington Commanders recently saw their playoff hopes placed on life support with a disastrous home loss to the Atlanta Falcons at home. The Commanders led this game for most of the way but saw their defense collapse late, capped off by an interception from Jayden Daniels to officially end things.\n\n While Daniels has had some strong moments this season, he hasn’t had a ton of support in the wide receiver department, with star Terry McLaurin having missed every game since Week 6 due to an…",
+    "publishedAt": "2026-12-23T17:16:20.000Z",
+    "collectedAt": "2026-12-23T19:00:04.047Z"
   }
 }
