@@ -7,10 +7,31 @@
     "notes": null
   },
   {
+    "name": "Amik Robertson",
+    "position": "CB",
+    "status": "Questionable",
+    "bodyPart": "Ankle",
+    "notes": null
+  },
+  {
+    "name": "Antonio Williams",
+    "position": "WR",
+    "status": "Questionable",
+    "bodyPart": "Knee",
+    "notes": "Surgery"
+  },
+  {
     "name": "Athan Kaliakmanis",
     "position": "QB",
     "status": "Out",
     "bodyPart": "Coach's Decision",
+    "notes": null
+  },
+  {
+    "name": "Brandon Aiyuk",
+    "position": "WR",
+    "status": "Questionable",
+    "bodyPart": "Lower Body",
     "notes": null
   },
   {
@@ -26,6 +47,13 @@
     "status": "IR",
     "bodyPart": "Foot",
     "notes": "Surgery"
+  },
+  {
+    "name": "Deatrich Wise Jr.",
+    "position": "DE",
+    "status": "Questionable",
+    "bodyPart": "Foot",
+    "notes": null
   },
   {
     "name": "Drew Stevens",
@@ -53,6 +81,13 @@
     "position": "CB",
     "status": "Out",
     "bodyPart": "Coach's Decision",
+    "notes": null
+  },
+  {
+    "name": "Frankie Luvu",
+    "position": "LB",
+    "status": "Questionable",
+    "bodyPart": "Ankle",
     "notes": null
   },
   {
@@ -98,6 +133,20 @@
     "notes": null
   },
   {
+    "name": "Jordan Magee",
+    "position": "LB",
+    "status": "Questionable",
+    "bodyPart": "Ankle",
+    "notes": null
+  },
+  {
+    "name": "K'Lavon Chaisson",
+    "position": "LB",
+    "status": "Questionable",
+    "bodyPart": "Knee",
+    "notes": null
+  },
+  {
     "name": "Laremy Tunsil",
     "position": "OL",
     "status": "IR",
@@ -130,6 +179,20 @@
     "position": "RB",
     "status": "Out",
     "bodyPart": "Coach's Decision",
+    "notes": null
+  },
+  {
+    "name": "Sam Cosmi",
+    "position": "OL",
+    "status": "Questionable",
+    "bodyPart": "Ankle",
+    "notes": null
+  },
+  {
+    "name": "Stefon Diggs",
+    "position": "WR",
+    "status": "Questionable",
+    "bodyPart": "Knee",
     "notes": null
   },
   {
