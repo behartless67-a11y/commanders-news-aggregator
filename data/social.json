@@ -47,18 +47,6 @@
     "publishedAt": "2026-12-13T23:40:00.000Z",
     "collectedAt": "2026-12-14T06:27:34.207Z"
   },
-  "social-4b583192d0ba": {
-    "id": "social-4b583192d0ba",
-    "url": "https://x.com/Commanders/status/2132250462921400512",
-    "text": "15 rounds 🥊 @budlight@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-12-13T23:05:00.000Z",
-    "collectedAt": "2026-12-14T06:27:34.207Z"
-  },
   "social-9efe1ce394fe": {
     "id": "social-9efe1ce394fe",
     "url": "https://x.com/JPFinlayNBCS/status/2132335287435161875",
@@ -133,30 +121,6 @@
     "publishedAt": "2026-12-13T23:38:15.000Z",
     "collectedAt": "2026-12-14T06:27:35.675Z"
   },
-  "social-6d73e95dbb48": {
-    "id": "social-6d73e95dbb48",
-    "url": "https://x.com/JPFinlayNBCS/status/2132243803805196605",
-    "text": "Going live from Landover now eature=share",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-13T22:38:32.000Z",
-    "collectedAt": "2026-12-14T06:27:35.675Z"
-  },
-  "social-aa4af958fb26": {
-    "id": "social-aa4af958fb26",
-    "url": "https://x.com/JPFinlayNBCS/status/2132237149017624795",
-    "text": "Dan Quinn said he was surprised how light of a day Jayden had in the pass game but it showed growth for David Blough to stick with the run when the pass wasn’t working",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-13T22:12:06.000Z",
-    "collectedAt": "2026-12-14T06:27:35.675Z"
-  },
   "social-e072717c6380": {
     "id": "social-e072717c6380",
     "url": "https://x.com/john_keim/status/2132330162440265912",
@@ -181,20 +145,6 @@
     "publishedAt": "2026-12-14T03:10:26.000Z",
     "collectedAt": "2026-12-14T06:27:37.055Z"
   },
-  "social-0b88f8b16dca": {
-    "id": "social-0b88f8b16dca",
-    "url": "https://x.com/NextGenStats/status/2132242122434805815",
-    "text": "Jacory Croskey-Merritt rushed for 130 yards against the Texans, 67 yards over expected. He gained 94 yards on 8 carries against stacked boxes (8+ defenders), including a 56-yard run on which he reached a top speed of 21.44 mph (2nd-fastest of his career). #HOUvsWAS | #RaiseHail",
-    "handle": "NextGenStats",
-    "author": "Next Gen Stats",
-    "label": "",
-    "sourceKey": "@john_keim",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/781/377/794/283/090/original/fdf35e2bf461d8ce.jpg"
-    ],
-    "publishedAt": "2026-12-13T22:31:51.000Z",
-    "collectedAt": "2026-12-14T06:27:37.055Z"
-  },
   "social-c7bee286d8ed": {
     "id": "social-c7bee286d8ed",
     "url": "https://x.com/john_keim/status/2132282899466493970",
@@ -205,54 +155,6 @@
     "sourceKey": "@john_keim",
     "images": [],
     "publishedAt": "2026-12-14T01:13:53.000Z",
-    "collectedAt": "2026-12-14T06:27:37.055Z"
-  },
-  "social-ecbb09cc4575": {
-    "id": "social-ecbb09cc4575",
-    "url": "https://x.com/john_keim/status/2132249997068599409",
-    "text": "As Dan Quinn pointed out, Bill Croskey-Merritt’s performance on third down was key. Three carries for 68 yards and three first downs.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-13T23:03:09.000Z",
-    "collectedAt": "2026-12-14T06:27:37.055Z"
-  },
-  "social-7c82148baea9": {
-    "id": "social-7c82148baea9",
-    "url": "https://x.com/john_keim/status/2132242613109420433",
-    "text": "Lucas Patrick on Jayden Daniels: \"I'm trying to think of any player I've played with that's as special as 5. The smoothness. On Bill's long run I tried to turn around and get excited ... He is the most calm killer.\"",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-13T22:33:48.000Z",
-    "collectedAt": "2026-12-14T06:27:37.055Z"
-  },
-  "social-69022d6420a1": {
-    "id": "social-69022d6420a1",
-    "url": "https://x.com/john_keim/status/2132239924653178916",
-    "text": "Washington has now won 5 of its last 7 games.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-13T22:23:07.000Z",
-    "collectedAt": "2026-12-14T06:27:37.055Z"
-  },
-  "social-5eb4e7545b0f": {
-    "id": "social-5eb4e7545b0f",
-    "url": "https://x.com/john_keim/status/2132238343018549264",
-    "text": "Dan Quinn, asked about the wild swings in the last quarter, said “my wife would say, ‘there’s other ways to do this. You’re killing me.’l",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-13T22:16:50.000Z",
     "collectedAt": "2026-12-14T06:27:37.055Z"
   },
   "social-ae906b072132": {
@@ -319,30 +221,6 @@
     "publishedAt": "2026-12-14T00:24:01.000Z",
     "collectedAt": "2026-12-14T06:27:38.500Z"
   },
-  "social-5271f83f321a": {
-    "id": "social-5271f83f321a",
-    "url": "https://x.com/BenStandig/status/2132249832634929470",
-    "text": "From @NextGenStats : K'Lavon Chaisson tied his season high with seven pressures (3 quick pressures) on 35 pass rushes against the Texans in Week 14. Houston played without its starting tackles. Most of Chaisson's prowess came against RT Braden Smith, who allowed four pressures in 10 matchups.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-13T23:02:30.000Z",
-    "collectedAt": "2026-12-14T06:27:38.500Z"
-  },
-  "social-8f7e0174e9a6": {
-    "id": "social-8f7e0174e9a6",
-    "url": "https://x.com/BenStandig/status/2132248374967681128",
-    "text": "RG Sam Cosmi returned after leaving the game with an ankle injury. He wore a walking boot in the postgame locker room. The pain these guys play through and endure is so underappreciated.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-13T22:56:42.000Z",
-    "collectedAt": "2026-12-14T06:27:38.500Z"
-  },
   "social-6147852ea47d": {
     "id": "social-6147852ea47d",
     "url": "https://x.com/tashanreed/status/2132320604636279054",
@@ -379,66 +257,6 @@
     "publishedAt": "2026-12-13T23:58:52.000Z",
     "collectedAt": "2026-12-14T06:27:39.985Z"
   },
-  "social-6e717ae93490": {
-    "id": "social-6e717ae93490",
-    "url": "https://x.com/tashanreed/status/2132239067136077976",
-    "text": "#Commanders HC Dan Quinn said he won't have an update on WR Dyami Brown (knee) until tomorrow.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-13T22:19:43.000Z",
-    "collectedAt": "2026-12-14T06:27:39.985Z"
-  },
-  "social-f0123450a3fe": {
-    "id": "social-f0123450a3fe",
-    "url": "https://x.com/tashanreed/status/2132230742658744515",
-    "text": "#Commanders RG Sam Cosmi had a walking boot on his left foot in the locker room. He suffered an ankle injury in the first quarter but came back in the third and finished the game. He'll have to undergo testing tomorrow to determine the severity of the injury.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-13T21:46:38.000Z",
-    "collectedAt": "2026-12-14T06:27:39.985Z"
-  },
-  "social-749a7214a74c": {
-    "id": "social-749a7214a74c",
-    "url": "https://x.com/tashanreed/status/2132221256426766793",
-    "text": "Stevens' kick is good. The #Commanders swing a massive victory over the Texans and improve to 6-6-1.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-13T21:08:56.000Z",
-    "collectedAt": "2026-12-14T06:27:39.985Z"
-  },
-  "social-720a406b56d6": {
-    "id": "social-720a406b56d6",
-    "url": "https://x.com/tashanreed/status/2132220819459756039",
-    "text": "Daniels took off for 29 and the #Commanders are well into FG range",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-13T21:07:12.000Z",
-    "collectedAt": "2026-12-14T06:27:39.985Z"
-  },
-  "social-9be294b77b3c": {
-    "id": "social-9be294b77b3c",
-    "url": "https://x.com/tashanreed/status/2132220539863544092",
-    "text": "The #Commanders are moving it...",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-13T21:06:06.000Z",
-    "collectedAt": "2026-12-14T06:27:39.985Z"
-  },
   "social-6eb7f600f7ff": {
     "id": "social-6eb7f600f7ff",
     "url": "https://x.com/MikeGarafolo/status/2132272666581098832",
@@ -451,18 +269,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/781/912/871/977/208/original/11c594a0dc0a17ba.jpg"
     ],
     "publishedAt": "2026-12-14T00:33:14.000Z",
-    "collectedAt": "2026-12-14T06:27:45.627Z"
-  },
-  "social-869eee9e55a2": {
-    "id": "social-869eee9e55a2",
-    "url": "https://x.com/MikeGarafolo/status/2132221612556419264",
-    "text": "The #Commanders move to 6-6-1. They’ll be rooting for the #Seahawks in 15 minutes.",
-    "handle": "MikeGarafolo",
-    "author": "Mike Garafolo",
-    "label": "",
-    "sourceKey": "@MikeGarafolo",
-    "images": [],
-    "publishedAt": "2026-12-13T21:10:21.000Z",
     "collectedAt": "2026-12-14T06:27:45.627Z"
   },
   "social-b9718556f62a": {
@@ -500,131 +306,6 @@
     "images": [],
     "publishedAt": "2026-12-13T23:42:16.000Z",
     "collectedAt": "2026-12-14T06:27:50.443Z"
-  },
-  "social-893da13d32a1": {
-    "id": "social-893da13d32a1",
-    "url": "https://x.com/LanceMedow/status/2132222809703121054",
-    "text": "#Commanders are 5-2 since their Week 7 bye & at .500 (6-6-1) for the first time since the season started their overtime victory over the #Texans is their 3rd during this stretch decided by 3 pts or less",
-    "handle": "LanceMedow",
-    "author": "Lance Medow",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-13T21:15:07.000Z",
-    "collectedAt": "2026-12-14T06:27:50.443Z"
-  },
-  "social-1a29a4723b10": {
-    "id": "social-1a29a4723b10",
-    "url": "https://x.com/RapSheet/status/2132221563026153912",
-    "text": "RE: ses/2132221331618062393 A stay-alive win for the #Commanders .",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-13T21:10:10.000Z",
-    "collectedAt": "2026-12-14T06:27:50.443Z"
-  },
-  "social-ec5c09d6e452": {
-    "id": "social-ec5c09d6e452",
-    "url": "https://x.com/rydunleavy/status/2132221440904888581",
-    "text": "#Commanders upset win Bigger game for #Giants",
-    "handle": "rydunleavy",
-    "author": "Ryan Dunleavy",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-13T21:09:40.000Z",
-    "collectedAt": "2026-12-14T06:27:50.443Z"
-  },
-  "social-40d842d2a806": {
-    "id": "social-40d842d2a806",
-    "url": "https://masto.ai/@venitamathias/117781053409888012",
-    "text": "#commanders #NFL WIN with FG In OT. 22-19 Hail Victory.",
-    "handle": "venitamathias",
-    "author": "Venita",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-13T21:10:49.000Z",
-    "collectedAt": "2026-12-14T06:27:50.443Z"
-  },
-  "social-5786988dccdb": {
-    "id": "social-5786988dccdb",
-    "url": "https://mstdn.social/@TechBean/117781048253548357",
-    "text": "#HOUvsWAS #HTTC #TakeCommand #RaiseHail #Commanders #Texans #NFL",
-    "handle": "TechBean",
-    "author": "Bean 🇺🇸🇻🇪",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-13T21:09:30.000Z",
-    "collectedAt": "2026-12-14T06:27:50.443Z"
-  },
-  "social-80f51964df0a": {
-    "id": "social-80f51964df0a",
-    "url": "https://x.com/Commanders/status/2132240647713173567",
-    "text": "✌️✌️✌️ @sonnystyles_@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "#RaiseHail",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/781/371/653/233/518/original/8a010b18902869e1.jpg"
-    ],
-    "publishedAt": "2026-12-13T22:26:00.000Z",
-    "collectedAt": "2026-12-14T06:27:51.716Z"
-  },
-  "social-e639e36b21d9": {
-    "id": "social-e639e36b21d9",
-    "url": "https://x.com/Commanders/status/2132236157698376056",
-    "text": "Drew called game @bigbearai@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "#RaiseHail",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/781/371/377/885/923/original/bd4ad693c9affee7.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/781/371/401/859/975/original/9776491fb1b4a60d.jpg"
-    ],
-    "publishedAt": "2026-12-13T22:08:09.000Z",
-    "collectedAt": "2026-12-14T06:27:51.716Z"
-  },
-  "social-276a6014cd24": {
-    "id": "social-276a6014cd24",
-    "url": "https://x.com/Commanders/status/2132228741904396512",
-    "text": "DUBS IN THE CHAAAT @forthepeople@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "#RaiseHail",
-    "images": [],
-    "publishedAt": "2026-12-13T21:38:41.000Z",
-    "collectedAt": "2026-12-14T06:27:51.716Z"
-  },
-  "social-1d52d1b65e24": {
-    "id": "social-1d52d1b65e24",
-    "url": "https://mastodon.social/@Ehay2k/117781051959733887",
-    "text": "I have never seen a team pull out wins as many times despite its many failures and terrible coaching decisions, as Washington has over the past 3 years. #RaiseHail #washingtoncommanders",
-    "handle": "Ehay2k",
-    "author": "Ehay2k",
-    "label": "",
-    "sourceKey": "#RaiseHail",
-    "images": [],
-    "publishedAt": "2026-12-13T21:10:27.414Z",
-    "collectedAt": "2026-12-14T06:27:51.716Z"
-  },
-  "social-4c757fa5e66d": {
-    "id": "social-4c757fa5e66d",
-    "url": "https://mastodon.online/@DCAbloob/117781052629860916",
-    "text": "NFL football - Washington Commanders 22 Houston Texans 19 (final/ot) - #HTTC #NFL",
-    "handle": "DCAbloob",
-    "author": "Everett Will",
-    "label": "",
-    "sourceKey": "#HTTC",
-    "images": [],
-    "publishedAt": "2026-12-13T21:10:37.000Z",
-    "collectedAt": "2026-12-14T06:27:51.984Z"
   },
   "social-f6ba1494ce37": {
     "id": "social-f6ba1494ce37",
