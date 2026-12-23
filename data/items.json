@@ -71,18 +71,6 @@
     "publishedAt": "2026-11-08T10:30:00.000Z",
     "collectedAt": "2026-11-08T15:14:03.888Z"
   },
-  "commanders-youtube-ae5dcafad2ed": {
-    "id": "commanders-youtube-ae5dcafad2ed",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=2Ye4HNAuU3M",
-    "title": "HC Dan Quinn Previews Los Angeles Rams Matchup | Washington Commanders | The Gameplan | NFL",
-    "excerpt": "",
-    "publishedAt": "2026-11-08T05:00:18.000Z",
-    "collectedAt": "2026-11-08T15:14:07.630Z"
-  },
   "cbs-nfl-d2dd1170aef0": {
     "id": "cbs-nfl-d2dd1170aef0",
     "sourceId": "cbs-nfl",
@@ -17590,5 +17578,65 @@
     "excerpt": "Commanders receiver Treylon Burks (quadriceps) wasn’t available to practice during Tuesday’s jog-through session, one that started preparations for Saturday night’s game against the host Minnesota Vikings .\n That was reflected on a Commanders participation report that was released on Tuesday evening. Since the Commanders conducted a walk-through style of practice, the report is technically classified as an estimation. \n While head coach Dan Quinn said it’s a longshot that Burks will play, the…",
     "publishedAt": "2026-12-22T22:36:33.000Z",
     "collectedAt": "2026-12-23T00:30:15.152Z"
+  },
+  "hogs-haven-6583eb1755ad": {
+    "id": "hogs-haven-6583eb1755ad",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/464064/sonny-styles-cracks-pro-bowl-lb-top-10-lets-vote-him-in-all-atwitter",
+    "title": "Sonny Styles cracks Pro Bowl LB top-10; let’s vote him in! – All aTwitter",
+    "excerpt": "SANTA CLARA, CALIFORNIA - OCTOBER 19: Sonny Styles #52 of the Washington Commanders reacts in the second quarter during the game against the San Francisco 49ers at Levi's Stadium on October 19, 2026 in Santa Clara, California. (Photo by Brooke Sutton/Getty Images) | Getty Images \n \n All aTwitter – 23 December 2026\n\n We follow Twitter so you don’t have to\n\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL, and…",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "collectedAt": "2026-12-23T05:05:38.487Z"
+  },
+  "hogs-haven-a0351cd1aa4c": {
+    "id": "hogs-haven-a0351cd1aa4c",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/463559/who-will-have-the-better-nfl-career-sonny-or-jayden-survey",
+    "title": "Who will have the better NFL career, Sonny or Jayden? – survey",
+    "excerpt": "Welcome to SB Nation Reacts, a survey of fans across the NFL. Throughout the year we ask questions of the most plugged-in Commanders fans and fans across the country. \n\n Open this post in the browser to view the embed.\n\n With the regular season winding down to its final month, we’re continuing to ask the standard weekly confidence question; that is, “Are you confident the Commanders are headed in the right direction?”\n\n We’ve been asking that question weekly from September to December for many…",
+    "publishedAt": "2026-12-23T02:18:07.000Z",
+    "collectedAt": "2026-12-23T05:05:38.487Z"
+  },
+  "clutchpoints-0c31eda80a1d": {
+    "id": "clutchpoints-0c31eda80a1d",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-dan-quinn-defiant-jayden-daniels-endorsement-offense-struggles",
+    "title": "Dan Quinn gives defiant Jayden Daniels endorsement while Commanders’ offense struggles",
+    "excerpt": "With only three games remaining, questions remain about the Washington Commanders quarterback Jayden Daniels’ fit in the offensive system and whether they need to make heavy adjustments moving forward. However, head coach Dan Quinn isn’t ready to give up on Daniels despite their offensive struggles late in this season\n\n Quinn made his confidence in Daniels abundantly clear when asked whether the current system suits Daniels.\n\n “Jayden’s good in any system,” Quinn said on Tuesday. “He’s just…",
+    "publishedAt": "2026-12-23T04:45:59.000Z",
+    "collectedAt": "2026-12-23T05:05:39.005Z"
+  },
+  "clutchpoints-c457e4c5f91f": {
+    "id": "clutchpoints-c457e4c5f91f",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/nfl-stories/commanders-vs-vikings-bold-predictions-week-16-saturday-night-football",
+    "title": "Commanders vs. Vikings bold predictions for Week 16 Saturday Night Football",
+    "excerpt": "The Minnesota Vikings (10-4) lost an opportunity to gain control of the NFC North division when they lost to the Detroit Lions Sunday night at U.S. Bank Stadium. Their chances of winning the division title are now quite slim, but the Vikings are on track to gain a Wild Card spot. They are currently in the No. 6 position in the NFC playoff structure, and NFL.com gives the Vikings a 98 percent chance to make the playoffs.\n\n If they hold on to their current spot, they will face the NFC East…",
+    "publishedAt": "2026-12-23T01:21:25.000Z",
+    "collectedAt": "2026-12-23T05:05:39.005Z"
+  },
+  "bullock-film-room-46f4adcb7cc1": {
+    "id": "bullock-film-room-46f4adcb7cc1",
+    "sourceId": "bullock-film-room",
+    "sourceName": "Bullock's Film Room",
+    "sourceHomepage": "https://markbullock.substack.com/",
+    "category": "team",
+    "url": "https://markbullock.substack.com/p/commanders-defense-abandons-identity",
+    "title": "Commanders Defense Abandons Identity vs Falcons",
+    "excerpt": "The Commanders offense has been struggling all season to find an identity, and when they finally found one against the Texans, they immediately went away from it against the Falcons. It was frustrating to see, but almost more frustrating to watch was the Commanders defense against the Falcons. That unit has had a clear identity all season. Daronte Jones has brought over his version of the super aggressive Brian Flores Vikings defensive scheme, built around heavy blitzing schemes and zone/match…",
+    "publishedAt": "2026-12-22T12:22:11.000Z",
+    "collectedAt": "2026-12-23T05:05:41.047Z"
   }
 }
