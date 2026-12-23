@@ -47,30 +47,6 @@
     "publishedAt": "2026-11-08T11:30:00.000Z",
     "collectedAt": "2026-11-08T15:14:03.888Z"
   },
-  "riggos-rag-e3e1ddedf025": {
-    "id": "riggos-rag-e3e1ddedf025",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/puka-nacua-gives-washington-commanders-one-clear-task-keep-momentum-alive",
-    "title": "Puka Nacua gives Commanders one clear task to keep their momentum alive",
-    "excerpt": "Los Angeles Rams wide receiver Puka Nacua gives the Washington Commanders one clear task to keep their momentum alive.",
-    "publishedAt": "2026-11-08T11:00:02.000Z",
-    "collectedAt": "2026-11-08T15:14:03.888Z"
-  },
-  "riggos-rag-7e10e883d9e9": {
-    "id": "riggos-rag-7e10e883d9e9",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/4-bold-washington-commanders-predictions-crunch-week-9-clash-rams",
-    "title": "4 bold Commanders predictions for crunch Week 9 clash with the Rams",
-    "excerpt": "Bold predictions for the Washington Commanders during their crunch Week 9 clash against the Los Angeles Rams at Northwest Stadium.",
-    "publishedAt": "2026-11-08T10:30:00.000Z",
-    "collectedAt": "2026-11-08T15:14:03.888Z"
-  },
   "cbs-nfl-d2dd1170aef0": {
     "id": "cbs-nfl-d2dd1170aef0",
     "sourceId": "cbs-nfl",
@@ -17638,5 +17614,29 @@
     "excerpt": "The Commanders offense has been struggling all season to find an identity, and when they finally found one against the Texans, they immediately went away from it against the Falcons. It was frustrating to see, but almost more frustrating to watch was the Commanders defense against the Falcons. That unit has had a clear identity all season. Daronte Jones has brought over his version of the super aggressive Brian Flores Vikings defensive scheme, built around heavy blitzing schemes and zone/match…",
     "publishedAt": "2026-12-22T12:22:11.000Z",
     "collectedAt": "2026-12-23T05:05:41.047Z"
+  },
+  "riggos-rag-5a7fd4a3abe6": {
+    "id": "riggos-rag-5a7fd4a3abe6",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/6-offseason-mistakes-adam-peters-doomed-washington-commanders-2026-season",
+    "title": "6 offseason mistakes by Adam Peters that doomed Commanders' 2026 season",
+    "excerpt": "The Washington Commanders are staring at another lost season, and these offseason mistakes have played their part.",
+    "publishedAt": "2026-12-23T11:00:00.000Z",
+    "collectedAt": "2026-12-23T11:05:36.720Z"
+  },
+  "clutchpoints-d60e7ba00d36": {
+    "id": "clutchpoints-d60e7ba00d36",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-stefon-diggs-injury-update-falcons-loss",
+    "title": "Commanders’ Stefon Diggs injury update makes loss to Falcons sting even more",
+    "excerpt": "The Washington Commanders have another concern heading into Week 16, as Stefon Diggs appeared on the injury report with knee and foot issues. The timing adds to the frustration after Washington let a late lead slip away against the Atlanta Falcons . The team now faces questions about its receiving options before visiting the Minnesota Vikings.\n\n Commanders reporter Ben Goessling shared the first injury report of the week on X. Diggs was listed as a non-participant in Tuesday’s walkthrough…",
+    "publishedAt": "2026-12-23T10:11:39.000Z",
+    "collectedAt": "2026-12-23T11:05:36.954Z"
   }
 }
