@@ -5927,5 +5927,31 @@
     "images": [],
     "publishedAt": "2026-12-23T19:47:19.399Z",
     "collectedAt": "2026-12-24T00:24:13.778Z"
+  },
+  "social-4ce399e3ff73": {
+    "id": "social-4ce399e3ff73",
+    "url": "https://x.com/JPFinlayNBCS/status/2135923432369828094",
+    "text": "That’s such a bad shot from Trae",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-24T02:20:04.000Z",
+    "collectedAt": "2026-12-24T05:06:24.003Z"
+  },
+  "social-e5f58834acc8": {
+    "id": "social-e5f58834acc8",
+    "url": "https://x.com/JPFinlayNBCS/status/2135903684743872725",
+    "text": "Casual reminder of Washington's leading passers after the team decided not to pay Kirk and before they drafted Jayden. That's the QB abyss folks.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/838/587/948/695/252/original/a1f397ecca0a845f.png"
+    ],
+    "publishedAt": "2026-12-24T01:01:36.000Z",
+    "collectedAt": "2026-12-24T05:06:24.003Z"
   }
 }
