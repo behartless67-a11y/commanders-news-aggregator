@@ -103,18 +103,6 @@
     "publishedAt": "2026-12-15T02:40:02.000Z",
     "collectedAt": "2026-12-15T05:11:05.501Z"
   },
-  "social-d9e0076cb545": {
-    "id": "social-d9e0076cb545",
-    "url": "https://x.com/JPFinlayNBCS/status/2132533110936113556",
-    "text": "NFL offenses are incredibly complex, but the actual snap from center to QB is wildly simple. And Washington is struggling to execute that basic yet critical concept, which has significant ramifications.",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-14T17:48:08.000Z",
-    "collectedAt": "2026-12-15T05:11:05.501Z"
-  },
   "social-f0ff9541b041": {
     "id": "social-f0ff9541b041",
     "url": "https://x.com/john_keim/status/2132582188327608645",
@@ -285,20 +273,6 @@
     "publishedAt": "2026-12-14T19:49:37.000Z",
     "collectedAt": "2026-12-15T05:11:09.452Z"
   },
-  "social-6c902ac6229a": {
-    "id": "social-6c902ac6229a",
-    "url": "https://x.com/tashanreed/status/2132523449113518280",
-    "text": "I'll be livestreaming The Tashan Reed Show at 3:30pm ET today to recap the Commanders' thrilling OT win over the Texans. Pull up: 504771",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/785/780/173/295/121/original/85ae6825db9c5035.jpg"
-    ],
-    "publishedAt": "2026-12-14T17:09:45.000Z",
-    "collectedAt": "2026-12-15T05:11:09.452Z"
-  },
   "social-59343d829e07": {
     "id": "social-59343d829e07",
     "url": "https://x.com/RapSheet/status/2132582747873194139",
@@ -340,20 +314,6 @@
     ],
     "publishedAt": "2026-12-14T19:48:01.000Z",
     "collectedAt": "2026-12-15T05:11:20.775Z"
-  },
-  "social-a7745b8adfff": {
-    "id": "social-a7745b8adfff",
-    "url": "https://x.com/Commanders/status/2132526531604037842",
-    "text": "Never out of the fight @Ticketmaster@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "#RaiseHail",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/785/819/976/417/511/original/8e226dc99b878150.jpg"
-    ],
-    "publishedAt": "2026-12-14T17:22:00.000Z",
-    "collectedAt": "2026-12-15T05:11:21.489Z"
   },
   "social-0f98eff51f58": {
     "id": "social-0f98eff51f58",
@@ -5957,5 +5917,53 @@
     "images": [],
     "publishedAt": "2026-12-24T12:28:03.000Z",
     "collectedAt": "2026-12-24T17:05:51.512Z"
+  },
+  "social-d96893a1fdf8": {
+    "id": "social-d96893a1fdf8",
+    "url": "https://x.com/Commanders/status/2136153985241206859",
+    "text": "LIVE: HC Dan Quinn speaks to the media after practice Edo",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-24T17:36:12.000Z",
+    "collectedAt": "2026-12-24T18:45:45.560Z"
+  },
+  "social-3038388857f7": {
+    "id": "social-3038388857f7",
+    "url": "https://x.com/JPFinlayNBCS/status/2136155045855141896",
+    "text": "A couple realities about the NFL: QBs get paid and the price only goes up. And the notion of a weighty QB deal sinking a teams’ cap has grown less factual. e/jp-finlay-washington-will-pay-jayden-daniels-or-pay-a-much-larger-cost/",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-24T17:40:25.000Z",
+    "collectedAt": "2026-12-24T18:45:46.971Z"
+  },
+  "social-a8eb7ef66ec2": {
+    "id": "social-a8eb7ef66ec2",
+    "url": "https://x.com/JPFinlayNBCS/status/2136153372252323988",
+    "text": "Could DC actually get a White Christmas? Per @dougkammerer@twitter.com : \"I think we're going to wake up tomorrow with snow on the ground....It's not going to be perfect but it will be something...It will be fun to wake up to.\"",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-24T17:33:46.000Z",
+    "collectedAt": "2026-12-24T18:45:46.971Z"
+  },
+  "social-1e3af30fa056": {
+    "id": "social-1e3af30fa056",
+    "url": "https://x.com/john_keim/status/2136146433183260738",
+    "text": "Quick video on How the Commanders are preparing for the Vikings' defense. I know I know. I hear you. 660",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-24T17:06:12.000Z",
+    "collectedAt": "2026-12-24T18:45:48.460Z"
   }
 }

@@ -30,7 +30,7 @@
   {
     "name": "Charles Omenihu",
     "position": "DE",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Calf",
     "notes": null
   },
@@ -135,7 +135,7 @@
   {
     "name": "Quan Martin",
     "position": "DB",
-    "status": "Doubtful",
+    "status": "Out",
     "bodyPart": "Groin",
     "notes": null
   },
@@ -163,8 +163,8 @@
   {
     "name": "Treylon Burks",
     "position": "WR",
-    "status": "Doubtful",
-    "bodyPart": "Undisclosed",
+    "status": "Out",
+    "bodyPart": "Quadriceps",
     "notes": null
   }
 ]
