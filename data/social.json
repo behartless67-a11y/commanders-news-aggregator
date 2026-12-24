@@ -85,18 +85,6 @@
     "publishedAt": "2026-12-14T01:59:44.000Z",
     "collectedAt": "2026-12-14T06:27:35.675Z"
   },
-  "social-2d404c4879a7": {
-    "id": "social-2d404c4879a7",
-    "url": "https://x.com/JPFinlayNBCS/status/2132280406141489642",
-    "text": "John Harbaugh on the NFC East: \"We know the circumstances, we just got to win...It's a four-game season right now.\"",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-14T01:03:59.000Z",
-    "collectedAt": "2026-12-14T06:27:35.675Z"
-  },
   "social-e072717c6380": {
     "id": "social-e072717c6380",
     "url": "https://x.com/john_keim/status/2132330162440265912",
@@ -171,20 +159,6 @@
     "publishedAt": "2026-12-14T01:27:33.000Z",
     "collectedAt": "2026-12-14T06:27:38.500Z"
   },
-  "social-1fdb9a8eb133": {
-    "id": "social-1fdb9a8eb133",
-    "url": "https://x.com/BenStandig/status/2132270763046850752",
-    "text": "The original story: Drew Stevens has a little something in him. The Commanders are better for it. drew-stevens-has-a-little-something",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/781/886/729/709/630/original/1ffb4cb0af9779fc.jpg"
-    ],
-    "publishedAt": "2026-12-14T00:25:40.000Z",
-    "collectedAt": "2026-12-14T06:27:38.500Z"
-  },
   "social-6147852ea47d": {
     "id": "social-6147852ea47d",
     "url": "https://x.com/tashanreed/status/2132320604636279054",
@@ -197,20 +171,6 @@
     "publishedAt": "2026-12-14T03:43:43.000Z",
     "collectedAt": "2026-12-14T06:27:39.984Z"
   },
-  "social-6eb7f600f7ff": {
-    "id": "social-6eb7f600f7ff",
-    "url": "https://x.com/MikeGarafolo/status/2132272666581098832",
-    "text": "The #Seahawks win two games in six days against the NFC East by a combined score of 74-20. The #Giants , losers of two straight for the first time this year, head home for a vital game against the #Browns . They lead the #Commanders by a half-game.",
-    "handle": "MikeGarafolo",
-    "author": "Mike Garafolo",
-    "label": "",
-    "sourceKey": "@MikeGarafolo",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/781/912/871/977/208/original/11c594a0dc0a17ba.jpg"
-    ],
-    "publishedAt": "2026-12-14T00:33:14.000Z",
-    "collectedAt": "2026-12-14T06:27:45.627Z"
-  },
   "social-b9718556f62a": {
     "id": "social-b9718556f62a",
     "url": "https://x.com/rydunleavy/status/2132353296577052987",
@@ -221,18 +181,6 @@
     "sourceKey": "#Commanders",
     "images": [],
     "publishedAt": "2026-12-14T05:53:37.000Z",
-    "collectedAt": "2026-12-14T06:27:50.442Z"
-  },
-  "social-9ed5c76b95ea": {
-    "id": "social-9ed5c76b95ea",
-    "url": "https://x.com/LanceMedow/status/2132273092768702937",
-    "text": "#NYG & #Commanders are separated by 1 game atop the NFC East standings with 4 to go",
-    "handle": "LanceMedow",
-    "author": "Lance Medow",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-14T00:34:55.000Z",
     "collectedAt": "2026-12-14T06:27:50.442Z"
   },
   "social-f6ba1494ce37": {
