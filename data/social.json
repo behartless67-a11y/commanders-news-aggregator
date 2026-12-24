@@ -39,20 +39,6 @@
     "publishedAt": "2026-12-14T23:23:00.000Z",
     "collectedAt": "2026-12-15T05:11:04.111Z"
   },
-  "social-83f223a6dbcf": {
-    "id": "social-83f223a6dbcf",
-    "url": "https://x.com/Commanders/status/2132582864852045850",
-    "text": "Saturday Night Football in Minnesota 🎁",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/786/710/767/141/647/original/17fb583a47d63492.jpg"
-    ],
-    "publishedAt": "2026-12-14T21:05:51.000Z",
-    "collectedAt": "2026-12-15T05:11:04.111Z"
-  },
   "social-b87071c5612b": {
     "id": "social-b87071c5612b",
     "url": "https://x.com/JPFinlayNBCS/status/2132668302241710541",
@@ -76,34 +62,6 @@
     "images": [],
     "publishedAt": "2026-12-15T02:40:02.000Z",
     "collectedAt": "2026-12-15T05:11:05.501Z"
-  },
-  "social-06726052b18f": {
-    "id": "social-06726052b18f",
-    "url": "https://x.com/tashanreed/status/2132587886927392992",
-    "text": "The latest episode of The Tashan Reed Show is live! I broke down the Commanders' OT win over the Texans. Watch here: tashan-reed-show-the-commanders-2e9?r=1gwknd",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "The Washington Post",
-    "sourceKey": "@tashanreed",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/786/781/960/651/390/original/1153645a94395018.jpg"
-    ],
-    "publishedAt": "2026-12-14T21:25:48.000Z",
-    "collectedAt": "2026-12-15T05:11:09.452Z"
-  },
-  "social-59343d829e07": {
-    "id": "social-59343d829e07",
-    "url": "https://x.com/RapSheet/status/2132582747873194139",
-    "text": "The Week 16 Saturday Doubleheader matchups are set for Dec. 26: — #Bengals - #Colts , 4:30pm ET on NFL Network. — #Commanders - #Vikings , 8 pm on NFL Network.",
-    "handle": "RapSheet",
-    "author": "Ian Rapoport",
-    "label": "",
-    "sourceKey": "@RapSheet",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/786/747/240/808/966/original/59480ae20c6567fa.jpg"
-    ],
-    "publishedAt": "2026-12-14T21:05:23.000Z",
-    "collectedAt": "2026-12-15T05:11:13.737Z"
   },
   "social-0f98eff51f58": {
     "id": "social-0f98eff51f58",
