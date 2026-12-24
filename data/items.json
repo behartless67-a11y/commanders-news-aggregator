@@ -1,16 +1,4 @@
 {
-  "wjla-commanders-044bb6c5d524": {
-    "id": "wjla-commanders-044bb6c5d524",
-    "sourceId": "wjla-commanders",
-    "sourceName": "WJLA (ABC7)",
-    "sourceHomepage": "https://wjla.com/sports/washington-commanders",
-    "category": "team",
-    "url": "https://wjla.com/sports/washington-commanders/puka-nacua-myles-garrett-lead-rams-to-20-13-win-over-commanders",
-    "title": "Puka Nacua, Myles Garrett lead Rams to 20-13 win over Commanders",
-    "excerpt": "LANDOVER, Md. (AP) — There's still room for growth from the star-studded Rams, but they're starting to show again why they were a preseason Super Bowl favorite.",
-    "publishedAt": "2026-11-09T05:33:51.000Z",
-    "collectedAt": "2026-11-09T06:32:44.369Z"
-  },
   "riggos-rag-4e128ff14838": {
     "id": "riggos-rag-4e128ff14838",
     "sourceId": "riggos-rag",
@@ -35,18 +23,6 @@
     "publishedAt": "2026-11-09T12:30:01.000Z",
     "collectedAt": "2026-11-09T15:05:31.396Z"
   },
-  "riggos-rag-0ace4799d42d": {
-    "id": "riggos-rag-0ace4799d42d",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/3-winners-5-losers-washington-commanders-feeble-defeat-rams",
-    "title": "3 winners (and 5 losers) from Commanders' feeble defeat to the Rams",
-    "excerpt": "Who were the big winners and losers from the Washington Commanders' disappointing loss to the Los Angeles Rams in Week 9?",
-    "publishedAt": "2026-11-09T11:00:01.000Z",
-    "collectedAt": "2026-11-09T15:05:31.396Z"
-  },
   "athletic-commanders-e4ff7e033639": {
     "id": "athletic-commanders-e4ff7e033639",
     "sourceId": "athletic-commanders",
@@ -57,18 +33,6 @@
     "title": "The Commanders battle. And then they falter. Rinse, repeat",
     "excerpt": "Washington keeps doing the same things, and getting the same results. That's not a coincidence.",
     "publishedAt": "2026-11-09T11:35:40.000Z",
-    "collectedAt": "2026-11-09T15:05:34.160Z"
-  },
-  "athletic-commanders-0314c4e2e10a": {
-    "id": "athletic-commanders-0314c4e2e10a",
-    "sourceId": "athletic-commanders",
-    "sourceName": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7765820/2026/11/09/commanders-center-offensive-line-myles-garrett",
-    "title": "The Commanders had a sixth-round rookie blocking Myles Garrett. How did we get here?",
-    "excerpt": "When center Lucas Patrick went down Sunday, the Commanders turned to an untested rookie rather than the guy who started the season.",
-    "publishedAt": "2026-11-09T10:59:39.000Z",
     "collectedAt": "2026-11-09T15:05:34.160Z"
   },
   "pft-5c652fedbfbe": {
@@ -17518,5 +17482,29 @@
     "excerpt": "Washington is just about eliminated from playoff contention after another disappointing loss to a sub par team.\n\nBut merry Christmas from the Hog Sty Podcast to you all.",
     "publishedAt": "2026-12-24T03:00:58.000Z",
     "collectedAt": "2026-12-24T05:06:20.917Z"
+  },
+  "riggos-rag-24b26f36af15": {
+    "id": "riggos-rag-24b26f36af15",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/ranking-washington-commanders-coaching-candidates-dan-quinn-clock-ticks-down",
+    "title": "Ranking 10 Commanders coaching candidates as Dan Quinn's clock ticks down",
+    "excerpt": "The Washington Commanders could fire head coach Dan Quinn after the season. We ranked the 10 potential candidates to succeed him.",
+    "publishedAt": "2026-12-24T11:00:03.000Z",
+    "collectedAt": "2026-12-24T11:05:34.691Z"
+  },
+  "commanders-youtube-0b4868ca337b": {
+    "id": "commanders-youtube-0b4868ca337b",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=cjrCcHz50gM",
+    "title": "Sonny Styles Is A PROBLEM & Exposing This Vikings Defense! | Film Breakdown Show | Commanders | NFL",
+    "excerpt": "",
+    "publishedAt": "2026-12-24T02:00:02.000Z",
+    "collectedAt": "2026-12-24T11:05:38.657Z"
   }
 }
