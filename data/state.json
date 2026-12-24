@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "at": "2026-12-24T07:05:05.227Z",
+      "stage": "social-browser",
+      "added": 0,
+      "pruned": 1,
+      "sessionExpired": false,
+      "emptyPage": true
+    },
+    {
       "at": "2026-12-24T05:06:40.953Z",
       "stage": "social",
       "added": 2,
@@ -441,14 +449,6 @@
       "stage": "social",
       "added": 4,
       "pruned": 9
-    },
-    {
-      "at": "2026-12-21T17:55:57.976Z",
-      "stage": "collect",
-      "sources": 18,
-      "added": 0,
-      "pruned": 2,
-      "dropped": 0
     }
   ]
 }
