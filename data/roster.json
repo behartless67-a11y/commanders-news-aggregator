@@ -1739,30 +1739,5 @@
         }
       ]
     }
-  },
-  {
-    "slug": "jack-westover",
-    "name": "Jack Westover",
-    "jersey": "",
-    "position": "TE",
-    "espnId": "4361100",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361100.png",
-    "stats": {
-      "season": 2025,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "1"
-        },
-        {
-          "label": "YDS",
-          "value": "0"
-        },
-        {
-          "label": "TD",
-          "value": "0"
-        }
-      ]
-    }
   }
 ]
