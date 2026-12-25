@@ -37,20 +37,6 @@
     "publishedAt": "2026-12-15T16:22:00.000Z",
     "collectedAt": "2026-12-15T21:05:42.410Z"
   },
-  "social-a59a3ba569da": {
-    "id": "social-a59a3ba569da",
-    "url": "https://x.com/Commanders/status/2132860008333250927",
-    "text": "RE: ses/2132859439812165749 You know what to do 🤝 #ProBowlVote @sonnystyles_@twitter.com",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/791/056/467/658/020/original/f1785e4580e5131b.jpg"
-    ],
-    "publishedAt": "2026-12-15T15:27:07.000Z",
-    "collectedAt": "2026-12-15T21:05:42.410Z"
-  },
   "social-7a42a6e7f70a": {
     "id": "social-7a42a6e7f70a",
     "url": "https://x.com/JPFinlayNBCS/status/2132904891073110439",
@@ -91,18 +77,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/791/285/817/375/301/original/5aab533e2087a880.png"
     ],
     "publishedAt": "2026-12-15T16:31:12.000Z",
-    "collectedAt": "2026-12-15T21:05:43.536Z"
-  },
-  "social-234b3799ad40": {
-    "id": "social-234b3799ad40",
-    "url": "https://x.com/JPFinlayNBCS/status/2132861336111731103",
-    "text": "The Wizards are 9-17 and very likely to trade Anthony Davis, but as @JoshuaBRobbins@twitter.com points out, \"the frightening thing to ask is how many wins would they have without him?\"",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-15T15:32:23.000Z",
     "collectedAt": "2026-12-15T21:05:43.536Z"
   },
   "social-ffadbaf58c3e": {
@@ -5699,5 +5673,17 @@
     "images": [],
     "publishedAt": "2026-12-25T02:00:02.000Z",
     "collectedAt": "2026-12-25T05:05:42.925Z"
+  },
+  "social-116d8c22c627": {
+    "id": "social-116d8c22c627",
+    "url": "https://x.com/MundoNFL/status/2136473137390772531",
+    "text": "JAYDEN DANIELS SE DISFRAZÓ DE PAPÁ NOEL CON SU OL 😱🎅🎄🔝 El QB de Washington tuvo un enorle gesto con sus compañeros de ataque. #MundoNFL #RaiseHail",
+    "handle": "MundoNFL",
+    "author": "Mundo NFL",
+    "label": "",
+    "sourceKey": "#RaiseHail",
+    "images": [],
+    "publishedAt": "2026-12-25T14:44:24.000Z",
+    "collectedAt": "2026-12-25T15:45:00.644Z"
   }
 }
