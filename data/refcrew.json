@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T21:06:47.012Z",
+  "fetchedAt": "2026-12-25T21:21:07.562Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8953,6 +8953,22 @@
         "flags": 7,
         "yards": 54,
         "points": 4.74
+      }
+    },
+    "401873141": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-25T18:00Z",
+      "referee": "Clay Martin",
+      "home": {
+        "abbr": "CHI",
+        "flags": 9,
+        "yards": 72
+      },
+      "away": {
+        "abbr": "GB",
+        "flags": 11,
+        "yards": 94
       }
     }
   }
