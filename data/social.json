@@ -25,20 +25,6 @@
     "publishedAt": "2026-12-15T00:31:00.000Z",
     "collectedAt": "2026-12-15T05:11:04.111Z"
   },
-  "social-282dd594735c": {
-    "id": "social-282dd594735c",
-    "url": "https://x.com/Commanders/status/2132617380253544560",
-    "text": "got it done @DabosInc@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/787/240/549/251/514/original/f9d43c66f3dbdff8.jpg"
-    ],
-    "publishedAt": "2026-12-14T23:23:00.000Z",
-    "collectedAt": "2026-12-15T05:11:04.111Z"
-  },
   "social-b87071c5612b": {
     "id": "social-b87071c5612b",
     "url": "https://x.com/JPFinlayNBCS/status/2132668302241710541",
@@ -5777,5 +5763,29 @@
     ],
     "publishedAt": "2026-12-24T21:04:30.000Z",
     "collectedAt": "2026-12-24T23:05:47.469Z"
+  },
+  "social-b29cc2501e79": {
+    "id": "social-b29cc2501e79",
+    "url": "https://x.com/Commanders/status/2136243020798541965",
+    "text": "🖐️ #ProBowlVote @JayD__5@twitter.com",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-24T23:30:00.000Z",
+    "collectedAt": "2026-12-25T00:16:21.218Z"
+  },
+  "social-80575ee1d1b8": {
+    "id": "social-80575ee1d1b8",
+    "url": "https://x.com/JPFinlayNBCS/status/2136237021198709025",
+    "text": "Can I play Stroud tonight in the rain?",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-24T23:06:09.000Z",
+    "collectedAt": "2026-12-25T00:16:22.686Z"
   }
 }
