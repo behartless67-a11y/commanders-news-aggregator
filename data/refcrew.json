@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T05:06:47.304Z",
+  "fetchedAt": "2026-12-25T06:24:02.595Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8945,12 +8945,14 @@
       "home": {
         "abbr": "PHI",
         "flags": 5,
-        "yards": 50
+        "yards": 50,
+        "points": 3.17
       },
       "away": {
         "abbr": "HOU",
         "flags": 7,
-        "yards": 54
+        "yards": 54,
+        "points": 4.74
       }
     }
   }
