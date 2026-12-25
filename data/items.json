@@ -11,18 +11,6 @@
     "publishedAt": "2026-11-10T12:30:00.000Z",
     "collectedAt": "2026-11-10T12:40:31.239Z"
   },
-  "riggos-rag-9f25796d2c67": {
-    "id": "riggos-rag-9f25796d2c67",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/7-biggest-washington-commanders-letdowns-behind-campaign-unraveling-midseason",
-    "title": "7 biggest Commanders letdowns behind a campaign unraveling by midseason",
-    "excerpt": "The Washington Commanders have several big letdowns behindd a campaign unraveling by the midseason point.",
-    "publishedAt": "2026-11-10T11:00:01.000Z",
-    "collectedAt": "2026-11-10T12:40:31.239Z"
-  },
   "athletic-jhabvala-13247474768c": {
     "id": "athletic-jhabvala-13247474768c",
     "sourceId": "athletic-jhabvala",
@@ -17410,5 +17398,41 @@
     "excerpt": "Cousins and the Vikings have a turnover problem, Commanders hope to capitalize",
     "publishedAt": "2026-12-25T04:09:02.000Z",
     "collectedAt": "2026-12-25T05:05:39.705Z"
+  },
+  "athletic-commanders-2af7aed86230": {
+    "id": "athletic-commanders-2af7aed86230",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7887555/2026/12/25/daronte-jones-commanders-defensive-coordinator-vikings-brian-flores",
+    "title": "What Commanders DC Daronte Jones learned as Brian Flores' right-hand man",
+    "excerpt": "The Commanders first-year defensive coordinator will go up against his mentor, Minnesota's Brian Flores, Saturday night.",
+    "publishedAt": "2026-12-25T11:00:01.000Z",
+    "collectedAt": "2026-12-25T11:05:36.680Z"
+  },
+  "wjla-commanders-f3f426f5b46e": {
+    "id": "wjla-commanders-f3f426f5b46e",
+    "sourceId": "wjla-commanders",
+    "sourceName": "WJLA (ABC7)",
+    "sourceHomepage": "https://wjla.com/sports/washington-commanders",
+    "category": "team",
+    "url": "https://wjla.com/sports/washington-commanders/jayden-daniels-gifts-commanders-offensive-linemen-custom-golf-clubs-and-carts",
+    "title": "Jayden Daniels gifts Commanders offensive linemen custom golf clubs and carts",
+    "excerpt": "Washington Commanders quarterback Jayden Daniels made sure his offensive line had something special waiting for them this Christmas, delivering an impressive collection of gifts to the players responsible for protecting",
+    "publishedAt": "2026-12-25T08:42:58.000Z",
+    "collectedAt": "2026-12-25T11:05:40.029Z"
+  },
+  "hog-sty-9bab35a6377a": {
+    "id": "hog-sty-9bab35a6377a",
+    "sourceId": "hog-sty",
+    "sourceName": "The Hog Sty",
+    "sourceHomepage": "https://www.thehogsty.com/",
+    "category": "team",
+    "url": "https://www.thehogsty.com/2026/12/24/game-preview-week-16-washington-at-minnesota-vikings",
+    "title": "Game Preview, Week 16: Washington at Minnesota Vikings",
+    "excerpt": "December 25, 2026\n\n by Steve Thomas\n\n Merry Christmas, everyone! Last week’s misadventure against the Falcons has pushed Washington to the brink of the end, with only a very small chance of making the playoffs left. Certainly, they cannot afford to lose another game this season if they have any hope remaining. Unfortunately, this week’s opponent is the 10 – 4 Minnesota Vikings, who are in the hunt for both the NFC North title and a Wild Card spot. That means that they very much don’t want to…",
+    "publishedAt": "2026-12-25T03:11:44.000Z",
+    "collectedAt": "2026-12-25T11:05:40.921Z"
   }
 }
