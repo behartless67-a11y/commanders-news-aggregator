@@ -30,6 +30,8 @@ export const BEN_PICKS = {
   '2026-12-13-HOU': { commanders: 17, opponent: 14 },
   // "30-17 Us. Again. It's a Holiday Tradition Now." (data/originals/a-holiday-tradition.json), Dec 19: "is this the week we finally win decisively?!"
   '2026-12-20-ATL': { commanders: 30, opponent: 17 },
+  // "By Request" (data/originals/by-request.json), Dec 26: "we'll win 17-14 in a stupid boring game just enough to make us care even longer."
+  '2026-12-26-MIN': { commanders: 17, opponent: 14 },
 };
 
 /**
