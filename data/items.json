@@ -1,28 +1,4 @@
 {
-  "riggos-rag-54e5ea8ae50c": {
-    "id": "riggos-rag-54e5ea8ae50c",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/5-reasons-washington-commanders-were-trapped-between-buying-selling-deadline",
-    "title": "5 reasons Commanders were trapped between buying and selling at the deadline",
-    "excerpt": "The Washington Commanders did nothing before the 2026 trade deadline, and there are several reasons why general manager Adam Peters chose this route.",
-    "publishedAt": "2026-11-11T11:00:03.000Z",
-    "collectedAt": "2026-11-11T11:05:28.185Z"
-  },
-  "clutchpoints-162a26c49918": {
-    "id": "clutchpoints-162a26c49918",
-    "sourceId": "clutchpoints",
-    "sourceName": "ClutchPoints",
-    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
-    "category": "team",
-    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-biggest-mistake-2026-nfl-trade-deadline",
-    "title": "Commanders’ biggest mistake at 2026 NFL Trade Deadline",
-    "excerpt": "The Washington Commanders’ biggest mistake at the NFL trade deadline was standing completely pat. General manager Adam Peters made zero trades Tuesday, leaving a depleted roster unchanged and collecting no additional draft capital for a team whose circumstances pointed toward selling.\n\n At 2-5-1, the Commanders needed to turn their disappointing position into an opportunity to improve their future. Instead, they preserved their existing personnel without resolving the weaknesses that had…",
-    "publishedAt": "2026-11-11T07:00:12.000Z",
-    "collectedAt": "2026-11-11T11:05:28.888Z"
-  },
   "hogs-haven-62183eadc664": {
     "id": "hogs-haven-62183eadc664",
     "sourceId": "hogs-haven",
@@ -17182,5 +17158,41 @@
     "excerpt": "The good news for the Vikings is that they can clinch a playoff spot by beating the Commanders at home Saturday.\n The bad news? Minnesota coughed up a golden opportunity in Week 15's home loss to the Lions, making their postseason outlook less bright. The Vikings can still win the NFC North, but they sit a game behind the Bears and Lions in the division and more likely will be wild-card bound come playoff time.\n And the Commanders enter this game on life support. They had won five of seven…",
     "publishedAt": "2026-12-26T03:15:40.000Z",
     "collectedAt": "2026-12-26T05:55:31.526Z"
+  },
+  "riggos-rag-65ea9295fb83": {
+    "id": "riggos-rag-65ea9295fb83",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-7-round-2027-mock-draft-sweeping-changes-horizon",
+    "title": "Commanders 7-round 2027 mock draft with sweeping changes on the horizon",
+    "excerpt": "The Washington Commanders could be embarking on sweeping changes this offseason, making ttheir 2027 NFL Draft picks more important than ever.",
+    "publishedAt": "2026-12-26T11:00:00.000Z",
+    "collectedAt": "2026-12-26T11:05:33.415Z"
+  },
+  "athletic-jhabvala-6ea8511164ab": {
+    "id": "athletic-jhabvala-6ea8511164ab",
+    "sourceId": "athletic-jhabvala",
+    "sourceName": "Nicki Jhabvala (The Athletic)",
+    "sourceHomepage": "https://www.nytimes.com/athletic/author/nicki-jhabvala/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7887670/2026/12/26/jayden-daniels-commanders-offense-fit-david-blough",
+    "title": "As frustration mounts for Jayden Daniels, the Commanders face difficult offensive questions",
+    "excerpt": "With three weeks left, the Commanders could end this season without a clear vision of their offensive future.",
+    "publishedAt": "2026-12-26T10:30:04.000Z",
+    "collectedAt": "2026-12-26T11:05:35.153Z"
+  },
+  "yahoo-nfl-8de77ab7505b": {
+    "id": "yahoo-nfl-8de77ab7505b",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-commanders-bring-niners-095700058.html",
+    "title": "Golden Nuggets: Can Commanders bring the Niners a W for Boxing Day?",
+    "excerpt": "SANTA CLARA, CALIFORNIA - OCTOBER 19: George Kittle #85 of the San Francisco 49ers makes a catch for a first down against the Washington Commanders during the third quarter of the game at Levi's Stadium on October 19, 2026 in Santa Clara, California. (Photo by Lachlan Cunningham/Getty Images) | Getty Images Receivers Evans, Samuel among four 49ers ruled out Sunday \n“Shanahan expressed optimism that the left Achilles isn’t as serious as the right side, but he also would be cautious with Evans…",
+    "publishedAt": "2026-12-26T09:57:00.000Z",
+    "collectedAt": "2026-12-26T11:05:46.252Z"
   }
 }
