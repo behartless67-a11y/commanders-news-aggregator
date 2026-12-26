@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T21:21:07.562Z",
+  "fetchedAt": "2026-12-26T03:07:08.196Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8969,6 +8969,22 @@
         "abbr": "GB",
         "flags": 11,
         "yards": 94
+      }
+    },
+    "401873142": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-25T21:30Z",
+      "referee": "Craig Wrolstad",
+      "home": {
+        "abbr": "DEN",
+        "flags": 8,
+        "yards": 60
+      },
+      "away": {
+        "abbr": "BUF",
+        "flags": 5,
+        "yards": 60
       }
     }
   }

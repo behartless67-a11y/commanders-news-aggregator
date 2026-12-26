@@ -5423,5 +5423,110 @@
     "images": [],
     "publishedAt": "2026-12-25T17:08:46.000Z",
     "collectedAt": "2026-12-25T21:05:47.815Z"
+  },
+  "social-cb7b2b19a65c": {
+    "id": "social-cb7b2b19a65c",
+    "url": "https://x.com/Commanders/status/2136650707168112816",
+    "text": "Another battle awaits @BankofAmerica@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-26T02:30:00.000Z",
+    "collectedAt": "2026-12-26T03:05:38.455Z"
+  },
+  "social-9891d06f0fad": {
+    "id": "social-9891d06f0fad",
+    "url": "https://x.com/Commanders/status/2136635103896097154",
+    "text": "‘Twas the night before gameday…",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-26T01:28:00.000Z",
+    "collectedAt": "2026-12-26T03:05:38.455Z"
+  },
+  "social-e6008c72876f": {
+    "id": "social-e6008c72876f",
+    "url": "https://x.com/Commanders/status/2136628062649450747",
+    "text": "see you tomorrow night 🌙 #ProBowlVote @_YoungTruth7@twitter.com @SeatGeek@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/849/909/613/283/631/original/60d2d7c4a3184e20.jpg"
+    ],
+    "publishedAt": "2026-12-26T01:00:01.000Z",
+    "collectedAt": "2026-12-26T03:05:38.456Z"
+  },
+  "social-b7b919602500": {
+    "id": "social-b7b919602500",
+    "url": "https://x.com/Commanders/status/2136615474884694339",
+    "text": "MN for the holidays ✈️ @united@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/849/712/221/952/799/original/7f7e5e1aa8654f24.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/849/712/342/014/535/original/152856ff1f6fca1f.jpg"
+    ],
+    "publishedAt": "2026-12-26T00:10:00.000Z",
+    "collectedAt": "2026-12-26T03:05:38.456Z"
+  },
+  "social-8320cd9cb82b": {
+    "id": "social-8320cd9cb82b",
+    "url": "https://x.com/Commanders/status/2136609183260917825",
+    "text": "QB1 #ProBowlVote @JayD__5@twitter.com",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/849/610/263/355/204/original/b1f0fc9451e3eff6.jpg"
+    ],
+    "publishedAt": "2026-12-25T23:45:00.000Z",
+    "collectedAt": "2026-12-26T03:05:38.456Z"
+  },
+  "social-b79487ed2f14": {
+    "id": "social-b79487ed2f14",
+    "url": "https://x.com/Commanders/status/2136604942471500202",
+    "text": "Merry Christmas and happy double vote day #ProBowlVote @sonnystyles_@twitter.com",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/849/546/521/961/255/original/95da93b9fe4bb0e6.jpg"
+    ],
+    "publishedAt": "2026-12-25T23:28:09.000Z",
+    "collectedAt": "2026-12-26T03:05:38.456Z"
+  },
+  "social-fe2abe0432fd": {
+    "id": "social-fe2abe0432fd",
+    "url": "https://x.com/JPFinlayNBCS/status/2136651830147068081",
+    "text": "That ball was wildly uncatchable",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-26T02:34:28.000Z",
+    "collectedAt": "2026-12-26T03:05:39.696Z"
+  },
+  "social-39b8ec009ed3": {
+    "id": "social-39b8ec009ed3",
+    "url": "https://x.com/john_keim/status/2136587946916483500",
+    "text": "“We work our ass off all years. It's one of the highlights of the year.\"",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-25T22:20:37.000Z",
+    "collectedAt": "2026-12-26T03:05:41.171Z"
   }
 }
