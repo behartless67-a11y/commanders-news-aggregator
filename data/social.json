@@ -54,22 +54,6 @@
     "publishedAt": "2026-12-17T00:13:19.000Z",
     "collectedAt": "2026-12-17T05:05:37.107Z"
   },
-  "social-7c3a09700837": {
-    "id": "social-7c3a09700837",
-    "url": "https://x.com/Commanders/status/2133337878017274367",
-    "text": "Hail Raisers refresh 🔥 #ProBowlVote + @sonnystyles_@twitter.com #ProBowlVote + @SamCosmi@twitter.com",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/798/517/872/601/409/original/1e8be34b49c68d44.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/798/517/945/764/011/original/a917fd007994d9ff.jpg",
-      "https://files.mastodon.social/cache/media_attachments/files/117/798/518/022/498/876/original/ab3dee3698e4c97e.jpg"
-    ],
-    "publishedAt": "2026-12-16T23:06:00.000Z",
-    "collectedAt": "2026-12-17T05:05:37.107Z"
-  },
   "social-4bf2595003ba": {
     "id": "social-4bf2595003ba",
     "url": "https://x.com/JPFinlayNBCS/status/2133393591808487572",
@@ -5048,5 +5032,126 @@
     "images": [],
     "publishedAt": "2026-12-26T15:39:22.235Z",
     "collectedAt": "2026-12-26T20:09:12.660Z"
+  },
+  "social-7fac9a83590f": {
+    "id": "social-7fac9a83590f",
+    "url": "https://x.com/Commanders/status/2136961137140715892",
+    "text": "Saturday night's alright alright alright 🎶",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/113/798/690/213/original/c437e9c259acfeaa.jpg",
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/113/948/796/485/original/8e1021180ccbe52d.jpg"
+    ],
+    "publishedAt": "2026-12-26T23:03:32.000Z",
+    "collectedAt": "2026-12-26T23:41:13.324Z"
+  },
+  "social-4b4bc28984d0": {
+    "id": "social-4b4bc28984d0",
+    "url": "https://x.com/Commanders/status/2136930048439717935",
+    "text": "We have elevated WR Nick DeGennaro and DT Daniel Ekuale from the practice squad",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/854/627/469/242/049/original/54025c594d5a1013.jpg"
+    ],
+    "publishedAt": "2026-12-26T21:00:00.000Z",
+    "collectedAt": "2026-12-26T23:41:13.324Z"
+  },
+  "social-2d48a818b596": {
+    "id": "social-2d48a818b596",
+    "url": "https://x.com/JPFinlayNBCS/status/2136969503208862051",
+    "text": "Ben Sinnott burgundy and gold Js",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/244/574/432/076/original/5d8a9236c7c93653.jpg"
+    ],
+    "publishedAt": "2026-12-26T23:36:47.000Z",
+    "collectedAt": "2026-12-26T23:41:17.177Z"
+  },
+  "social-774b0bb5b066": {
+    "id": "social-774b0bb5b066",
+    "url": "https://x.com/JPFinlayNBCS/status/2136969039914184900",
+    "text": "Chris Cooley. Quinton Dunbar. Riley Patterson.",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/236/498/311/342/original/d00f20a3571bfa97.jpg"
+    ],
+    "publishedAt": "2026-12-26T23:34:56.000Z",
+    "collectedAt": "2026-12-26T23:41:17.177Z"
+  },
+  "social-2f639038e9a8": {
+    "id": "social-2f639038e9a8",
+    "url": "https://x.com/JPFinlayNBCS/status/2136948296698802248",
+    "text": "Weird to be in here silent and empty. That will soon change",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/854/913/916/940/465/original/c9fa95207d4e2909.jpg"
+    ],
+    "publishedAt": "2026-12-26T22:12:31.000Z",
+    "collectedAt": "2026-12-26T23:41:17.177Z"
+  },
+  "social-5dcb6f599cae": {
+    "id": "social-5dcb6f599cae",
+    "url": "https://x.com/john_keim/status/2136930535087931416",
+    "text": "The Commanders have elevated WR Nick DeGennaro and DT Daniel Ekuale from the practice squad.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-26T21:01:56.000Z",
+    "collectedAt": "2026-12-26T23:41:18.224Z"
+  },
+  "social-ff39bfa015b8": {
+    "id": "social-ff39bfa015b8",
+    "url": "https://x.com/john_keim/status/2136918908779032965",
+    "text": "@ArtMonk8182@twitter.com @SportsCenter That’s not to say it was handled well but their issues are bigger. If people dwell on C as the reason they need to go beyond.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-26T20:15:44.000Z",
+    "collectedAt": "2026-12-26T23:41:18.224Z"
+  },
+  "social-1872e971c31b": {
+    "id": "social-1872e971c31b",
+    "url": "https://x.com/john_keim/status/2136917706398183660",
+    "text": "From this morning on @SportsCenter . What’s at stake tonight:",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-26T20:10:57.000Z",
+    "collectedAt": "2026-12-26T23:41:18.224Z"
+  },
+  "social-5e27375af4b7": {
+    "id": "social-5e27375af4b7",
+    "url": "https://mastodon.social/@top_news/117854602675472410",
+    "text": "Stefon Diggs goes for first win over Vikings Stefon Diggs spent only five years with the Vikings. alk/rumor-mill/news/stefon-diggs-goes-for-first-win-over-vikings #TopNews #News #Vikings #Diggs #Commanders",
+    "handle": "top_news",
+    "author": "News",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [
+      "https://files.mastodon.social/media_attachments/files/117/854/602/586/810/588/original/8d0511a1459d5956.jpg"
+    ],
+    "publishedAt": "2026-12-26T20:55:22.306Z",
+    "collectedAt": "2026-12-26T23:41:32.348Z"
   }
 }
