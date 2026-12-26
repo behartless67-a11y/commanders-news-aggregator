@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T03:07:08.196Z",
+  "fetchedAt": "2026-12-26T05:56:36.652Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -8985,6 +8985,22 @@
         "abbr": "BUF",
         "flags": 5,
         "yards": 60
+      }
+    },
+    "401873143": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-26T01:15Z",
+      "referee": "Adrian Hill",
+      "home": {
+        "abbr": "SEA",
+        "flags": 8,
+        "yards": 64
+      },
+      "away": {
+        "abbr": "LAR",
+        "flags": 6,
+        "yards": 46
       }
     }
   }
