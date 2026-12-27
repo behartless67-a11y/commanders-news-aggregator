@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T05:06:49.259Z",
+  "fetchedAt": "2026-12-27T05:49:21.302Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -9017,12 +9017,14 @@
       "home": {
         "abbr": "IND",
         "flags": 7,
-        "yards": 79
+        "yards": 79,
+        "points": 5.57
       },
       "away": {
         "abbr": "CIN",
         "flags": 6,
-        "yards": 59
+        "yards": 59,
+        "points": 5.93
       }
     },
     "401873147": {
@@ -9033,12 +9035,14 @@
       "home": {
         "abbr": "MIN",
         "flags": 6,
-        "yards": 47
+        "yards": 47,
+        "points": 3.87
       },
       "away": {
         "abbr": "WSH",
         "flags": 6,
-        "yards": 42
+        "yards": 42,
+        "points": 3.61
       }
     }
   }
