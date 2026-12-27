@@ -1,16 +1,4 @@
 {
-  "social-6f8e4c424f14": {
-    "id": "social-6f8e4c424f14",
-    "url": "https://x.com/Commanders/status/2133622695665250773",
-    "text": "John Bates is CLUTCH 💪 @jjohnbates@twitter.com | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-12-17T17:57:46.000Z",
-    "collectedAt": "2026-12-17T20:34:39.664Z"
-  },
   "social-972f27f675b9": {
     "id": "social-972f27f675b9",
     "url": "https://x.com/JPFinlayNBCS/status/2133642674792218952",
@@ -23,56 +11,6 @@
     "publishedAt": "2026-12-17T19:17:09.000Z",
     "collectedAt": "2026-12-17T20:34:40.640Z"
   },
-  "social-6903316c8183": {
-    "id": "social-6903316c8183",
-    "url": "https://x.com/JPFinlayNBCS/status/2133630699252932959",
-    "text": "The reality of the Commanders WR situation is they will call at least 1 practice squad WR up this week vs Atlanta. Dyami will not play which at best means 4 healthy WRs on the active, and that includes Antonio Williams if he can go. If he cant go, that's 3 active WRs. Could need 2 practice squad WRs.",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/803/083/193/683/377/original/56cf27d18726ddd9.jpg"
-    ],
-    "publishedAt": "2026-12-17T18:29:34.000Z",
-    "collectedAt": "2026-12-17T20:34:40.640Z"
-  },
-  "social-a304d25ac9ab": {
-    "id": "social-a304d25ac9ab",
-    "url": "https://x.com/JPFinlayNBCS/status/2133611085651410997",
-    "text": "Commanders OC David Blough on Washington's red zone struggles vs Houston: \"When we're standing on that goal line we've got to 7...It starts with me.\"",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-17T17:11:38.000Z",
-    "collectedAt": "2026-12-17T20:34:40.640Z"
-  },
-  "social-937a67137263": {
-    "id": "social-937a67137263",
-    "url": "https://x.com/john_keim/status/2133614246214995985",
-    "text": "WR Brandon Aiyuk is not practicing during the portion open to the media. On Wednesday when we left practice he was being stretched by an athletic trainer as others ran routes.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-17T17:24:11.000Z",
-    "collectedAt": "2026-12-17T20:34:41.979Z"
-  },
-  "social-e1a142bbcabf": {
-    "id": "social-e1a142bbcabf",
-    "url": "https://x.com/john_keim/status/2133611235275047338",
-    "text": "WR Antonio Williams is not practicing today. Was a pre-planned day of recovery. Expected back on the field Friday.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-17T17:12:13.000Z",
-    "collectedAt": "2026-12-17T20:34:41.979Z"
-  },
   "social-6257a18452a6": {
     "id": "social-6257a18452a6",
     "url": "https://x.com/BenStandig/status/2133654359439212799",
@@ -84,42 +22,6 @@
     "images": [],
     "publishedAt": "2026-12-17T20:03:35.000Z",
     "collectedAt": "2026-12-17T20:34:43.458Z"
-  },
-  "social-3932c526542e": {
-    "id": "social-3932c526542e",
-    "url": "https://x.com/BenStandig/status/2133629176091693133",
-    "text": "Giants lose their starting center for the season.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-17T18:23:31.000Z",
-    "collectedAt": "2026-12-17T20:34:43.458Z"
-  },
-  "social-ea2004a3a503": {
-    "id": "social-ea2004a3a503",
-    "url": "https://x.com/BenStandig/status/2133617110299377690",
-    "text": "Update: Brandon Aiyuk wasn't spotted by reporters at the top of Thursday's practice.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-17T17:35:34.000Z",
-    "collectedAt": "2026-12-17T20:34:43.459Z"
-  },
-  "social-1147af780db3": {
-    "id": "social-1147af780db3",
-    "url": "https://x.com/BenStandig/status/2133611183177605173",
-    "text": "WR Antonio Williams (meniscus surgery) is not practicing today. This is a pre-planned decision, not in relation to participating yesterday, per the team. He is expected back out there tomorrow.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-17T17:12:01.000Z",
-    "collectedAt": "2026-12-17T20:34:43.459Z"
   },
   "social-777e0933d67e": {
     "id": "social-777e0933d67e",
@@ -315,20 +217,6 @@
     "images": [],
     "publishedAt": "2026-12-18T01:11:19.000Z",
     "collectedAt": "2026-12-18T05:25:56.221Z"
-  },
-  "social-81f7a095a4c3": {
-    "id": "social-81f7a095a4c3",
-    "url": "https://x.com/BenStandig/status/2133635406914539960",
-    "text": "There are practice absences, and there are practice absences. We don’t know which bucket to put Brandon Aiyuk in. Thursday’s absence, following a curious scene at Wednesday’s practice, adds another layer to the waiting game for the receiver-needy Commanders. brandon-aiyuks-absence-raises-a-new?r=5rru9i&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/804/952/963/405/607/original/1894161025cb94a9.jpg"
-    ],
-    "publishedAt": "2026-12-17T18:48:16.000Z",
-    "collectedAt": "2026-12-18T05:25:57.547Z"
   },
   "social-0f753968c634": {
     "id": "social-0f753968c634",
