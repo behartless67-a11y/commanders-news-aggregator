@@ -5896,5 +5896,55 @@
     "images": [],
     "publishedAt": "2026-12-27T05:34:45.000Z",
     "collectedAt": "2026-12-27T05:48:18.099Z"
+  },
+  "social-6c9e3d0cd868": {
+    "id": "social-6c9e3d0cd868",
+    "url": "https://x.com/john_keim/status/2137138488755752977",
+    "text": "White has made some very big plays in the pass game recently.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T10:48:16.000Z",
+    "collectedAt": "2026-12-27T11:05:47.516Z"
+  },
+  "social-4cf80c6e780e": {
+    "id": "social-4cf80c6e780e",
+    "url": "https://x.com/john_keim/status/2137100610021593573",
+    "text": "Sonny Styles does it again 84/commanders-laud-sonny-styles-fueling-upset-vikings",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T08:17:45.000Z",
+    "collectedAt": "2026-12-27T11:05:47.516Z"
+  },
+  "social-a8cd5fd296f6": {
+    "id": "social-a8cd5fd296f6",
+    "url": "https://mastodon.social/@killbait/117857728742685072",
+    "text": "Commanders Secure 17-10 Victory Over Vikings to Maintain NFC East Playoff Hopes 📰 Original title: Commanders Get Late Stop In 17-10 Win To Keep Vikings From Clinching 🤖 IA: It's not clickbait ✅ 👥 Users: It's not clickbait ✅ 👇👇👇 ure-17-10-victory-over-vikings-to-maintain-nfc-east-playoff-hopes.html?utm_source=mastodon_social&utm_medium=social&utm_campaign=killbait.mastodon_social #sports #nfl #commanders #vikings",
+    "handle": "killbait",
+    "author": "KillBait",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T10:10:22.270Z",
+    "collectedAt": "2026-12-27T11:06:03.975Z"
+  },
+  "social-57f7af784faf": {
+    "id": "social-57f7af784faf",
+    "url": "https://mastodon.social/@news24x7/117857312249828028",
+    "text": "🏈 17 unanswered points, then a goal-line pick with 1:47 left. Washington stunned Minnesota 17-10 and ended the Vikings' NFC North race 👉 Read full story: /12/27/commanders-vikings-17-10-cousins-interception-nfc-north/ #NFL #Vikings #Commanders",
+    "handle": "news24x7",
+    "author": "News 24x7",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [
+      "https://files.mastodon.social/media_attachments/files/117/857/309/951/992/566/original/fabf69c76201eafe.png"
+    ],
+    "publishedAt": "2026-12-27T08:24:27.101Z",
+    "collectedAt": "2026-12-27T11:06:03.975Z"
   }
 }
