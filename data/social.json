@@ -1,30 +1,4 @@
 {
-  "social-f548ecc616fa": {
-    "id": "social-f548ecc616fa",
-    "url": "https://x.com/Commanders/status/2133386699480637951",
-    "text": "That Kid 😁 #ProBowlVote + @JayD__5@twitter.com",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/799/313/888/237/712/original/f80a1aca02d88031.jpg"
-    ],
-    "publishedAt": "2026-12-17T02:20:00.000Z",
-    "collectedAt": "2026-12-17T05:05:37.106Z"
-  },
-  "social-d9cc4067dea3": {
-    "id": "social-d9cc4067dea3",
-    "url": "https://x.com/Commanders/status/2133375123281617336",
-    "text": "\"man, that was special\" 🥹",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-12-17T01:34:00.000Z",
-    "collectedAt": "2026-12-17T05:05:37.106Z"
-  },
   "social-4bf2595003ba": {
     "id": "social-4bf2595003ba",
     "url": "https://x.com/JPFinlayNBCS/status/2133393591808487572",
@@ -47,30 +21,6 @@
     "sourceKey": "@JPFinlayNBCS",
     "images": [],
     "publishedAt": "2026-12-17T02:45:14.000Z",
-    "collectedAt": "2026-12-17T05:05:38.804Z"
-  },
-  "social-7df5f7530336": {
-    "id": "social-7df5f7530336",
-    "url": "https://x.com/JPFinlayNBCS/status/2133389812942127291",
-    "text": "That’s an incredibly late whistle of Kyshawn. Incredibly late.",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-17T02:32:22.000Z",
-    "collectedAt": "2026-12-17T05:05:38.804Z"
-  },
-  "social-87808fba517c": {
-    "id": "social-87808fba517c",
-    "url": "https://x.com/JPFinlayNBCS/status/2133374630559990082",
-    "text": "Live now getting ready for the Falcons s=B9On2-fCvLoe-5XL",
-    "handle": "JPFinlayNBCS",
-    "author": "JP Finlay",
-    "label": "NBC Sports Washington",
-    "sourceKey": "@JPFinlayNBCS",
-    "images": [],
-    "publishedAt": "2026-12-17T01:32:02.000Z",
     "collectedAt": "2026-12-17T05:05:38.804Z"
   },
   "social-9d9c432b6fa8": {
@@ -5110,5 +5060,287 @@
     ],
     "publishedAt": "2026-12-26T20:55:22.306Z",
     "collectedAt": "2026-12-26T23:41:32.348Z"
+  },
+  "social-fce319db4a45": {
+    "id": "social-fce319db4a45",
+    "url": "https://x.com/Commanders/status/2137012628916494661",
+    "text": "Our ball to start the second half",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/916/650/906/166/original/19ad6088ff15a1d2.jpg"
+    ],
+    "publishedAt": "2026-12-27T02:28:09.000Z",
+    "collectedAt": "2026-12-27T02:35:43.070Z"
+  },
+  "social-6ddedd372fa0": {
+    "id": "social-6ddedd372fa0",
+    "url": "https://x.com/Commanders/status/2137008671598977239",
+    "text": "TONE 😱 📺 #WASvsMIN NFL Network",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T02:12:25.000Z",
+    "collectedAt": "2026-12-27T02:35:43.072Z"
+  },
+  "social-dafd58d1df25": {
+    "id": "social-dafd58d1df25",
+    "url": "https://x.com/Commanders/status/2137005596314345804",
+    "text": "DE Deatrich Wise Jr. (shoulder) is questionable to return",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/806/928/663/560/original/834aa4e3d4fe56b5.jpg"
+    ],
+    "publishedAt": "2026-12-27T02:00:12.000Z",
+    "collectedAt": "2026-12-27T02:35:43.072Z"
+  },
+  "social-3e777bb79873": {
+    "id": "social-3e777bb79873",
+    "url": "https://x.com/Commanders/status/2137001474559230186",
+    "text": "gain of 22 for 22 👊 📺 #WASvsMIN NFL Network",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T01:43:49.000Z",
+    "collectedAt": "2026-12-27T02:35:43.072Z"
+  },
+  "social-e5c42e7149d4": {
+    "id": "social-e5c42e7149d4",
+    "url": "https://x.com/Commanders/status/2136991790263898387",
+    "text": "on a mission @NWFCU@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T01:05:20.000Z",
+    "collectedAt": "2026-12-27T02:35:43.072Z"
+  },
+  "social-f9c316c57a39": {
+    "id": "social-f9c316c57a39",
+    "url": "https://x.com/JPFinlayNBCS/status/2137011699014086712",
+    "text": "Seen a lot of halftime shows but never an Orchestra",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/855/905/270/690/583/original/f6e1988582907542.jpg"
+    ],
+    "publishedAt": "2026-12-27T02:24:27.000Z",
+    "collectedAt": "2026-12-27T02:35:44.486Z"
+  },
+  "social-16574133b0ba": {
+    "id": "social-16574133b0ba",
+    "url": "https://x.com/JPFinlayNBCS/status/2137010526823608330",
+    "text": "Riley Patterson knocks in his 2nd FG attempt. 10-3 Vikes",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:19:47.000Z",
+    "collectedAt": "2026-12-27T02:35:44.486Z"
+  },
+  "social-dae4566d1bba": {
+    "id": "social-dae4566d1bba",
+    "url": "https://x.com/JPFinlayNBCS/status/2137009908318937556",
+    "text": "Cosmi had to be helped off the field with trainers. He hurt his ankle a few weeks back but hasnt missed time",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:17:20.000Z",
+    "collectedAt": "2026-12-27T02:35:44.486Z"
+  },
+  "social-d29f098589f8": {
+    "id": "social-d29f098589f8",
+    "url": "https://x.com/JPFinlayNBCS/status/2137009443716096278",
+    "text": "Jayden on time and Chig looking for it. Nice play",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:15:29.000Z",
+    "collectedAt": "2026-12-27T02:35:44.486Z"
+  },
+  "social-270532414026": {
+    "id": "social-270532414026",
+    "url": "https://x.com/john_keim/status/2137008930211381287",
+    "text": "Washington has used 2 or 3 TEs on 18 of 21 offensive plays.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:13:27.000Z",
+    "collectedAt": "2026-12-27T02:35:44.487Z"
+  },
+  "social-a5b0be668940": {
+    "id": "social-a5b0be668940",
+    "url": "https://x.com/JPFinlayNBCS/status/2137008566208733433",
+    "text": "Great improv from Jayden finds Williams for 50 yard gain. Washington in good position here",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:12:00.000Z",
+    "collectedAt": "2026-12-27T02:35:44.487Z"
+  },
+  "social-160d6d9e4e05": {
+    "id": "social-160d6d9e4e05",
+    "url": "https://x.com/JPFinlayNBCS/status/2137006295060537726",
+    "text": "D Wise questionable to return w a shoulder injury",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:02:59.000Z",
+    "collectedAt": "2026-12-27T02:35:44.487Z"
+  },
+  "social-a2d93b9fdd7f": {
+    "id": "social-a2d93b9fdd7f",
+    "url": "https://x.com/JPFinlayNBCS/status/2137005893623722116",
+    "text": "Penalty, sack, now 3rd and a mile. Stop if youve heard that before",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [],
+    "publishedAt": "2026-12-27T02:01:23.000Z",
+    "collectedAt": "2026-12-27T02:35:44.487Z"
+  },
+  "social-1bcefec0381e": {
+    "id": "social-1bcefec0381e",
+    "url": "https://x.com/john_keim/status/2137013080747819420",
+    "text": "The Commanders are 0-4 on third down. On two of those they needed 21 and 25 yards. Needed 6 on another and 1 on the last one.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:29:56.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-f2e233877ef6": {
+    "id": "social-f2e233877ef6",
+    "url": "https://x.com/john_keim/status/2137012373336584627",
+    "text": "Washington has outgained the Vikings 179-162. So they have that going for them.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:27:08.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-b193cc59bd87": {
+    "id": "social-b193cc59bd87",
+    "url": "https://x.com/john_keim/status/2137010798052425776",
+    "text": "Washington has played 10 quarters in this stadium since it opened in 2016. They have managed 4 field goals. That's it.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:20:52.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-478f54939198": {
+    "id": "social-478f54939198",
+    "url": "https://x.com/john_keim/status/2137010656977334286",
+    "text": "Sam Cosmi headed to the locker room. But walking on his own, with a limp.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:20:19.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-d265d55f4467": {
+    "id": "social-d265d55f4467",
+    "url": "https://x.com/john_keim/status/2137009732665696645",
+    "text": "Cosmi gets up and walks off under his own power.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:16:38.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-200118d7c2b8": {
+    "id": "social-200118d7c2b8",
+    "url": "https://x.com/john_keim/status/2137009615078617279",
+    "text": "Sam Cosmi down on the field. Allegretti entering the game. Cosmi has gone through a LOT to play with that bad ankle.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:16:10.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-470187f7d8d7": {
+    "id": "social-470187f7d8d7",
+    "url": "https://x.com/john_keim/status/2137008772216176781",
+    "text": "Washington's offense is like my golf game: If i hit a good drive down the middle, it's a lock my second shot will be sliced out of play.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T02:12:49.000Z",
+    "collectedAt": "2026-12-27T02:35:45.801Z"
+  },
+  "social-74dfdd24b05d": {
+    "id": "social-74dfdd24b05d",
+    "url": "https://mstdn.social/@TechBean/117855795916871520",
+    "text": "Captain Kirk is making our defense look stupid. #WASvsMIN #HTTC #TakeCommand #RaiseHail #Commanders #Vikings #NFL",
+    "handle": "TechBean",
+    "author": "Bean 🇺🇸🇻🇪",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T01:58:49.000Z",
+    "collectedAt": "2026-12-27T02:35:59.882Z"
+  },
+  "social-737b5e0fa9f9": {
+    "id": "social-737b5e0fa9f9",
+    "url": "https://mysportgallery.com/@slessans2/117855754279489502",
+    "text": "I’m not torturing myself with the Commies tonight. I’m torturing myself with the Caps. 🤮 #NHL | #ALLCAPS | #NFL | #HTTC | #Commanders | #RaiseHail | #FireDQ",
+    "handle": "slessans2",
+    "author": "Seth \"Football Collector\"",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T01:48:14.000Z",
+    "collectedAt": "2026-12-27T02:35:59.883Z"
+  },
+  "social-be36fe831f54": {
+    "id": "social-be36fe831f54",
+    "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:gs6u2pkupaaj56bvpcyo4rg2/post/3n5mj257vun25",
+    "text": "I’m not torturing myself with the Commies tonight. I’m torturing myself with the Caps. 🤮 #NHL | #ALLCAPS | #NFL | #HTTC | #Commanders | #RaiseHail | #FireDQ",
+    "handle": "slessans.bsky.social",
+    "author": "Seth “Football Collector”",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2026-12-27T01:48:16.052Z",
+    "collectedAt": "2026-12-27T02:35:59.883Z"
   }
 }
