@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "fetchedAt": "2026-12-26T23:41:37.642Z",
+  "fetchedAt": "2026-12-27T05:06:04.140Z",
   "teams": [
     {
       "abbr": "NYG",
@@ -12,9 +12,9 @@
     {
       "abbr": "WAS",
       "name": "Washington Commanders",
-      "overall": "6-7-1",
-      "streak": "L1",
-      "winPercent": 0.4642857
+      "overall": "7-7-1",
+      "streak": "W1",
+      "winPercent": 0.5
     },
     {
       "abbr": "DAL",

@@ -251,9 +251,9 @@
     "opponent": "Minnesota Vikings",
     "opponentShort": "Vikings",
     "venue": "U.S. Bank Stadium",
-    "result": null,
-    "points": null,
-    "broadcast": "NFL NETWORK",
+    "result": "W",
+    "points": "17 - 10",
+    "broadcast": null,
     "isBye": false
   },
   {

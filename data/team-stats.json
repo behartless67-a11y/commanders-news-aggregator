@@ -1,50 +1,50 @@
 {
   "season": "2026",
   "seasonType": 2,
-  "fetchedAt": "2026-12-26T23:42:05.802Z",
+  "fetchedAt": "2026-12-27T05:06:32.122Z",
   "offense": {
     "yardsPerGame": {
-      "value": "323.7",
-      "rank": 18,
-      "rankLabel": "18th"
+      "value": "324.5",
+      "rank": 17,
+      "rankLabel": "17th"
     },
     "pointsPerGame": {
-      "value": "22.0",
+      "value": "21.7",
       "rank": 21,
       "rankLabel": "21st"
     },
     "passYardsPerGame": {
-      "value": "200.4",
+      "value": "199.9",
       "rank": 25,
       "rankLabel": "25th"
     },
     "rushYardsPerGame": {
-      "value": "123.3",
-      "rank": 10,
-      "rankLabel": "10th"
+      "value": "124.7",
+      "rank": 8,
+      "rankLabel": "Tied-8th"
     }
   },
   "defense": {
-    "games": 14,
+    "games": 15,
     "yardsPerGame": {
-      "value": "349.2",
-      "rank": 24,
-      "rankLabel": "24th"
+      "value": "348.2",
+      "rank": 23,
+      "rankLabel": "23rd"
     },
     "pointsPerGame": {
-      "value": "23.4",
-      "rank": 18,
-      "rankLabel": "Tied-18th"
+      "value": "22.5",
+      "rank": 15,
+      "rankLabel": "15th"
     },
     "passYardsPerGame": {
-      "value": "248.1",
+      "value": "245.6",
       "rank": 31,
       "rankLabel": "31st"
     },
     "rushYardsPerGame": {
-      "value": "101.1",
-      "rank": 9,
-      "rankLabel": "9th"
+      "value": "102.6",
+      "rank": 10,
+      "rankLabel": "10th"
     }
   },
   "leaders": {
@@ -52,29 +52,29 @@
       {
         "key": "Pass",
         "name": "Jayden Daniels",
-        "value": "2,219"
+        "value": "2,437"
       },
       {
         "key": "Rush",
         "name": "Jacory Croskey-Merritt",
-        "value": "516"
+        "value": "644"
       },
       {
         "key": "Recv",
         "name": "Stefon Diggs",
-        "value": "649"
+        "value": "656"
       }
     ],
     "defense": [
       {
         "key": "Tckl",
         "name": "Sonny Styles",
-        "value": "130"
+        "value": "139"
       },
       {
         "key": "Sack",
         "name": "Odafe Oweh",
-        "value": "6"
+        "value": "7"
       },
       {
         "key": "Int",
