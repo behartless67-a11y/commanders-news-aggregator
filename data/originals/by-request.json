@@ -17,6 +17,7 @@
     "## The Cabin",
     "We're all in Tennessee for the holidays, staying with Nicole's sister and her family at their cabin. I need you to hear the quotation marks. \"Cabin.\" When I hear cabin, I think of a wood stove, one bathroom and a mouse with seniority. This cabin has an indoor pool. It's a cabin the way the President's Box is a folding chair.",
     "It also has a home theater, and that's where we're watching tonight. An entire room, built for the purpose of looking at a screen, and we're going to use it on a 6-7-1 football team. I got into this on an old CRT in a room with wood paneling. Emmie and Cash are getting in with theater seating and a pool down the hall. If it gets ugly by halftime, I know where I'll be, and I'll be floating.",
+    "!photo emmie-cash-cabin",
     "## The Game",
     "At Minnesota, 8:00 tonight on NFL Network, the day after Christmas. The Vikings are favored by seven. We're two games behind the Giants with three to play, which means we have to win all three and they have to lose at least two. I told you Monday that the math exists. It still exists. I checked on it this morning and it was fine.",
     "The ref is Clete Blakeman, who you may remember as the most average referee in America. The last time we had him was the first Giants game, and the first Giants game was the tie. I'm not blaming Clete. I'm just saying he was there.",
@@ -33,6 +34,15 @@
     "That's how you get one of these. Somebody older than you cares about it too much, right in front of you, and one day you want in. It's how I got mine. Emmie, Cash, welcome aboard. I'm sorry, and you're welcome.",
     "Tonight, 8:00, NFL Network, live from the \"cabin.\" Hail."
   ],
+  "photos": {
+    "emmie-cash-cabin": {
+      "file": "emmie-cash-cabin.jpg",
+      "w": 1200,
+      "h": 900,
+      "alt": "A smiling selfie of three people in front of a big wall-mounted TV: a girl with long dark hair in a black top, a boy with curly brown hair in a floral button-up shirt, and Ben in glasses and a navy UVA Batten hoodie. The Commanders and Vikings are lined up at midfield on the screen, and the walls are pale wood planks.",
+      "caption": "Emmie, Cash and me, live from the \"cabin.\" By request."
+    }
+  },
   "plug": "Want to be in the next one? <a href=\"roll-call.html\">Report for Roll Call</a>. Every question is optional, and you decide what I can share.",
   "wireTaps": "Who's the youngest fan in your family, and what's their pick for tonight?",
   "status": "published",
