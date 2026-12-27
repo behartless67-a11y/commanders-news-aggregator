@@ -209,20 +209,6 @@
     "publishedAt": "2026-12-17T19:18:57.000Z",
     "collectedAt": "2026-12-17T20:34:57.200Z"
   },
-  "social-80b0cf3f8a77": {
-    "id": "social-80b0cf3f8a77",
-    "url": "https://x.com/BowTieSportsGuy/status/2133582142924001580",
-    "text": "Listen to the latest podcast on Apple Podcast -- A look at Dan Quinn, Jayden Daniels and the #Commanders , who play the #Falcons on Sunday. w/bowtiesportsguy/episodes/Bow-Tie-Sports-Podcast----A-look-at-Dan-Quinn--Jayden-Daniels-and-the-Washington-Commanders-e3ubag9",
-    "handle": "BowTieSportsGuy",
-    "author": "D. Orlando Ledbetter",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/802/317/434/518/376/original/1e37ea756324df0b.jpg"
-    ],
-    "publishedAt": "2026-12-17T15:16:37.000Z",
-    "collectedAt": "2026-12-17T20:34:57.200Z"
-  },
   "social-ab657c2cb02c": {
     "id": "social-ab657c2cb02c",
     "url": "https://x.com/Commanders/status/2133719894898409746",
@@ -5882,5 +5868,77 @@
     ],
     "publishedAt": "2026-12-27T08:24:27.101Z",
     "collectedAt": "2026-12-27T11:06:03.975Z"
+  },
+  "social-f255ef063b71": {
+    "id": "social-f255ef063b71",
+    "url": "https://x.com/john_keim/status/2137199322148090308",
+    "text": "Against the blitz: Jayden Daniels has the NFL's second-best QBR this season at 83.2 (out of 100), trailing only Jordan Love. Daniels' completion percentage over expectationis 3.2, which ranks 7th. He's top 10 in completion percentage, touchdown passes and yards per attempt",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T14:50:00.000Z",
+    "collectedAt": "2026-12-27T15:22:07.280Z"
+  },
+  "social-2dbe727aef7d": {
+    "id": "social-2dbe727aef7d",
+    "url": "https://x.com/john_keim/status/2137191836380717283",
+    "text": "On video wrapping up a big win for the Commanders. The only thing I've figured out is that I can't figure them out sometimes. Small margin for error. When you get two huge turnovers and don't turn it over? Good things happen. @ESPNRichmond@twitter.com c",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T14:20:15.000Z",
+    "collectedAt": "2026-12-27T15:22:07.280Z"
+  },
+  "social-132fd8f727cf": {
+    "id": "social-132fd8f727cf",
+    "url": "https://x.com/john_keim/status/2137191137907810471",
+    "text": "Washington's RBs averaged 5.3 yards per carry on first down runs. That's their third best showing this season. The Commanders ran the ball a season-high 20 times on first down. Daniels dropped back to pass a season-low 5 times on first down.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T14:17:29.000Z",
+    "collectedAt": "2026-12-27T15:22:07.280Z"
+  },
+  "social-0c10b2bca3c4": {
+    "id": "social-0c10b2bca3c4",
+    "url": "https://x.com/john_keim/status/2137184230396289460",
+    "text": "Jayden Daniels averaged 10.7 yards per attempt vs. the blitz, tying Brock Purdy for the highest YPA total against the Vikings this season.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T13:50:02.000Z",
+    "collectedAt": "2026-12-27T15:22:07.280Z"
+  },
+  "social-3b8517dceef2": {
+    "id": "social-3b8517dceef2",
+    "url": "https://x.com/john_keim/status/2137180472656413096",
+    "text": "All 3 TEs did a good job on the Antonio Williams TD. But, man, Colson Yankoff controlled his man and that really opened a lane.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T13:35:06.000Z",
+    "collectedAt": "2026-12-27T15:22:07.280Z"
+  },
+  "social-d230d6608b8b": {
+    "id": "social-d230d6608b8b",
+    "url": "https://x.com/john_keim/status/2137161107504578746",
+    "text": "Talking about a huge Commanders win. So hard to figure this team out. But some things evident: Styles is damn good and the team is resilient. @ESPNRichmond@twitter.com john-keim-report/id1455645619?i=1000809590856",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T12:18:09.000Z",
+    "collectedAt": "2026-12-27T15:22:07.280Z"
   }
 }
