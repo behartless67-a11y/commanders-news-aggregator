@@ -38,20 +38,6 @@
     "publishedAt": "2026-12-18T17:35:53.000Z",
     "collectedAt": "2026-12-18T20:32:17.647Z"
   },
-  "social-c73f48944e30": {
-    "id": "social-c73f48944e30",
-    "url": "https://x.com/Commanders/status/2133965765204496734",
-    "text": "Sam Cosmi (via @PFF ): 1st in pass-block grade among guards (81.0) 1st in pass block win rate (95.4%) T-1st in pressure rate (2.1%) #ProBowlVote @SamCosmi@twitter.com",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/808/403/636/714/911/original/5d4c71986c423d46.jpg"
-    ],
-    "publishedAt": "2026-12-18T16:41:00.000Z",
-    "collectedAt": "2026-12-18T20:32:17.647Z"
-  },
   "social-7481e636863e": {
     "id": "social-7481e636863e",
     "url": "https://x.com/john_keim/status/2133982358273724593",
@@ -86,54 +72,6 @@
     "sourceKey": "@john_keim",
     "images": [],
     "publishedAt": "2026-12-18T17:38:09.000Z",
-    "collectedAt": "2026-12-18T20:32:20.157Z"
-  },
-  "social-c8716d1ba489": {
-    "id": "social-c8716d1ba489",
-    "url": "https://x.com/john_keim/status/2133967003194961944",
-    "text": "Sam Cosmi was participating during the portion open to the media. Left ankle was heavily wrapped.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-18T16:45:55.000Z",
-    "collectedAt": "2026-12-18T20:32:20.157Z"
-  },
-  "social-72e14be6b15a": {
-    "id": "social-72e14be6b15a",
-    "url": "https://x.com/john_keim/status/2133965961531166898",
-    "text": "WR Antonio Williams is out here running routes.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-18T16:41:47.000Z",
-    "collectedAt": "2026-12-18T20:32:20.157Z"
-  },
-  "social-1e767d7cd8e7": {
-    "id": "social-1e767d7cd8e7",
-    "url": "https://x.com/john_keim/status/2133962743015506189",
-    "text": "Brandon Aiyuk is working before practice with an athletic trainer. Was doing some resistance band work with his legs.",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-18T16:28:59.000Z",
-    "collectedAt": "2026-12-18T20:32:20.157Z"
-  },
-  "social-ce4f196d3ec0": {
-    "id": "social-ce4f196d3ec0",
-    "url": "https://x.com/john_keim/status/2133962369156165906",
-    "text": "Brandon Aiyuk headed to practice:",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-18T16:27:30.000Z",
     "collectedAt": "2026-12-18T20:32:20.157Z"
   },
   "social-3bc08f7a609d": {
@@ -172,30 +110,6 @@
     "publishedAt": "2026-12-18T17:37:17.000Z",
     "collectedAt": "2026-12-18T20:32:21.507Z"
   },
-  "social-ca5f774dac42": {
-    "id": "social-ca5f774dac42",
-    "url": "https://x.com/BenStandig/status/2133962114913980798",
-    "text": "Aiyuk is now working with a trainer on the side.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-18T16:26:29.000Z",
-    "collectedAt": "2026-12-18T20:32:21.507Z"
-  },
-  "social-c5cb7e201d82": {
-    "id": "social-c5cb7e201d82",
-    "url": "https://x.com/BenStandig/status/2133961814274712031",
-    "text": "Brandon Aiyuk walking to practice.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-18T16:25:18.000Z",
-    "collectedAt": "2026-12-18T20:32:21.507Z"
-  },
   "social-5bc8c9be7bf1": {
     "id": "social-5bc8c9be7bf1",
     "url": "https://x.com/tashanreed/status/2133982336513708139",
@@ -219,30 +133,6 @@
     "images": [],
     "publishedAt": "2026-12-18T17:36:23.000Z",
     "collectedAt": "2026-12-18T20:32:23.648Z"
-  },
-  "social-bec21ee63d86": {
-    "id": "social-bec21ee63d86",
-    "url": "https://x.com/tashanreed/status/2133962153782833318",
-    "text": "#Commanders WR Antonio Williams (knee) is back at practice today.",
-    "handle": "tashanreed",
-    "author": "Tashan Reed",
-    "label": "",
-    "sourceKey": "@tashanreed",
-    "images": [],
-    "publishedAt": "2026-12-18T16:26:39.000Z",
-    "collectedAt": "2026-12-18T20:32:23.648Z"
-  },
-  "social-73cc9dba5f07": {
-    "id": "social-73cc9dba5f07",
-    "url": "https://x.com/pfrumors/status/2133963382667817118",
-    "text": "Brandon Aiyuk is not expected to play this week, and it remains to be seen if he will make his #Commanders debut at any point this season: unclear-if-commanders-wr-brandon-aiyuk-will-play-in-2026",
-    "handle": "pfrumors",
-    "author": "Pro Football Rumors",
-    "label": "",
-    "sourceKey": "@pfrumors",
-    "images": [],
-    "publishedAt": "2026-12-18T16:31:32.000Z",
-    "collectedAt": "2026-12-18T20:32:34.729Z"
   },
   "social-9fe4280b5f07": {
     "id": "social-9fe4280b5f07",
@@ -320,18 +210,6 @@
     "sourceKey": "#Commanders",
     "images": [],
     "publishedAt": "2026-12-18T18:03:19.000Z",
-    "collectedAt": "2026-12-18T20:32:38.526Z"
-  },
-  "social-539069c83412": {
-    "id": "social-539069c83412",
-    "url": "https://x.com/BowTieSportsGuy/status/2133970554851901726",
-    "text": "Bow Tie Sports, Ep 32 -- Why the #Falcons ’ 3–10 Record Was Predictable. Set to face #Commanders . FULL POD on ode=a5f8738d-1fe9-4194-b7ad-75ee6ffb5a8d YouTube, ZvG_stfTU5 Spotify, Y5a4N6un3FWsoDYVh?si=I_av1e8XRAWD70vdXSvmHg Apple Podcasts bow-tie-sports-podcast/id6810044070 or iHeart Radio. -sports-podcast-346887237/episode/bow-tie-sports-podcast-a-look-at-dan-quinn-jayden-daniels-and-the-washington-commanders-352373425/",
-    "handle": "BowTieSportsGuy",
-    "author": "D. Orlando Ledbetter",
-    "label": "",
-    "sourceKey": "#Commanders",
-    "images": [],
-    "publishedAt": "2026-12-18T17:00:02.000Z",
     "collectedAt": "2026-12-18T20:32:38.526Z"
   },
   "social-04a669709cf2": {
