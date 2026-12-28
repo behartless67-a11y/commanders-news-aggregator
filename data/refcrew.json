@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T01:07:05.396Z",
+  "fetchedAt": "2026-12-28T06:39:24.352Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -9187,6 +9187,24 @@
         "flags": 11,
         "yards": 91,
         "points": 8.4
+      }
+    },
+    "401873154": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-28T01:20Z",
+      "referee": "Alan Eck",
+      "home": {
+        "abbr": "DAL",
+        "flags": 12,
+        "yards": 73,
+        "points": 8.13
+      },
+      "away": {
+        "abbr": "JAX",
+        "flags": 10,
+        "yards": 58,
+        "points": 6.63
       }
     }
   }
