@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:42:13.823Z",
+  "fetchedAt": "2026-12-28T01:07:05.396Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -9009,6 +9009,24 @@
         "points": 4.06
       }
     },
+    "401873144": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "referee": "Bill Vinovich",
+      "home": {
+        "abbr": "PIT",
+        "flags": 8,
+        "yards": 55,
+        "points": 6.44
+      },
+      "away": {
+        "abbr": "CAR",
+        "flags": 6,
+        "yards": 51,
+        "points": 1.7
+      }
+    },
     "401873145": {
       "season": 2026,
       "week": 16,
@@ -9027,6 +9045,24 @@
         "points": 5.93
       }
     },
+    "401873146": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "referee": "Alex Moore",
+      "home": {
+        "abbr": "ATL",
+        "flags": 7,
+        "yards": 106,
+        "points": 6.1
+      },
+      "away": {
+        "abbr": "TB",
+        "flags": 7,
+        "yards": 70,
+        "points": 4.75
+      }
+    },
     "401873147": {
       "season": 2026,
       "week": 16,
@@ -9043,6 +9079,114 @@
         "flags": 6,
         "yards": 42,
         "points": 3.61
+      }
+    },
+    "401873148": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "referee": "Brad Rogers",
+      "home": {
+        "abbr": "NO",
+        "flags": 5,
+        "yards": 25,
+        "points": 2.24
+      },
+      "away": {
+        "abbr": "ARI",
+        "flags": 5,
+        "yards": 30,
+        "points": 2.52
+      }
+    },
+    "401873149": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "referee": "Shawn Smith",
+      "home": {
+        "abbr": "BAL",
+        "flags": 3,
+        "yards": 16,
+        "points": 1.29
+      },
+      "away": {
+        "abbr": "CLE",
+        "flags": 6,
+        "yards": 57,
+        "points": 5.62
+      }
+    },
+    "401873150": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "referee": "Brad Allen",
+      "home": {
+        "abbr": "MIA",
+        "flags": 4,
+        "yards": 37,
+        "points": 1.81
+      },
+      "away": {
+        "abbr": "LAC",
+        "flags": 9,
+        "yards": 60,
+        "points": 5.73
+      }
+    },
+    "401873151": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "referee": "Shawn Hochuli",
+      "home": {
+        "abbr": "NYJ",
+        "flags": 7,
+        "yards": 50,
+        "points": 3.19
+      },
+      "away": {
+        "abbr": "NE",
+        "flags": 8,
+        "yards": 65,
+        "points": 7.34
+      }
+    },
+    "401873152": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T21:05Z",
+      "referee": "John Hussey",
+      "home": {
+        "abbr": "LV",
+        "flags": 4,
+        "yards": 35,
+        "points": 4.43
+      },
+      "away": {
+        "abbr": "TEN",
+        "flags": 1,
+        "yards": 5,
+        "points": 0.47
+      }
+    },
+    "401873153": {
+      "season": 2026,
+      "week": 16,
+      "date": "2026-12-27T21:25Z",
+      "referee": "Ronald Torbert",
+      "home": {
+        "abbr": "KC",
+        "flags": 2,
+        "yards": 15,
+        "points": 1.19
+      },
+      "away": {
+        "abbr": "SF",
+        "flags": 11,
+        "yards": 91,
+        "points": 8.4
       }
     }
   }

@@ -5685,5 +5685,69 @@
     ],
     "publishedAt": "2026-12-27T17:07:31.060Z",
     "collectedAt": "2026-12-27T20:41:29.170Z"
+  },
+  "social-206d3d043f31": {
+    "id": "social-206d3d043f31",
+    "url": "https://x.com/john_keim/status/2137291039790563721",
+    "text": "Dan Quinn on Daniel Ekuale, who was elevated off the practice squad for this game. He has experience, having played 66 games with 21 career starts for five teams. With more injuries on the DL (Deatrich Wise, Jr.... no update), Washington needs strong contributions from others. \"I like how strong he is inside,\" Quinn said of Ekuale. \"He has versatility up and down the line...\"",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T20:54:27.000Z",
+    "collectedAt": "2026-12-28T01:05:47.454Z"
+  },
+  "social-e5b318d305be": {
+    "id": "social-e5b318d305be",
+    "url": "https://x.com/john_keim/status/2137289062176416180",
+    "text": "Quinn said it was a coach's decision to play Rasul Douglas more than Trey Amos.",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T20:46:35.000Z",
+    "collectedAt": "2026-12-28T01:05:47.454Z"
+  },
+  "social-629f7914388f": {
+    "id": "social-629f7914388f",
+    "url": "https://x.com/john_keim/status/2137288615973806211",
+    "text": "Dan Quinn said of the pass game: \"There had to be some point guard to Jayden in this game.\" Quinn also said, \"One of the spots he played well was being able to deal it and be decisive.\"",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2026-12-27T20:44:49.000Z",
+    "collectedAt": "2026-12-28T01:05:47.454Z"
+  },
+  "social-9ed875418728": {
+    "id": "social-9ed875418728",
+    "url": "https://mastodon.social/@starsidenewsroom/117861011773860635",
+    "text": "BREAKING: Commanders stun the Vikings 17-10 — Cousins picked off at the goal line with 1:47 left! Read the full story: 2026/12/commanders-stun-vikings-17-10-as.html #NFL #Commanders #Vikings #KirkCousins",
+    "handle": "starsidenewsroom",
+    "author": "Starside Newsroom",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [
+      "https://files.mastodon.social/media_attachments/files/117/861/009/406/522/883/original/49fb0ff9de4d26d0.jpg"
+    ],
+    "publishedAt": "2026-12-28T00:05:17.380Z",
+    "collectedAt": "2026-12-28T01:06:02.529Z"
+  },
+  "social-a914c97e8fdf": {
+    "id": "social-a914c97e8fdf",
+    "url": "https://mastodon.social/@pigskinlab/117860596136361999",
+    "text": "Saturday night's two quarterbacks, season to date. Cousins has the volume (28 TD, 17 INT to Daniels' 14 and 5) and a slightly better EPA per dropback, +0.05 to +0.04. Daniels has the higher passer rating, 94.0 to 91.4, and he won the game 17-10. Numbers through Dec 26. #NFL #Commanders #Vikings",
+    "handle": "pigskinlab",
+    "author": "Pigskin Lab",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [
+      "https://files.mastodon.social/media_attachments/files/117/860/596/053/805/168/original/4787d25e021f5eba.png"
+    ],
+    "publishedAt": "2026-12-27T22:19:35.245Z",
+    "collectedAt": "2026-12-28T01:06:02.529Z"
   }
 }
