@@ -1,40 +1,4 @@
 {
-  "clutchpoints-b89bf74021bc": {
-    "id": "clutchpoints-b89bf74021bc",
-    "sourceId": "clutchpoints",
-    "sourceName": "ClutchPoints",
-    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
-    "category": "team",
-    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-stefon-diggs-admits-paid-homage-iconic-desean-jackson-celebration-game-winning-td",
-    "title": "Commanders’ Stefon Diggs admits he paid homage to iconic DeSean Jackson celebration on game-winning TD",
-    "excerpt": "Washington Commanders wide receiver Stefon Diggs had plenty of green grass in front of him on Thursday night, and he used every extra second to channel a classic NFL moment.\n\n Trailing 21-17 in the final minute at MetLife Stadium, Commanders quarterback Jayden Daniels found Diggs wide open over the middle on third-and-4 for a 32-yard go-ahead touchdown. With no New York Giants defender closing in, Diggs slowed down near the goal line, walked across the paint and fell backward into the end zone…",
-    "publishedAt": "2026-11-13T07:04:33.000Z",
-    "collectedAt": "2026-11-13T07:05:31.838Z"
-  },
-  "clutchpoints-f916862a4b1a": {
-    "id": "clutchpoints-f916862a4b1a",
-    "sourceId": "clutchpoints",
-    "sourceName": "ClutchPoints",
-    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
-    "category": "team",
-    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-josh-hart-troll-giants-fans-washington-tnf-win",
-    "title": "Josh Hart trolls Giants fans after Commanders pulls off TNF stunner",
-    "excerpt": "The Washington Commanders pulled off a come-from-behind victory against the New York Giants , 24-21, on Thursday Night Football, stunning the packed crowd at MetLife Stadium.\n\n Jayden Daniels found Stefon Diggs for a 32-yard touchdown with 57 seconds left to shut the door on the Giants . Washington improved to 3-5-1, while New York fell to 5-3-1.\n\n Josh Hart of the New York Knicks was ecstatic for the Commanders. Growing up in Washington, D.C., Hart naturally cheered for the team. Even though…",
-    "publishedAt": "2026-11-13T06:39:22.000Z",
-    "collectedAt": "2026-11-13T07:05:31.838Z"
-  },
-  "hogs-haven-8426f94aa20e": {
-    "id": "hogs-haven-8426f94aa20e",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-news/455182/commanders-giants-jayden-daniels-stefon-diggs-interceptions-comeback",
-    "title": "How Commanders’ Jayden Daniels responded after two late picks vs. Giants",
-    "excerpt": "Jayden Daniels had 207 consecutive pass attempts without tossing an interception . Then he had two picks in four throws late in the fourth quarter of Thursday night’s must-win game against the Giants. \n\n In two words, not great. \n\n The second interception came with 2 minutes, 15 seconds left and Washington down four. Dan Quinn had three timeouts and the two-minute warning, but there was no guarantee Daniels would see the ball again. \n\n He eventually would, and earned Washington a crucial 24-21…",
-    "publishedAt": "2026-11-13T07:40:37.000Z",
-    "collectedAt": "2026-11-13T12:14:41.668Z"
-  },
   "atoz-sports-d62a4f179196": {
     "id": "atoz-sports-d62a4f179196",
     "sourceId": "atoz-sports",
@@ -47,18 +11,6 @@
     "publishedAt": "2026-11-13T12:00:00.000Z",
     "collectedAt": "2026-11-13T12:14:41.781Z"
   },
-  "riggos-rag-f27cb3df8cda": {
-    "id": "riggos-rag-f27cb3df8cda",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/6-winners-2-losers-washington-commanders-dramatic-success-against-giants-week-10",
-    "title": "6 winners (and 2 losers) from Commanders' dramatic success against Giants",
-    "excerpt": "Who were the big winners and losers from the Washington Commanders' dramatic success against the New York Giants on Thursday Night Football?",
-    "publishedAt": "2026-11-13T11:00:03.000Z",
-    "collectedAt": "2026-11-13T12:14:42.181Z"
-  },
   "athletic-jhabvala-391526ac4cea": {
     "id": "athletic-jhabvala-391526ac4cea",
     "sourceId": "athletic-jhabvala",
@@ -70,78 +22,6 @@
     "excerpt": "Finally, after watching many games slip away because of their own mistakes, the Commanders enjoyed a win they fought for until the end.",
     "publishedAt": "2026-11-13T12:00:48.000Z",
     "collectedAt": "2026-11-13T12:14:43.115Z"
-  },
-  "athletic-commanders-4450572ff214": {
-    "id": "athletic-commanders-4450572ff214",
-    "sourceId": "athletic-commanders",
-    "sourceName": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7777387/2026/11/13/commanders-daniels-diggs-styles-quinn-tnf-giants",
-    "title": "The Commanders were teetering on the edge. This time, they didn't flinch",
-    "excerpt": "This already wild ride took another crazy turn, when the Commanders saved their season. For a couple of weeks, at least.",
-    "publishedAt": "2026-11-13T11:00:00.000Z",
-    "collectedAt": "2026-11-13T12:14:43.894Z"
-  },
-  "commanders-youtube-e67d25a89963": {
-    "id": "commanders-youtube-e67d25a89963",
-    "sourceId": "commanders-youtube",
-    "sourceName": "Commanders (YouTube)",
-    "sourceHomepage": "https://www.youtube.com/@Commanders",
-    "category": "team",
-    "url": "https://www.youtube.com/watch?v=kyYjHZNovog",
-    "title": "Rachaad White on Washington's Potential + Jamison Crowder on Coming Home | Next Man Up | Commanders",
-    "excerpt": "",
-    "publishedAt": "2026-11-13T10:00:33.000Z",
-    "collectedAt": "2026-11-13T12:14:44.520Z"
-  },
-  "pft-d0d1e8e1ba90": {
-    "id": "pft-d0d1e8e1ba90",
-    "sourceId": "pft",
-    "sourceName": "Pro Football Talk",
-    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
-    "category": "league",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-we-needed-that-we-needed-every-bit-of-it",
-    "title": "Dan Quinn: We needed that, we needed every bit of it",
-    "excerpt": "The Commanders headed into Thursday night's game against the Giants desperately needing to win, if they wanted to have any chance of competing in the NFC East. After their 24-21 win, Commanders head coach Dan Quinn was a combination of exuberant and relieved.\n \"We needed that. We needed every bit of it,\" Quinn said. \"This is one we had to have, and our guys make sure we have it.\"\n After the win, the Commanders are 3-5-1, two games behind the division-leading Giants, and the Commanders now own…",
-    "publishedAt": "2026-11-13T09:30:39.000Z",
-    "collectedAt": "2026-11-13T12:14:46.496Z"
-  },
-  "yahoo-nfl-de7b8ef02efc": {
-    "id": "yahoo-nfl-de7b8ef02efc",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/giants-news-giants-lose-commanders-110000395.html",
-    "title": "Giants news: Giants lose to Commanders, more",
-    "excerpt": "Good morning, New York Giants fans! Here are the stories you need as the Giants sit atop the NFC East.\n Inside the physical and mental toll of Malik Nabers ’ knee injury | ESPN.com \n This knee injury was a new experience that drew Nabers into a scary, unexpected place. “Just my attitude,” Nabers said of why he lost himself. “Everybody didn’t know what my mindset was. Just at a loss for words. Didn’t really have a lot of words to say. Didn’t really have, I don’t know, I kind of was empty. Just…",
-    "publishedAt": "2026-11-13T11:00:00.000Z",
-    "collectedAt": "2026-11-13T12:14:46.711Z"
-  },
-  "yahoo-nfl-021809bb2ba1": {
-    "id": "yahoo-nfl-021809bb2ba1",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/did-giants-beat-commanders-final-100920662.html",
-    "title": "Did Giants beat Commanders? Final score of NFL 'Thursday Night Football' game last night",
-    "excerpt": "Hopefully you didn't go to bed early.\n If you did, well, you missed quite the finish on \"Thursday Night Football\" between the Washington Commanders and New York Giants . A first-half snooze fest quickly picked up in the second half as the teams traded blows in another tightly contested NFC East battle.\n With the Commanders fighting for their playoff lives, it came down to the wire once again. It wasn't an unfamiliar spot for the visitors, who've faced that situation more than enough this…",
-    "publishedAt": "2026-11-13T10:09:20.000Z",
-    "collectedAt": "2026-11-13T12:14:46.711Z"
-  },
-  "yahoo-nfl-5b861a93f9f9": {
-    "id": "yahoo-nfl-5b861a93f9f9",
-    "sourceId": "yahoo-nfl",
-    "sourceName": "Yahoo Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
-    "category": "league",
-    "url": "https://sports.yahoo.com/articles/winners-losers-commanders-upset-giants-171100995.html",
-    "title": "Winners, losers as Commanders upset Giants 24-21 on Thursday Night Football",
-    "excerpt": "Winners, losers as Commanders upset Giants 24-21 on Thursday Night Football originally appeared on NBC Sports Philadelphia \n The Washington Commanders are still alive.\n Washington kept its playoff chances somewhat intact with a 24-21 road victory at the New York Giants on Thursday Night Football.\n Jayden Daniels needed to outduel J.J. McCarthy to give his team a shot. Despite throwing two poorly timed interceptions, it was a McCarthy error that sealed the game.\n Washington is 3-5-1 with some…",
-    "publishedAt": "2026-11-13T07:00:00.000Z",
-    "collectedAt": "2026-11-13T12:14:46.711Z"
   },
   "hogs-haven-760b35ae46ae": {
     "id": "hogs-haven-760b35ae46ae",
@@ -16858,5 +16738,53 @@
     "excerpt": "SANTA CLARA, CA - OCTOBER 20: Brock Purdy #13 of the San Francisco 49ers passes during the game against the Kansas City Chiefs at Levi's Stadium on October 20, 2024 in Santa Clara, California. The Chiefs defeated the 49ers 28-18. (Photo by Michael Zagaris/San Francisco 49ers/Getty Images) | Getty Images \n \n The Washington Commanders visited Kirk Cousins and the Vikings last night and left Minnesota with the upset victory! They won’t play again until they visit the Jacksonville Jaguars next…",
     "publishedAt": "2026-12-27T18:00:00.000Z",
     "collectedAt": "2026-12-28T01:05:30.701Z"
+  },
+  "hogs-haven-9bfba3a92258": {
+    "id": "hogs-haven-9bfba3a92258",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/465085/commanders-one-of-18-teams-still-alive-in-playoff-hunt-all-atwitter",
+    "title": "Commanders one of 18 teams still alive in playoff hunt – All aTwitter",
+    "excerpt": "All aTwitter – 28 December 2026\n\n We follow Twitter so you don’t have to\n\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders, the NFL, and sports in general, along with a smattering of other things. \n\n \n Open this post in the browser to view the embed.\n\n \n\n Tip: If a tweet isn’t fully visible on your screen, clicking on the date at the bottom of the tweet will open it up individually in either the X app or your browser.…",
+    "publishedAt": "2026-12-28T09:33:13.000Z",
+    "collectedAt": "2026-12-28T11:05:33.747Z"
+  },
+  "riggos-rag-343627eb76ed": {
+    "id": "riggos-rag-343627eb76ed",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/6-unsung-washington-commanders-heroes-minnesota-vikings-week-16",
+    "title": "6 unsung Commanders heroes who became impossible to ignore against Vikings",
+    "excerpt": "These unsung heroes became impossible to ignore during the Washington Commanders' upset win over the Minnesota Vikings.",
+    "publishedAt": "2026-12-28T11:00:02.000Z",
+    "collectedAt": "2026-12-28T11:05:34.368Z"
+  },
+  "athletic-commanders-960332903d88": {
+    "id": "athletic-commanders-960332903d88",
+    "sourceId": "athletic-commanders",
+    "sourceName": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
+    "category": "team",
+    "url": "https://www.nytimes.com/athletic/7892535/2026/12/28/commanders-playoff-path-nfc-east-scenarios",
+    "title": "How can the Washington Commanders win the NFC East? Here's what they need to happen",
+    "excerpt": "The unpredictable Commanders will have an eye on the Giants-Lions game Monday night.",
+    "publishedAt": "2026-12-28T11:00:48.000Z",
+    "collectedAt": "2026-12-28T11:05:35.867Z"
+  },
+  "hog-sty-068b8c3c8883": {
+    "id": "hog-sty-068b8c3c8883",
+    "sourceId": "hog-sty",
+    "sourceName": "The Hog Sty",
+    "sourceHomepage": "https://www.thehogsty.com/",
+    "category": "team",
+    "url": "https://www.thehogsty.com/2026/12/28/washingtons-options-with-jayden-daniels",
+    "title": "Washington’s options with Jayden Daniels",
+    "excerpt": "December 28, 2026\n\n by Steve Thomas\n\n I stirred up a bunch of trouble on The Hog Sty’s X account awhile ago by suggesting that, perhaps, quarterback Jayden Daniels hasn’t yet shown enough to merit either a full contract extension or Washington picking up his fifth year option.\n\n \n At this point, Jayden Daniels has not shown that he’s worth a contract extension, or even the team taking the 5th year option. Will be interesting to see if the team looks at its options at QB this offseason.\n\n —…",
+    "publishedAt": "2026-12-28T10:06:18.000Z",
+    "collectedAt": "2026-12-28T11:06:07.586Z"
   }
 }
