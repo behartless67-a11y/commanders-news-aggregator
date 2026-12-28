@@ -1,28 +1,4 @@
 {
-  "riggos-rag-73798f6bbb23": {
-    "id": "riggos-rag-73798f6bbb23",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/dan-quinn-palpable-relief-tells-story-washington-commanders-lifeline",
-    "title": "Dan Quinn’s palpable relief tells the story of his Commanders lifeline",
-    "excerpt": "There was no more relieved man than Dan Quinn after the Washington Commanders dug deep to beat the New York Giants on prime time.",
-    "publishedAt": "2026-11-13T18:30:00.000Z",
-    "collectedAt": "2026-11-13T19:47:30.755Z"
-  },
-  "athletic-commanders-ef064aa3a9f3": {
-    "id": "athletic-commanders-ef064aa3a9f3",
-    "sourceId": "athletic-commanders",
-    "sourceName": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7779475/2026/11/13/luke-mccaffrey-commanders-giants",
-    "title": "How Luke McCaffrey used an out-of-bounds rule to help the Commanders win",
-    "excerpt": "Commanders coach Dan Quinn praised McCaffrey for the heads-up play in the fourth quarter.",
-    "publishedAt": "2026-11-13T18:05:14.000Z",
-    "collectedAt": "2026-11-13T19:47:33.898Z"
-  },
   "commanders-youtube-9be71743d322": {
     "id": "commanders-youtube-9be71743d322",
     "sourceId": "commanders-youtube",
@@ -34,18 +10,6 @@
     "excerpt": "",
     "publishedAt": "2026-11-13T19:24:17.000Z",
     "collectedAt": "2026-11-13T19:47:34.963Z"
-  },
-  "cbs-nfl-ad406a903a09": {
-    "id": "cbs-nfl-ad406a903a09",
-    "sourceId": "cbs-nfl",
-    "sourceName": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/teams/WAS/washington-commanders/",
-    "category": "league",
-    "url": "https://www.cbssports.com/nfl/news/giants-players-blast-controversial-dpi-penalty-loss-to-commanders",
-    "title": "Giants players blast controversial DPI penalty in loss to Commanders: 'This league is funny, bro'",
-    "excerpt": "The late-game penalty led to a game-winning Commanders touchdown",
-    "publishedAt": "2026-11-13T17:25:30.000Z",
-    "collectedAt": "2026-11-13T19:47:43.736Z"
   },
   "yahoo-nfl-8a8f17c64c8c": {
     "id": "yahoo-nfl-8a8f17c64c8c",
@@ -16690,5 +16654,113 @@
     "excerpt": "Despite an embarrassing loss to a HORRIBLE Falcons team last week, this Commanders team didn’t drop its head and sulk, instead putting together one of their best defensive efforts this season and knocking off a very good Vikings team 17-10 on the road in primetime.\n They may not deserve it but, as of this story’s publication, Washington remains alive in the NFC East playoff race as the Giants take on the Lions Monday night in a MNF showdown.\n Anything can happen with two remaining games to play…",
     "publishedAt": "2026-12-28T16:30:00.000Z",
     "collectedAt": "2026-12-28T17:06:01.704Z"
+  },
+  "hogs-haven-242b72c19461": {
+    "id": "hogs-haven-242b72c19461",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-news/465211/commanders-roster-moves-washington-jauan-jennings-practice-squad-49ers-brandon-aiyuk",
+    "title": "Commanders roster moves: Washington to sign former 49ers receiver to practice squad",
+    "excerpt": "The Commanders have signed (another) former 49ers receiver to their practice squad. Washington will add veteran Jauan Jennings to bolster a depleted position group over the season’s last two regular-season contests .\n\n ESPN’s Adam Schefter was first to report this news on Monday afternoon. \n\n Jennings was on the open market after being released by Minnesota a few weeks back. \n\n \n Former 49ers and Vikings WR Jauan Jennings is signing with the Commanders practice squad. Jennings will rejoin…",
+    "publishedAt": "2026-12-28T18:01:12.000Z",
+    "collectedAt": "2026-12-28T19:02:57.021Z"
+  },
+  "hogs-haven-dea03dae4fcd": {
+    "id": "hogs-haven-dea03dae4fcd",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-news/464984/amik-robertson-made-3-of-the-8-third-down-stops-vs-vikings-daniel-ekuale-sonny-styles-tress-way-croskey-merritt-daronte-jones-david-blough",
+    "title": "Commanders: Amik Robertson made 3 of the 8 third-down stops vs Vikings",
+    "excerpt": "MINNEAPOLIS, MN.- DECEMBER 2026: Washington Commanders safety Nick Cross (25) breaks up a pass intended for Minnesota Vikings wide receiver Jordan Addison (3) as Commanders cornerback Amik Robertson (2) defends in the fourth quarter at U.S. Bank Stadium in Minneapolis, Minn., on Saturday, December 26, 2026. (Photo by Carlos Gonzalez/The Minnesota Star Tribune via Getty Images) | Star Tribune via Getty Images \n \n The Daily Slop – 28 December 2026\n\n Editor’s note: Each day, Hogs Haven compiles a…",
+    "publishedAt": "2026-12-28T14:00:00.000Z",
+    "collectedAt": "2026-12-28T19:02:57.021Z"
+  },
+  "hogs-haven-531c31b3b443": {
+    "id": "hogs-haven-531c31b3b443",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-odds/464463/commanders-vs-jaguars-odds-week-17-opening-lines-point-spread-total",
+    "title": "Commanders vs. Jaguars odds: Opening lines for Week 17 matchup",
+    "excerpt": "LANDOVER, MD - September 11: Washington Commanders tight end Logan Thomas (82) is run out of bounds by Jacksonville Jaguars cornerback Tyson Campbell (32) during the NFL game between the Jacksonville Jaguars and the Washington Commanders on September 11, 2022 at Fed Ex Field in Landover, MD. (Photo by Mark Goldman/Icon Sportswire via Getty Images) | Icon Sportswire via Getty Images \n \n The Washington Commanders are 7-7-1 after pulling off the upset against the Vikings with a little help at the…",
+    "publishedAt": "2026-12-28T13:00:00.000Z",
+    "collectedAt": "2026-12-28T19:02:57.021Z"
+  },
+  "riggos-rag-83c00d6aae83": {
+    "id": "riggos-rag-83c00d6aae83",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-jauan-jennings-signing-desperation",
+    "title": "Commanders' Jauan Jennings signing has an unmistakable air of desperation",
+    "excerpt": "The Washington Commanders' decision to sign wide receiver Jauan Jennings to their practice squad has an unmistakable air of desperation.",
+    "publishedAt": "2026-12-28T18:32:35.000Z",
+    "collectedAt": "2026-12-28T19:02:57.547Z"
+  },
+  "riggos-rag-53ad6a2a7283": {
+    "id": "riggos-rag-53ad6a2a7283",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/chad-johnson-pinpointed-genius-daronte-jones-washington-commanders-masterclass",
+    "title": "Chad Johnson pinpointed the genius behind Daronte Jones' Commanders masterclass",
+    "excerpt": "Chad Ochocinco Johnson pinpointed the genius behind Washington Commanders defensive coordinator Daronte Jones' masterclass against the Minnesota Vikings.",
+    "publishedAt": "2026-12-28T17:00:00.000Z",
+    "collectedAt": "2026-12-28T19:02:57.547Z"
+  },
+  "clutchpoints-753cdd9fd9ea": {
+    "id": "clutchpoints-753cdd9fd9ea",
+    "sourceId": "clutchpoints",
+    "sourceName": "ClutchPoints",
+    "sourceHomepage": "https://clutchpoints.com/nfl/washington-commanders",
+    "category": "team",
+    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-its-a-49ers-reunion-in-washington-for-jauan-jennings",
+    "title": "It’s a 49ers reunion in Washington for Commanders’ Jauan Jennings, Brandon Aiyuk, GM Adam Peters",
+    "excerpt": "The Washington Commanders are giving former San Francisco 49ers wide receiver Jauan Jennings a chance to reunite with Brandon Aiyuk and general manager Adam Peters after signing to the practice squad.\n\n According to ESPN’s Adam Schefter, Jennings is joining Washington after previously spending time with the 49ers and Minnesota Vikings. The move reunites him with former San Francisco teammate Brandon Aiyuk and Commanders general manager Adam Peters, who previously worked in the 49ers’ front…",
+    "publishedAt": "2026-12-28T17:56:47.000Z",
+    "collectedAt": "2026-12-28T19:02:58.253Z"
+  },
+  "commanders-youtube-4720fab98aef": {
+    "id": "commanders-youtube-4720fab98aef",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/shorts/_7hImArFT_I",
+    "title": "BILL (louder than everyone else)",
+    "excerpt": "",
+    "publishedAt": "2026-12-28T17:33:48.000Z",
+    "collectedAt": "2026-12-28T19:03:01.037Z"
+  },
+  "commanders-youtube-ca33ff69e008": {
+    "id": "commanders-youtube-ca33ff69e008",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=nmaeTMoAjcU",
+    "title": "Jacory 'Bill' Croskey-Merritt's Best Plays From 1 TD, 142-Yard Game vs. Vikings | NFL Week 16",
+    "excerpt": "",
+    "publishedAt": "2026-12-28T17:00:03.000Z",
+    "collectedAt": "2026-12-28T19:03:01.037Z"
+  },
+  "pft-49fb8dda3263": {
+    "id": "pft-49fb8dda3263",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-agrees-to-sign-with-commanders-practice-squad",
+    "title": "Jauan Jennings agrees to sign with Commanders practice squad",
+    "excerpt": "The Commanders are adding another veteran receiver as they look to continue a postseason push. \n Jauan Jennings is signing with Washington's practice squad, ESPN's Adam Schefter reports. \n Jennings was released by the Vikings on Nov. 30. He appeared in eight games with four starts for Minnesota this season, catching just 10 passes for 84 yards.\n Jennings has ties to Commanders G.M. Adam Peters, who was formerly in the 49ers front office. Jennings was a San Francisco seventh-round pick in 2020…",
+    "publishedAt": "2026-12-28T17:52:48.000Z",
+    "collectedAt": "2026-12-28T19:03:02.731Z"
   }
 }
