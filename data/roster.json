@@ -165,31 +165,6 @@
     }
   },
   {
-    "slug": "nick-degennaro",
-    "name": "Nick DeGennaro",
-    "jersey": "88",
-    "position": "WR",
-    "espnId": "4692796",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4692796.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "0"
-        },
-        {
-          "label": "YDS",
-          "value": "0"
-        },
-        {
-          "label": "TD",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "stefon-diggs",
     "name": "Stefon Diggs",
     "jersey": "3",
@@ -697,31 +672,6 @@
         {
           "label": "INT",
           "value": "4"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "daniel-ekuale",
-    "name": "Daniel Ekuale",
-    "jersey": "93",
-    "position": "DT",
-    "espnId": "3052059",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3052059.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "TCKL",
-          "value": "2"
-        },
-        {
-          "label": "SACK",
-          "value": "0"
-        },
-        {
-          "label": "INT",
-          "value": "0"
         }
       ]
     }
@@ -1571,6 +1521,56 @@
     "stats": null
   },
   {
+    "slug": "nick-degennaro",
+    "name": "Nick DeGennaro",
+    "jersey": "88",
+    "position": "WR",
+    "espnId": "4692796",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4692796.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "0"
+        },
+        {
+          "label": "YDS",
+          "value": "0"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "daniel-ekuale",
+    "name": "Daniel Ekuale",
+    "jersey": "93",
+    "position": "DT",
+    "espnId": "3052059",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3052059.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "TCKL",
+          "value": "2"
+        },
+        {
+          "label": "SACK",
+          "value": "0"
+        },
+        {
+          "label": "INT",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
     "slug": "julian-good-jones",
     "name": "Julian Good-Jones",
     "jersey": "61",
@@ -1612,6 +1612,15 @@
         }
       ]
     }
+  },
+  {
+    "slug": "jauan-jennings",
+    "name": "Jauan Jennings",
+    "jersey": "",
+    "position": "WR",
+    "espnId": "3886598",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3886598.png",
+    "stats": null
   },
   {
     "slug": "kyle-kennard",
