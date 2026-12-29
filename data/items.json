@@ -1,28 +1,4 @@
 {
-  "riggos-rag-980453d1f780": {
-    "id": "riggos-rag-980453d1f780",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/6-unsung-washington-commanders-heroes-became-impossible-ignore-against-giants",
-    "title": "6 unsung Commanders heroes who became impossible to ignore against Giants",
-    "excerpt": "Which unsung heroes played overlooked yet significant roles in the Washington Commanders' prime-time win over the New York Giants?",
-    "publishedAt": "2026-11-14T11:00:01.000Z",
-    "collectedAt": "2026-11-14T11:29:06.029Z"
-  },
-  "athletic-commanders-458de109358b": {
-    "id": "athletic-commanders-458de109358b",
-    "sourceId": "athletic-commanders",
-    "sourceName": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/nfl/team/commanders/",
-    "category": "team",
-    "url": "https://www.nytimes.com/athletic/7779011/2026/11/14/jayden-daniels-commanders-giants-comeback",
-    "title": "The biggest thing Jayden Daniels is doing this fall has nothing to do with results",
-    "excerpt": "What Jayden Daniels needs most is to just play football, week after week after week. It's finally happening.",
-    "publishedAt": "2026-11-14T11:00:21.000Z",
-    "collectedAt": "2026-11-14T11:29:08.030Z"
-  },
   "hogs-haven-cd6eb4571a65": {
     "id": "hogs-haven-cd6eb4571a65",
     "sourceId": "hogs-haven",
@@ -57,18 +33,6 @@
     "title": "Sonny Styles’ Luke Kuechly moment shows what Commanders really have",
     "excerpt": "Washington Commanders linebacker Sonny Styles is already flashing the qualities of modern-day greats during his sensational rookie campaign.",
     "publishedAt": "2026-11-14T14:00:06.000Z",
-    "collectedAt": "2026-11-14T17:05:32.682Z"
-  },
-  "riggos-rag-dbde76535174": {
-    "id": "riggos-rag-dbde76535174",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/jayden-daniels-giants-comeback-shows-washington-commanders-need-him-rediscover",
-    "title": "Jayden Daniels’ Giants comeback shows what Commanders need him to rediscover",
-    "excerpt": "Quarterback Jayden Daniels' comeback against the New York Giants showed what the Washington Commanders needed him to rediscover.",
-    "publishedAt": "2026-11-14T12:30:00.000Z",
     "collectedAt": "2026-11-14T17:05:32.682Z"
   },
   "commanders-youtube-282552815430": {
@@ -16822,5 +16786,17 @@
     "excerpt": "The Commanders did their part to stay in the NFC East race with a Week 16 victory over the Minnesota Vikings. \n That was way back on Saturday, when Washington emerged with a 17-10 win during this run of five-day run of NFL football. \n The Giants and Detroit Lions closed out this sequence on Monday night with as meaningful a game to the Commanders that they’re not actually playing. \n A Lions win and the Commanders would be one game back with two to play and a tiebreaker in hand. A Giants win…",
     "publishedAt": "2026-12-29T04:22:31.000Z",
     "collectedAt": "2026-12-29T09:05:44.535Z"
+  },
+  "riggos-rag-cf235494eff9": {
+    "id": "riggos-rag-cf235494eff9",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-news-roundup-jauan-jennings-gamble-playoff-dreams",
+    "title": "Commanders news roundup: Jauan Jennings gamble, playoff dreams, and more",
+    "excerpt": "The Jauan Jennings gamble and playoff dreams reignited feature in our latest Washington Commanders news roundup as preparations for Week 17 begin.",
+    "publishedAt": "2026-12-29T11:00:00.000Z",
+    "collectedAt": "2026-12-29T12:35:10.548Z"
   }
 }
