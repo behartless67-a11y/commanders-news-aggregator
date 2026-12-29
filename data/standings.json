@@ -1,13 +1,13 @@
 {
   "season": "2026",
-  "fetchedAt": "2026-12-29T02:59:05.417Z",
+  "fetchedAt": "2026-12-29T09:06:09.522Z",
   "teams": [
     {
       "abbr": "NYG",
       "name": "New York Giants",
-      "overall": "8-5-1",
-      "streak": "W1",
-      "winPercent": 0.60714287
+      "overall": "8-6-1",
+      "streak": "L1",
+      "winPercent": 0.56666666
     },
     {
       "abbr": "WAS",
