@@ -1598,31 +1598,6 @@
     "stats": null
   },
   {
-    "slug": "malik-heath",
-    "name": "Malik Heath",
-    "jersey": "84",
-    "position": "WR",
-    "espnId": "4689334",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4689334.png",
-    "stats": {
-      "season": 2025,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "6"
-        },
-        {
-          "label": "YDS",
-          "value": "86"
-        },
-        {
-          "label": "TD",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "jauan-jennings",
     "name": "Jauan Jennings",
     "jersey": "",
