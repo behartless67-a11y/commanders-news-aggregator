@@ -14,13 +14,6 @@
     "notes": null
   },
   {
-    "name": "Athan Kaliakmanis",
-    "position": "QB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
-  },
-  {
     "name": "Austin Keys",
     "position": "LB",
     "status": "Questionable",
@@ -30,7 +23,7 @@
   {
     "name": "Brandon Aiyuk",
     "position": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Lower Body",
     "notes": null
   },
@@ -44,7 +37,7 @@
   {
     "name": "Charles Omenihu",
     "position": "DE",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Calf",
     "notes": null
   },
@@ -75,13 +68,6 @@
     "status": "IR",
     "bodyPart": "Knee",
     "notes": "Sprain"
-  },
-  {
-    "name": "Esa Pole",
-    "position": "OT",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
-    "notes": null
   },
   {
     "name": "Javon Kinlaw",
@@ -156,15 +142,8 @@
   {
     "name": "Quan Martin",
     "position": "DB",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Groin",
-    "notes": null
-  },
-  {
-    "name": "Robert Henry Jr.",
-    "position": "RB",
-    "status": "Out",
-    "bodyPart": "Coach's Decision",
     "notes": null
   },
   {
@@ -198,7 +177,7 @@
   {
     "name": "Treylon Burks",
     "position": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "bodyPart": "Quadriceps",
     "notes": null
   }
