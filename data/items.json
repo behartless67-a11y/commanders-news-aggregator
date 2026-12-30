@@ -17194,5 +17194,41 @@
     "excerpt": "",
     "publishedAt": "2026-12-30T18:17:07.000Z",
     "collectedAt": "2026-12-30T21:05:34.553Z"
+  },
+  "hogs-haven-073678be39ac": {
+    "id": "hogs-haven-073678be39ac",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-injuries/465765/commanders-vs-jaguars-wednesday-injury-report-key-lineman-returns",
+    "title": "Commanders vs. Jaguars Wednesday injury report: Key lineman returns",
+    "excerpt": "The Commanders defensive line has absorbed some significant blows this season, but Wednesday’s practice brought some good news. \n\n Veteran interior defensive lineman Charles Omenihu returned to on-field prep for the first time since suffering a calf injury in practice that caused him to miss the last three games. It was in a limited capacity, per the team’s participation report. \n\n There’s still no guarantee that he’ll be able to play on Saturday against the host Jacksonville Jaguars, but…",
+    "publishedAt": "2026-12-30T21:06:42.000Z",
+    "collectedAt": "2026-12-30T22:06:11.859Z"
+  },
+  "keim-report-2061a6067b1e": {
+    "id": "keim-report-2061a6067b1e",
+    "sourceId": "keim-report",
+    "sourceName": "John Keim Report",
+    "sourceHomepage": "https://bleav.com/shows/john-keim-report/",
+    "category": "team",
+    "url": "https://bleav.com/shows/john-keim-report/episodes/with-logan-paulsen-digging-into-the-run-game-and-play-calling-can-you-tell-when-the-end-is-near",
+    "title": "With Logan Paulsen... Digging into the run game and play calling; can you tell when the end is near?",
+    "excerpt": "John spoke with former Washington tight end Logan Paulsen after the win against the Vikings. They talked about the run game, playoff chances, when to know if a coach or coordinators could be fired, and more! Hosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com\nfor information about our collection and use of personal data for\nadvertising.",
+    "publishedAt": "2026-12-30T21:55:00.000Z",
+    "collectedAt": "2026-12-30T22:06:20.546Z"
+  },
+  "yahoo-nfl-fb10ea5daada": {
+    "id": "yahoo-nfl-fb10ea5daada",
+    "sourceId": "yahoo-nfl",
+    "sourceName": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/teams/washington/",
+    "category": "league",
+    "url": "https://sports.yahoo.com/nfl/articles/commanders-vs-jaguars-wednesday-injury-210642496.html",
+    "title": "Commanders vs. Jaguars Wednesday injury report: Veteran DL returns after long layoff",
+    "excerpt": "The Commanders defensive line has absorbed some significant blows this season, but Wednesday’s practice brought some good news. \n Veteran interior defensive lineman Charles Omenihu returned to on-field prep for the first time since suffering a calf injury in practice that caused him to miss the last three games. It was in a limited capacity, per the team’s participation report. \n There’s still no guarantee that he’ll be able to play on Saturday against the host Jacksonville Jaguars, but there’s…",
+    "publishedAt": "2026-12-30T21:06:42.000Z",
+    "collectedAt": "2026-12-30T22:06:22.768Z"
   }
 }
