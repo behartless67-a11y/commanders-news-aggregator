@@ -32,6 +32,8 @@ export const BEN_PICKS = {
   '2026-12-20-ATL': { commanders: 30, opponent: 17 },
   // "By Request" (data/originals/by-request.json), Dec 26: "we'll win 17-14 in a stupid boring game just enough to make us care even longer."
   '2026-12-26-MIN': { commanders: 17, opponent: 14 },
+  // "21-20 Us. What Day Is It?" (data/originals/what-day-is-it.json), Dec 30: "lets do 21-20 because thats just what we do."
+  '2027-01-02-JAX': { commanders: 21, opponent: 20 },
 };
 
 /**

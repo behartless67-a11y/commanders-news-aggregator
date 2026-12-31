@@ -293,6 +293,13 @@
     "alt": "The headline \"We Could All Have Been Ax Murderers: A Holiday Thank-You\" over a photo, with The Burgundy Wire logo.",
     "clean": "share/clean-original-we-could-all-have-been-ax-murderers.jpg"
   },
+  "original-what-day-is-it": {
+    "file": "share/original-what-day-is-it.jpg",
+    "w": 1200,
+    "h": 630,
+    "alt": "The headline \"21-20 Us. What Day Is It?\" over a photo, with The Burgundy Wire logo.",
+    "clean": "share/clean-original-what-day-is-it.jpg"
+  },
   "original-wire-taps-is-open": {
     "file": "share/original-wire-taps-is-open.jpg",
     "w": 1200,
