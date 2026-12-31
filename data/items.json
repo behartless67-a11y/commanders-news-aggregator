@@ -1,16 +1,4 @@
 {
-  "hogs-haven-dd906ae8a9c6": {
-    "id": "hogs-haven-dd906ae8a9c6",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-discussion/455600/washington-commanders-nfc-east-cowboys-standings-nfl-week-10",
-    "title": "Where Washington Commanders stand in NFC East after Cowboys loss",
-    "excerpt": "The Commanders vaulted themselves back to relevance with Thursday night’s victory over the Giants. \n\n After spending the season’s first half mired in irrelevance, save a few embarrassing moments, this spot feels like a ray of sunshine. \n\n Let’s go ahead and enjoy this for a second. Like, take a deep freaking breath. \n\n The Commanders will try to hold it as long as they can. \n\n Despite having a dormant NFL Sunday, the Commanders were paying attention to Sunday afternoon’s clash between the…",
-    "publishedAt": "2026-11-16T00:47:07.000Z",
-    "collectedAt": "2026-11-16T03:05:27.559Z"
-  },
   "hogs-haven-50be8c8d2144": {
     "id": "hogs-haven-50be8c8d2144",
     "sourceId": "hogs-haven",
@@ -17230,5 +17218,53 @@
     "excerpt": "The Commanders defensive line has absorbed some significant blows this season, but Wednesday’s practice brought some good news. \n Veteran interior defensive lineman Charles Omenihu returned to on-field prep for the first time since suffering a calf injury in practice that caused him to miss the last three games. It was in a limited capacity, per the team’s participation report. \n There’s still no guarantee that he’ll be able to play on Saturday against the host Jacksonville Jaguars, but there’s…",
     "publishedAt": "2026-12-30T21:06:42.000Z",
     "collectedAt": "2026-12-30T22:06:22.768Z"
+  },
+  "hogs-haven-18a5db3c83c7": {
+    "id": "hogs-haven-18a5db3c83c7",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/465761/commanders-preview-jaguars-jayden-daniels-trevor-lawrence",
+    "title": "Commanders Q+A: Must Jayden Daniels become Superman to beat Jaguars?",
+    "excerpt": "The Commanders are in a tough spot of their own making. Winning the NFC East is out of their control whether they finish this season strong or not, after a series of losing blunders that put winnable games in the loss column. \n\n So here they sit, a game behind the New York Giants with two to play and a tiebreaker in hand. The Commanders stand zero chance, if they don’t keep winning. That effort starts on Saturday against the host Jacksonville Jaguars, but scoreboard watching is an essential…",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "collectedAt": "2026-12-31T03:05:34.364Z"
+  },
+  "hogs-haven-fb23272f1251": {
+    "id": "hogs-haven-fb23272f1251",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-analysis/465773/commanders-defense-daronte-jones-trevor-lawrence-blitz-stats-analytics-jacksonville-jaguars",
+    "title": "Why Commanders defense could be kryptonite for Jaguars’ Trevor Lawrence",
+    "excerpt": "Trevor Lawrence has been on one this season. The veteran Jaguars quarterback is on pace to set career bests in passer rating (94.5) and yards per attempt (7.7 ypa) and has his best passing EPA plus-32.4 since his second NFL season in 2022. \n\n He’s pushing the ball down the field on 42.7% of his attempts, per NFL Next Gen Stats – the highest rate with a real spike in intermediate throws – which is the highest rate among qualified passers. He’s also averaging 9.8 yards per attempt on playaction…",
+    "publishedAt": "2026-12-30T22:30:00.000Z",
+    "collectedAt": "2026-12-31T03:05:34.364Z"
+  },
+  "beltway-football-4df15d078fee": {
+    "id": "beltway-football-4df15d078fee",
+    "sourceId": "beltway-football",
+    "sourceName": "Beltway Football",
+    "sourceHomepage": "https://art19.com/shows/beltway-football",
+    "category": "team",
+    "url": "https://art19.com/shows/beltway-football/episodes/62ada1b1-7400-4fec-8ffe-fa3ce0edbf6b",
+    "title": "Week 17 Preview: Commanders Look to Break Jaguars' Defense on the Road",
+    "excerpt": "JP Finlay and Mitch Tischler join you to discuss the Washington Commanders Week 17 matchup on the road against the Jacksonville Jaguars, including how solid ground game play could contribute to a win and what the O-line's strategy should be against the run defense.\n See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+    "publishedAt": "2026-12-30T22:30:00.000Z",
+    "collectedAt": "2026-12-31T03:05:38.027Z"
+  },
+  "commanders-youtube-8f625201c6b8": {
+    "id": "commanders-youtube-8f625201c6b8",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=jmK-pC9DFhE",
+    "title": "🤑 HUNDRED Dollar Bill Makes Money Moves & The Offense Has Motion! | Film Breakdown Show | Commanders",
+    "excerpt": "",
+    "publishedAt": "2026-12-31T02:00:24.000Z",
+    "collectedAt": "2026-12-31T03:05:42.071Z"
   }
 }
