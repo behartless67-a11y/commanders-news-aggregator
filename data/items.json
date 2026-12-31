@@ -1,28 +1,4 @@
 {
-  "riggos-rag-db7d2b026ebf": {
-    "id": "riggos-rag-db7d2b026ebf",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/8-washington-commanders-making-compelling-case-new-contracts",
-    "title": "8 Commanders players quietly making a compelling case for new contracts",
-    "excerpt": "These Washington Commanders players are quietly making a compelling case for new contracts with eight games of the season remaining.",
-    "publishedAt": "2026-11-16T11:03:44.000Z",
-    "collectedAt": "2026-11-16T11:05:43.884Z"
-  },
-  "riggos-rag-f62c05940fea": {
-    "id": "riggos-rag-f62c05940fea",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/20-best-washington-commanders-players-who-never-made-a-pro-bowl-01m7bb5z6zvk",
-    "title": "20 best Washington Commanders players who never made a Pro Bowl",
-    "excerpt": "Ranking the 20 best Washington Commanders players in franchise history who never earned Pro Bowl honors throughout their careers.",
-    "publishedAt": "2026-11-16T10:00:00.000Z",
-    "collectedAt": "2026-11-16T11:05:43.884Z"
-  },
   "hogs-haven-8cf54850ea79": {
     "id": "hogs-haven-8cf54850ea79",
     "sourceId": "hogs-haven",
@@ -33,18 +9,6 @@
     "title": "Washington Commanders News: Antonio Williams should be primary option",
     "excerpt": "The Daily Slop\n\n Editor’s note: Each day, Hogs Haven compiles a collection of articles, podcasts & tweets from around the web to keep you in touch with the Commanders, the NFC East, the NFL and sports in general, with a sprinkling of other stuff. Enjoy! \n\n Commanders links \n\n Articles\n\n Mark Bullock (paywall) \n\n David Blough shows development vs Giants \n\n Commanders offensive coordinator David Blough has had plenty of ups and downs so far this season. That should be expected with a first year…",
     "publishedAt": "2026-11-16T14:45:27.000Z",
-    "collectedAt": "2026-11-16T17:05:34.253Z"
-  },
-  "hogs-haven-31f531b480c2": {
-    "id": "hogs-haven-31f531b480c2",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-analysis/455507/odafe-oweh-nfl-free-agency-bust-washington-commanders-analysis",
-    "title": "Washington Commanders free agency: Has Odafe Oweh been a bust?",
-    "excerpt": "When Commanders general manager Adam Peters signed edge rusher Odafe Oweh to a four-year, $96 million deal in free agency this offseason, fans and analysts alike were excited about his potential in Washington’s new attacking defense. \n\n Although Oweh had only one season with double-digit sacks (10 in 2024) and went without a sack in the first five games of 2025, a midseason trade to the Chargers saw him finish the last 12 games with 7.5 sacks, a pace that would have put Oweh on track for double…",
-    "publishedAt": "2026-11-16T11:00:00.000Z",
     "collectedAt": "2026-11-16T17:05:34.253Z"
   },
   "riggos-rag-7a58f7f10e39": {
@@ -17290,5 +17254,17 @@
     "excerpt": "The Pro Bowl rosters were announced on Wednesday evening, for some reason premiering on a show broadcast on the ESPN networks, for an all-star game with no actual game .\n The initial rosters were released and there was not a single Washington Commanders player on the list. The NFC was stacked to be sure, and there were few places where a legit argument could be made for a Burgundy and Gold player over someone selected.\n Right guard Sam Cosmi is that guy. \n He has been top-tier all season, with…",
     "publishedAt": "2026-12-31T03:22:49.000Z",
     "collectedAt": "2026-12-31T06:24:31.992Z"
+  },
+  "hogs-haven-8867397fe6e9": {
+    "id": "hogs-haven-8867397fe6e9",
+    "sourceId": "hogs-haven",
+    "sourceName": "Hogs Haven",
+    "sourceHomepage": "https://www.hogshaven.com/",
+    "category": "team",
+    "url": "https://www.hogshaven.com/washington-commanders-discussion/465786/aq-shipley-ranks-commanders-ol-4th-best-in-week-16-all-atwitter",
+    "title": "AQ Shipley ranks Commanders OL 4th-best in Week 16 – All aTwitter",
+    "excerpt": "MINNEAPOLIS, MINNESOTA - DECEMBER 26: Jayden Daniels #5 of the Washington Commanders looks to pass the ball against the Minnesota Vikings in the third quarter of the game at U.S. Bank Stadium on December 26, 2026 in Minneapolis, Minnesota. (Photo by Stephen Maturen/Getty Images) | Getty Images \n \n All aTwitter – 31 December 2026\n\n We follow Twitter so you don’t have to\n\n The goal of All aTwitter is to give readers a detailed or quirky look, through the unique lens of Twitter, at the Commanders,…",
+    "publishedAt": "2026-12-31T05:00:00.000Z",
+    "collectedAt": "2026-12-31T11:05:43.691Z"
   }
 }
