@@ -128,14 +128,14 @@
   {
     "name": "Percy Butler",
     "position": "DB",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Hamstring",
     "notes": null
   },
   {
     "name": "Quan Martin",
     "position": "DB",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Groin",
     "notes": null
   },
@@ -170,7 +170,7 @@
   {
     "name": "Treylon Burks",
     "position": "WR",
-    "status": "Questionable",
+    "status": "Out",
     "bodyPart": "Quadriceps",
     "notes": null
   }
