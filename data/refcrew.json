@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T01:25:30.131Z",
+  "fetchedAt": "2027-01-01T07:06:22.049Z",
   "season": 2026,
   "assignment": {
     "season": 2026,
@@ -9223,6 +9223,24 @@
         "flags": 5,
         "yards": 29,
         "points": 3.07
+      }
+    },
+    "401873156": {
+      "season": 2026,
+      "week": 17,
+      "date": "2027-01-01T01:15Z",
+      "referee": "Bill Vinovich",
+      "home": {
+        "abbr": "CIN",
+        "flags": 2,
+        "yards": 10,
+        "points": 0.53
+      },
+      "away": {
+        "abbr": "BAL",
+        "flags": 5,
+        "yards": 62,
+        "points": 3.69
       }
     }
   }
