@@ -14,20 +14,6 @@
     "publishedAt": "2026-12-22T23:14:00.000Z",
     "collectedAt": "2026-12-23T00:30:16.668Z"
   },
-  "social-659721c76e2a": {
-    "id": "social-659721c76e2a",
-    "url": "https://x.com/Commanders/status/2135501395445121122",
-    "text": "Tuesday injury report #WASvsMIN | #RaiseHail",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "",
-    "sourceKey": "@Commanders",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/832/300/377/648/335/original/dcc7159436f1f205.jpg"
-    ],
-    "publishedAt": "2026-12-22T22:23:03.000Z",
-    "collectedAt": "2026-12-23T00:30:16.668Z"
-  },
   "social-f11dff45c6a8": {
     "id": "social-f11dff45c6a8",
     "url": "https://x.com/john_keim/status/2135519381090164907",
@@ -50,20 +36,6 @@
     "sourceKey": "@BenStandig",
     "images": [],
     "publishedAt": "2026-12-22T23:23:06.000Z",
-    "collectedAt": "2026-12-23T00:30:21.270Z"
-  },
-  "social-92f51731f736": {
-    "id": "social-92f51731f736",
-    "url": "https://x.com/BenStandig/status/2135504498898411888",
-    "text": "Injury report. These are estimations since the team only participated in a walkthrough.",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [
-      "https://files.mastodon.social/cache/media_attachments/files/117/832/354/920/013/243/original/e220f224f1a294f6.jpg"
-    ],
-    "publishedAt": "2026-12-22T22:35:22.000Z",
     "collectedAt": "2026-12-23T00:30:21.270Z"
   },
   "social-f53162caabd6": {
