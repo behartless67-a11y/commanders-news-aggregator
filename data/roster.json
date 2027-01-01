@@ -274,6 +274,31 @@
     }
   },
   {
+    "slug": "jauan-jennings",
+    "name": "Jauan Jennings",
+    "jersey": "89",
+    "position": "WR",
+    "espnId": "3886598",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3886598.png",
+    "stats": {
+      "season": 2026,
+      "fields": [
+        {
+          "label": "REC",
+          "value": "10"
+        },
+        {
+          "label": "YDS",
+          "value": "84"
+        },
+        {
+          "label": "TD",
+          "value": "0"
+        }
+      ]
+    }
+  },
+  {
     "slug": "athan-kaliakmanis",
     "name": "Athan Kaliakmanis",
     "jersey": "16",
@@ -1127,6 +1152,15 @@
     }
   },
   {
+    "slug": "jerry-tillery",
+    "name": "Jerry Tillery",
+    "jersey": "79",
+    "position": "DT",
+    "espnId": "3863182",
+    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3863182.png",
+    "stats": null
+  },
+  {
     "slug": "shy-tuttle",
     "name": "Shy Tuttle",
     "jersey": "96",
@@ -1598,31 +1632,6 @@
     "stats": null
   },
   {
-    "slug": "jauan-jennings",
-    "name": "Jauan Jennings",
-    "jersey": "",
-    "position": "WR",
-    "espnId": "3886598",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3886598.png",
-    "stats": {
-      "season": 2026,
-      "fields": [
-        {
-          "label": "REC",
-          "value": "10"
-        },
-        {
-          "label": "YDS",
-          "value": "84"
-        },
-        {
-          "label": "TD",
-          "value": "0"
-        }
-      ]
-    }
-  },
-  {
     "slug": "kyle-kennard",
     "name": "Kyle Kennard",
     "jersey": "",
@@ -1748,14 +1757,5 @@
         }
       ]
     }
-  },
-  {
-    "slug": "jerry-tillery",
-    "name": "Jerry Tillery",
-    "jersey": "",
-    "position": "DT",
-    "espnId": "3863182",
-    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3863182.png",
-    "stats": null
   }
 ]

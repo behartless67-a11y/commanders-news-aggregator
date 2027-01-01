@@ -28,18 +28,6 @@
     "publishedAt": "2026-12-22T22:23:03.000Z",
     "collectedAt": "2026-12-23T00:30:16.668Z"
   },
-  "social-d8c463a0fb05": {
-    "id": "social-d8c463a0fb05",
-    "url": "https://x.com/Commanders/status/2135496080246607976",
-    "text": "LIVE: QB Jayden Daniels speaks to the media egr",
-    "handle": "Commanders",
-    "author": "Washington Commanders",
-    "label": "Official",
-    "sourceKey": "@Commanders",
-    "images": [],
-    "publishedAt": "2026-12-22T22:01:55.000Z",
-    "collectedAt": "2026-12-23T00:30:16.668Z"
-  },
   "social-f11dff45c6a8": {
     "id": "social-f11dff45c6a8",
     "url": "https://x.com/john_keim/status/2135519381090164907",
@@ -50,18 +38,6 @@
     "sourceKey": "@john_keim",
     "images": [],
     "publishedAt": "2026-12-22T23:34:31.000Z",
-    "collectedAt": "2026-12-23T00:30:19.899Z"
-  },
-  "social-a12dc8eaf28d": {
-    "id": "social-a12dc8eaf28d",
-    "url": "https://x.com/john_keim/status/2135496793077235797",
-    "text": "Jayden Daniels on the inconsistency of the O: \"It's year 1 of a system. There might be growing pains, but no excuse for how I've been playing this year. I hold myself to a higher standard.\"",
-    "handle": "john_keim",
-    "author": "John Keim",
-    "label": "ESPN",
-    "sourceKey": "@john_keim",
-    "images": [],
-    "publishedAt": "2026-12-22T22:04:45.000Z",
     "collectedAt": "2026-12-23T00:30:19.899Z"
   },
   "social-6d3dd6046039": {
@@ -88,18 +64,6 @@
       "https://files.mastodon.social/cache/media_attachments/files/117/832/354/920/013/243/original/e220f224f1a294f6.jpg"
     ],
     "publishedAt": "2026-12-22T22:35:22.000Z",
-    "collectedAt": "2026-12-23T00:30:21.270Z"
-  },
-  "social-0173a632362d": {
-    "id": "social-0173a632362d",
-    "url": "https://x.com/BenStandig/status/2135495634480234751",
-    "text": "The 2027 Commanders opponents. Some TBD shown based on Washington's current 2nd place status: Home (8 games) Dallas Cowboys New York Giants Philadelphia Eagles New Orleans Saints Tampa Bay Buccaneers New England Patriots New York Jets NFC West (TBD - Seahawks) Away (9 games) Dallas Cowboys New York Giants Philadelphia Eagles Atlanta Falcons Carolina Panthers Buffalo Bills Miami Dolphins NFC North (TBD - Lions) AFC West (TBD - Chiefs)",
-    "handle": "BenStandig",
-    "author": "Ben Standig",
-    "label": "Last Man Standig",
-    "sourceKey": "@BenStandig",
-    "images": [],
-    "publishedAt": "2026-12-22T22:00:09.000Z",
     "collectedAt": "2026-12-23T00:30:21.270Z"
   },
   "social-f53162caabd6": {
@@ -4652,7 +4616,7 @@
     "text": "Commanders CB Mike Sainristil is the Week 17 NFLPA Community MVP for gifting 88 winter coats to at-risk teens at Youth For Tomorrow and serving a holiday meal to 70 women at Interfaith Works women’s shelter. In recognition of this honor, the NFL Players Association will donate $10,000 to Youth For Tomorrow. Support the cause here: -nflpa-week-17-youth-for-tomorrow",
     "handle": "AdamSchefter",
     "author": "Adam Schefter",
-    "label": "ESPN",
+    "label": "",
     "sourceKey": "@Commanders",
     "images": [],
     "publishedAt": "2027-01-01T15:56:01.000Z",
@@ -4801,5 +4765,107 @@
     "images": [],
     "publishedAt": "2027-01-01T18:25:01.000Z",
     "collectedAt": "2027-01-01T19:06:45.786Z"
+  },
+  "social-665a9b24bf34": {
+    "id": "social-665a9b24bf34",
+    "url": "https://x.com/Commanders/status/2139111928282980723",
+    "text": "Tomorrow. @SeatGeek@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/888/718/502/480/887/original/13451506fa19fc03.jpg"
+    ],
+    "publishedAt": "2027-01-01T21:30:01.000Z",
+    "collectedAt": "2027-01-01T22:16:13.791Z"
+  },
+  "social-956ebc954082": {
+    "id": "social-956ebc954082",
+    "url": "https://x.com/Commanders/status/2139104386853085374",
+    "text": "We have elevated WR Jauan Jennings and DT Jerry Tillery from the practice squad",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/888/600/617/066/828/original/5a390500b879d008.jpg"
+    ],
+    "publishedAt": "2027-01-01T21:00:03.000Z",
+    "collectedAt": "2027-01-01T22:16:13.792Z"
+  },
+  "social-aef98b07ffa8": {
+    "id": "social-aef98b07ffa8",
+    "url": "https://x.com/MikeGarafolo/status/2139117083355226321",
+    "text": "To make room for Carson Wentz, the #Giants placed QB J.J. McCarthy on IR. He’s out four games.",
+    "handle": "MikeGarafolo",
+    "author": "Mike Garafolo",
+    "label": "",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2027-01-01T21:50:30.000Z",
+    "collectedAt": "2027-01-01T22:16:21.416Z"
+  },
+  "social-f67b8ceb86b6": {
+    "id": "social-f67b8ceb86b6",
+    "url": "https://x.com/john_keim/status/2139113675562643739",
+    "text": "In addition to WR Jauan Jennings, Washington also elevated DT Jerry Tillery off the PS",
+    "handle": "john_keim",
+    "author": "John Keim",
+    "label": "ESPN",
+    "sourceKey": "@john_keim",
+    "images": [],
+    "publishedAt": "2027-01-01T21:36:57.000Z",
+    "collectedAt": "2027-01-01T22:16:21.416Z"
+  },
+  "social-1bdd43dac197": {
+    "id": "social-1bdd43dac197",
+    "url": "https://x.com/BenStandig/status/2139114331862147572",
+    "text": "The Commanders have elevated WR Jauan Jennings, as we know, and DT Jerry Tillery. Both were signed to the PS this week.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2027-01-01T21:39:34.000Z",
+    "collectedAt": "2027-01-01T22:16:27.091Z"
+  },
+  "social-a06b041a27cd": {
+    "id": "social-a06b041a27cd",
+    "url": "https://x.com/BenStandig/status/2139106223957885188",
+    "text": "\"Alexa, what could potentially make this wacky NFC East even more bizarre?\"",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2027-01-01T21:07:21.000Z",
+    "collectedAt": "2027-01-01T22:16:27.091Z"
+  },
+  "social-331848e41404": {
+    "id": "social-331848e41404",
+    "url": "https://x.com/BenStandig/status/2139089357453844644",
+    "text": "I created a playlist of all the Commanders' plays with 22 personnel (2 RBs, 2TEs) this season:",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2027-01-01T20:00:19.000Z",
+    "collectedAt": "2027-01-01T22:16:27.092Z"
+  },
+  "social-24b69c907dc5": {
+    "id": "social-24b69c907dc5",
+    "url": "https://x.com/TomPelissero/status/2139105474238988442",
+    "text": "Veteran QB Carson Wentz was claimed off waivers by the Giants, sources tell @ringer @netflixsports@twitter.com .",
+    "handle": "TomPelissero",
+    "author": "Tom Pelissero",
+    "label": "",
+    "sourceKey": "@tashanreed",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/888/618/159/774/446/original/b2f87c7c004210aa.jpg"
+    ],
+    "publishedAt": "2027-01-01T21:04:22.000Z",
+    "collectedAt": "2027-01-01T22:16:30.348Z"
   }
 }
