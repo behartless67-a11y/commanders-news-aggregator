@@ -7,20 +7,6 @@
     "notes": null
   },
   {
-    "name": "Amik Robertson",
-    "position": "CB",
-    "status": "Questionable",
-    "bodyPart": "Ankle",
-    "notes": null
-  },
-  {
-    "name": "Austin Keys",
-    "position": "LB",
-    "status": "Questionable",
-    "bodyPart": "Neck",
-    "notes": null
-  },
-  {
     "name": "Brandon Aiyuk",
     "position": "WR",
     "status": "Out",
@@ -140,13 +126,6 @@
     "notes": null
   },
   {
-    "name": "Sam Cosmi",
-    "position": "OL",
-    "status": "Questionable",
-    "bodyPart": "Knee",
-    "notes": null
-  },
-  {
     "name": "Stefon Diggs",
     "position": "WR",
     "status": "Questionable",
@@ -159,13 +138,6 @@
     "status": "IR",
     "bodyPart": "Knee",
     "notes": "Surgery"
-  },
-  {
-    "name": "Tim Settle",
-    "position": "DT",
-    "status": "Questionable",
-    "bodyPart": "Knee",
-    "notes": null
   },
   {
     "name": "Treylon Burks",
