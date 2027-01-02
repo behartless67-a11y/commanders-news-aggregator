@@ -4808,5 +4808,19 @@
     "images": [],
     "publishedAt": "2027-01-02T04:16:44.753Z",
     "collectedAt": "2027-01-02T06:20:39.148Z"
+  },
+  "social-ebd41c0353d8": {
+    "id": "social-ebd41c0353d8",
+    "url": "https://x.com/Commanders/status/2139345977567854809",
+    "text": "The first NFL game of 2027",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "Official",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/892/376/453/925/890/original/3509f86d63fa1a96.jpg"
+    ],
+    "publishedAt": "2027-01-02T13:00:02.000Z",
+    "collectedAt": "2027-01-02T15:21:14.208Z"
   }
 }
