@@ -4726,5 +4726,111 @@
     ],
     "publishedAt": "2027-01-01T21:04:22.000Z",
     "collectedAt": "2027-01-01T22:16:30.348Z"
+  },
+  "social-6e184828405f": {
+    "id": "social-6e184828405f",
+    "url": "https://x.com/Commanders/status/2139179876859163038",
+    "text": "Full steam ahead @BankofAmerica@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [],
+    "publishedAt": "2027-01-02T02:00:01.000Z",
+    "collectedAt": "2027-01-02T03:05:42.682Z"
+  },
+  "social-4ba21bc1d464": {
+    "id": "social-4ba21bc1d464",
+    "url": "https://x.com/Commanders/status/2139130265045987622",
+    "text": "Headed to the Sunshine State ☀️ @united@twitter.com | #RaiseHail",
+    "handle": "Commanders",
+    "author": "Washington Commanders",
+    "label": "",
+    "sourceKey": "@Commanders",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/889/001/393/759/309/original/0edf42f2a271dfbf.jpg"
+    ],
+    "publishedAt": "2027-01-01T22:42:52.000Z",
+    "collectedAt": "2027-01-02T03:05:42.682Z"
+  },
+  "social-274182e8f315": {
+    "id": "social-274182e8f315",
+    "url": "https://x.com/JPFinlayNBCS/status/2139123327201611800",
+    "text": "I’m an impulsive fella, and the chili sounded so good, but pre-flight was a bold choice",
+    "handle": "JPFinlayNBCS",
+    "author": "JP Finlay",
+    "label": "NBC Sports Washington",
+    "sourceKey": "@JPFinlayNBCS",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/888/895/248/380/129/original/092cb6ea38084c3e.jpg"
+    ],
+    "publishedAt": "2027-01-01T22:15:18.000Z",
+    "collectedAt": "2027-01-02T03:05:44.180Z"
+  },
+  "social-b3f764f1349b": {
+    "id": "social-b3f764f1349b",
+    "url": "https://x.com/BenStandig/status/2139156815795351610",
+    "text": "Laremy Tunsil watched the Wizards get sacked.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/889/418/769/816/792/original/be62c19f25ccf06f.jpg"
+    ],
+    "publishedAt": "2027-01-02T00:28:23.000Z",
+    "collectedAt": "2027-01-02T03:05:47.411Z"
+  },
+  "social-13b4c233c334": {
+    "id": "social-13b4c233c334",
+    "url": "https://x.com/BenStandig/status/2139147979667669410",
+    "text": "Something the locals could cheer for with the Wizards down 27.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/889/277/001/552/928/original/5c4c7438f8b1fefa.jpg"
+    ],
+    "publishedAt": "2027-01-01T23:53:16.000Z",
+    "collectedAt": "2027-01-02T03:05:47.411Z"
+  },
+  "social-423cdffd3f03": {
+    "id": "social-423cdffd3f03",
+    "url": "https://x.com/BenStandig/status/2139141843585802481",
+    "text": "I believe in Alex Sarr's potential, but you can't have 2 points and 2 rebounds midway through the 3Q two games after the team trades Anthony Davis in some part to give you more room to roam.",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [],
+    "publishedAt": "2027-01-01T23:28:53.000Z",
+    "collectedAt": "2027-01-02T03:05:47.412Z"
+  },
+  "social-980c6858a619": {
+    "id": "social-980c6858a619",
+    "url": "https://x.com/BenStandig/status/2139137401737859309",
+    "text": "The Commanders are 3-1 against teams with at least 10 wins and 2-5 against teams with at least 10 losses. Naturally, they face the 11-win Jaguars with their playoff hopes on the line. On Washington's peculiar season, living on the edge, Jauan Jennings and more. the-commanders-dont-make-much-sense?r=5rru9i&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    "handle": "BenStandig",
+    "author": "Ben Standig",
+    "label": "Last Man Standig",
+    "sourceKey": "@BenStandig",
+    "images": [
+      "https://files.mastodon.social/cache/media_attachments/files/117/889/112/140/284/552/original/d36e1b593a6b923a.jpg"
+    ],
+    "publishedAt": "2027-01-01T23:11:14.000Z",
+    "collectedAt": "2027-01-02T03:05:47.412Z"
+  },
+  "social-faafdf2bb802": {
+    "id": "social-faafdf2bb802",
+    "url": "https://x.com/LanceMedow/status/2139184727517024462",
+    "text": "RE: atuses/2139118632533922153 & J.J. McCarthy was placed on IR so he's done for the reg sea & if they make the playoffs, the return rules carry over, meaning he'd still have to miss 2 more gms before being eligible this is Wentz's 3rd NFC East tm..drafted by the #Eagles & played for the #Commanders in 2022",
+    "handle": "LanceMedow",
+    "author": "Lance Medow",
+    "label": "",
+    "sourceKey": "#Commanders",
+    "images": [],
+    "publishedAt": "2027-01-02T02:19:17.000Z",
+    "collectedAt": "2027-01-02T03:06:02.425Z"
   }
 }
