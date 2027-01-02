@@ -1,16 +1,4 @@
 {
-  "hogs-haven-4068f2363175": {
-    "id": "hogs-haven-4068f2363175",
-    "sourceId": "hogs-haven",
-    "sourceName": "Hogs Haven",
-    "sourceHomepage": "https://www.hogshaven.com/",
-    "category": "team",
-    "url": "https://www.hogshaven.com/washington-commanders-power-rankings/451320/nfl-power-rankings-week-11-everythings-better-after-commanders-win",
-    "title": "NFL Power Rankings Week 11: Everything’s better after a Commanders win",
-    "excerpt": "EAST RUTHERFORD, NJ - NOVEMBER 12: Jayden Daniels #5 of the Washington Commanders drops back to pass during an NFL football game against the New York Giants at MetLife Stadium on November 12, 2026 in East Rutherford, New Jersey. (Photo by Cooper Neill/Getty Images) | Getty Images \n \n The Washington Commanders are 3-5-1 and coming off a big win over the division-leading New York Giants. That win was seen as a make-or-break game for the Commanders season, and we might have been reading some mock…",
-    "publishedAt": "2026-11-18T11:00:00.000Z",
-    "collectedAt": "2026-11-18T13:05:34.571Z"
-  },
   "riggos-rag-5d922db39435": {
     "id": "riggos-rag-5d922db39435",
     "sourceId": "riggos-rag",
@@ -21,18 +9,6 @@
     "title": "Re-grading Commanders’ 2026 NFL Draft picks at midseason as Sonny Styles surges",
     "excerpt": "Let's take a look at how the Washington Commanders' 2026 NFL Draft picks are shaping up at midseason, headlined by Sonny Styles' surge.",
     "publishedAt": "2026-11-18T12:30:01.000Z",
-    "collectedAt": "2026-11-18T13:05:35.221Z"
-  },
-  "riggos-rag-4623f87ee752": {
-    "id": "riggos-rag-4623f87ee752",
-    "sourceId": "riggos-rag",
-    "sourceName": "Riggo's Rag",
-    "sourceHomepage": "https://riggosrag.com/",
-    "category": "team",
-    "url": "https://riggosrag.com/antonio-williams-4-washington--commanders-need-bigger-roles-playoffs-stake",
-    "title": "Antonio Williams and 4 Commanders who need bigger roles with playoffs at stake",
-    "excerpt": "Washington Commanders wide receiver Antonio Williams heads a list off five players who need bigger roles with the playoffs at stake down the sttretch.",
-    "publishedAt": "2026-11-18T11:00:02.000Z",
     "collectedAt": "2026-11-18T13:05:35.221Z"
   },
   "hogs-haven-80d369d9e6f6": {
@@ -17566,5 +17542,41 @@
     "excerpt": "January 2, 2027\n\n by Steve Thomas\n\n Happy New Year, everyone! Welcome to 2027 – we made it. Washington had a good game last week, earning an unexpected victory against the formerly 10 – 4 Minnesota Vikings. As a result, Washington’s playoff chances remain alive, and that means that a victory over the 11 – 4, first place Jacksonville Jaguars is a must. This is a tall order, as the Jaguars still have a chance at earning a bye in the playoffs and will thus be motivated to not give away a game…",
     "publishedAt": "2027-01-02T04:00:00.000Z",
     "collectedAt": "2027-01-02T06:20:10.994Z"
+  },
+  "riggos-rag-fdbf4911a4b3": {
+    "id": "riggos-rag-fdbf4911a4b3",
+    "sourceId": "riggos-rag",
+    "sourceName": "Riggo's Rag",
+    "sourceHomepage": "https://riggosrag.com/",
+    "category": "team",
+    "url": "https://riggosrag.com/washington-commanders-news-roundup-jauan-jennings-role-odafe-oweh-intent",
+    "title": "Commanders news roundup: Jauan Jennings' role, Odafe Oweh's intent, and more",
+    "excerpt": "Jauan Jennings' role and Odafe Oweh's intent feature in our latest Washington Commanders news roundup before Week 17 against the Jacksonville Jaguars.",
+    "publishedAt": "2027-01-02T11:00:01.000Z",
+    "collectedAt": "2027-01-02T11:05:41.119Z"
+  },
+  "commanders-youtube-bdd1f843c50f": {
+    "id": "commanders-youtube-bdd1f843c50f",
+    "sourceId": "commanders-youtube",
+    "sourceName": "Commanders (YouTube)",
+    "sourceHomepage": "https://www.youtube.com/@Commanders",
+    "category": "team",
+    "url": "https://www.youtube.com/watch?v=BLKHZ75L6fs",
+    "title": "HC Dan Quinn Previews Commanders Vs. Jaguars Game | Washington Commanders | The Gameplan | NFL",
+    "excerpt": "",
+    "publishedAt": "2027-01-02T05:00:17.000Z",
+    "collectedAt": "2027-01-02T11:05:44.134Z"
+  },
+  "pft-40000b73f5d7": {
+    "id": "pft-40000b73f5d7",
+    "sourceId": "pft",
+    "sourceName": "Pro Football Talk",
+    "sourceHomepage": "https://www.nbcsports.com/profootballtalk",
+    "category": "league",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-play-up-or-down-to-the-level-of-their-opponent-like-no-other-nfl-team",
+    "title": "Commanders play up or down to the level of their opponent like no other NFL team",
+    "excerpt": "The Commanders, who are a game back in the NFC East with two games to play, desperately need to win today. That they're playing a good opponent, the 11-4 Jaguars, may be good news in Washington.\n That's because the Commanders, unlike any other team in the NFL, have played well against good opponents and played poorly against bad opponents.\n The teams the Commanders have beaten this season include the 11-5 Bengals, 10-5 Vikings, 10-5 Seahawks, and 8-6-1 Giants. The teams the Commanders have lost…",
+    "publishedAt": "2027-01-02T10:16:58.000Z",
+    "collectedAt": "2027-01-02T11:05:46.681Z"
   }
 }
